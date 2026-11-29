@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:bad74c54-9f9e-40af-ada1-9138d2f8668b",
+  "serialNumber": "urn:uuid:e2e77d3c-eaf2-487e-98f6-6c8a1e08bdae",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-28T00:04:30Z",
+    "timestamp": "2026-11-29T00:04:41Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 48b6100",
+      "version": "2026.3.x-dev 221844b",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2048b6100",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20221844b",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "48b61006c8f6efd4d976f87c2173c85ca660ba35"
+          "value": "221844b17a94e45bc5a3a95622aa53319a778dd1"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "48b61006c8f6efd4d976f87c2173c85ca660ba35"
+          "value": "221844b17a94e45bc5a3a95622aa53319a778dd1"
         },
         {
           "name": "cdx:composer:package:type",
@@ -3147,11 +3147,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/uri-7.10.0.0",
+      "bom-ref": "league/uri-7.10.1.0",
       "author": "Ignace Nyamagana Butera",
       "group": "league",
       "name": "uri",
-      "version": "7.10.0",
+      "version": "7.10.1",
       "description": "URI manipulation library",
       "licenses": [
         {
@@ -3161,17 +3161,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/uri@7.10.0",
+      "purl": "pkg:composer/league/uri@7.10.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/uri/zipball/be89e2382e37acdef232259071ade5180821397b",
+          "url": "https://api.github.com/repos/thephpleague/uri/zipball/c376d3a2e99e6dee74708116fa8424dbec77021b",
           "type": "distribution",
-          "comment": "dist reference: be89e2382e37acdef232259071ade5180821397b"
+          "comment": "dist reference: c376d3a2e99e6dee74708116fa8424dbec77021b"
         },
         {
           "url": "https://github.com/thephpleague/uri.git",
           "type": "vcs",
-          "comment": "source reference: be89e2382e37acdef232259071ade5180821397b"
+          "comment": "source reference: c376d3a2e99e6dee74708116fa8424dbec77021b"
         },
         {
           "url": "https://uri.thephpleague.com",
@@ -3194,7 +3194,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thephpleague/uri/tree/7.10.0",
+          "url": "https://github.com/thephpleague/uri/tree/7.10.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -3202,11 +3202,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "be89e2382e37acdef232259071ade5180821397b"
+          "value": "c376d3a2e99e6dee74708116fa8424dbec77021b"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "be89e2382e37acdef232259071ade5180821397b"
+          "value": "c376d3a2e99e6dee74708116fa8424dbec77021b"
         },
         {
           "name": "cdx:composer:package:type",
@@ -3216,11 +3216,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/uri-interfaces-7.10.0.0",
+      "bom-ref": "league/uri-interfaces-7.10.1.0",
       "author": "Ignace Nyamagana Butera",
       "group": "league",
       "name": "uri-interfaces",
-      "version": "7.10.0",
+      "version": "7.10.1",
       "description": "Common tools for parsing and resolving RFC3987/RFC3986 URI",
       "licenses": [
         {
@@ -3230,17 +3230,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/uri-interfaces@7.10.0",
+      "purl": "pkg:composer/league/uri-interfaces@7.10.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/uri-interfaces/zipball/ea66240cff4ae9a56ce85d577a04d038b771e51c",
+          "url": "https://api.github.com/repos/thephpleague/uri-interfaces/zipball/fc6586f439980add067357477e4f6d7be4209ab0",
           "type": "distribution",
-          "comment": "dist reference: ea66240cff4ae9a56ce85d577a04d038b771e51c"
+          "comment": "dist reference: fc6586f439980add067357477e4f6d7be4209ab0"
         },
         {
           "url": "https://github.com/thephpleague/uri-interfaces.git",
           "type": "vcs",
-          "comment": "source reference: ea66240cff4ae9a56ce85d577a04d038b771e51c"
+          "comment": "source reference: fc6586f439980add067357477e4f6d7be4209ab0"
         },
         {
           "url": "https://uri.thephpleague.com",
@@ -3263,7 +3263,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thephpleague/uri-interfaces/tree/7.10.0",
+          "url": "https://github.com/thephpleague/uri-interfaces/tree/7.10.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -3271,11 +3271,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "ea66240cff4ae9a56ce85d577a04d038b771e51c"
+          "value": "fc6586f439980add067357477e4f6d7be4209ab0"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "ea66240cff4ae9a56ce85d577a04d038b771e51c"
+          "value": "fc6586f439980add067357477e4f6d7be4209ab0"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4581,11 +4581,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "nikic/php-parser-5.9.0.0",
+      "bom-ref": "nikic/php-parser-5.10.0.0",
       "author": "Nikita Popov",
       "group": "nikic",
       "name": "php-parser",
-      "version": "v5.9.0",
+      "version": "v5.10.0",
       "description": "A PHP parser written in PHP",
       "licenses": [
         {
@@ -4595,17 +4595,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/nikic/php-parser@v5.9.0",
+      "purl": "pkg:composer/nikic/php-parser@v5.10.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
+          "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
           "type": "distribution",
-          "comment": "dist reference: 9e33da9553fe7786f0962b35f4e4ecf01be89def"
+          "comment": "dist reference: 95d3450d7b8421795182fb4e310aa3c949423fa7"
         },
         {
           "url": "https://github.com/nikic/PHP-Parser.git",
           "type": "vcs",
-          "comment": "source reference: 9e33da9553fe7786f0962b35f4e4ecf01be89def"
+          "comment": "source reference: 95d3450d7b8421795182fb4e310aa3c949423fa7"
         },
         {
           "url": "https://github.com/nikic/PHP-Parser/issues",
@@ -4613,7 +4613,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/nikic/PHP-Parser/tree/v5.9.0",
+          "url": "https://github.com/nikic/PHP-Parser/tree/v5.10.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4621,11 +4621,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+          "value": "95d3450d7b8421795182fb4e310aa3c949423fa7"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+          "value": "95d3450d7b8421795182fb4e310aa3c949423fa7"
         },
         {
           "name": "cdx:composer:package:type",
@@ -6101,10 +6101,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "phpstan/phpdoc-parser-2.4.2.0",
+      "bom-ref": "phpstan/phpdoc-parser-2.5.1.0",
       "group": "phpstan",
       "name": "phpdoc-parser",
-      "version": "2.4.2",
+      "version": "2.5.1",
       "description": "PHPDoc parser with support for nullable, intersection and generic types",
       "licenses": [
         {
@@ -6114,17 +6114,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/phpstan/phpdoc-parser@2.4.2",
+      "purl": "pkg:composer/phpstan/phpdoc-parser@2.5.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/f80e753caa465ab4f93cb265ae32e2e8cb02c3f3",
+          "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/839c252522bb9d2be16ce89d99487d2a75eadc8e",
           "type": "distribution",
-          "comment": "dist reference: f80e753caa465ab4f93cb265ae32e2e8cb02c3f3"
+          "comment": "dist reference: 839c252522bb9d2be16ce89d99487d2a75eadc8e"
         },
         {
           "url": "https://github.com/phpstan/phpdoc-parser.git",
           "type": "vcs",
-          "comment": "source reference: f80e753caa465ab4f93cb265ae32e2e8cb02c3f3"
+          "comment": "source reference: 839c252522bb9d2be16ce89d99487d2a75eadc8e"
         },
         {
           "url": "https://github.com/phpstan/phpdoc-parser/issues",
@@ -6132,7 +6132,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/phpstan/phpdoc-parser/tree/2.4.2",
+          "url": "https://github.com/phpstan/phpdoc-parser/tree/2.5.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -6140,11 +6140,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "f80e753caa465ab4f93cb265ae32e2e8cb02c3f3"
+          "value": "839c252522bb9d2be16ce89d99487d2a75eadc8e"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "f80e753caa465ab4f93cb265ae32e2e8cb02c3f3"
+          "value": "839c252522bb9d2be16ce89d99487d2a75eadc8e"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9520,11 +9520,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "scheb/2fa-bundle-8.8.1.0",
+      "bom-ref": "scheb/2fa-bundle-8.9.0.0",
       "author": "Christian Scheb",
       "group": "scheb",
       "name": "2fa-bundle",
-      "version": "v8.8.1",
+      "version": "v8.9.0",
       "description": "A generic interface to implement two-factor authentication in Symfony applications",
       "licenses": [
         {
@@ -9534,17 +9534,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/scheb/2fa-bundle@v8.8.1",
+      "purl": "pkg:composer/scheb/2fa-bundle@v8.9.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/745f7fb4f1afee0351535161608f1c577625cd70",
+          "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/56becece2a18dab01e0c73a92e1044fd3da348be",
           "type": "distribution",
-          "comment": "dist reference: 745f7fb4f1afee0351535161608f1c577625cd70"
+          "comment": "dist reference: 56becece2a18dab01e0c73a92e1044fd3da348be"
         },
         {
           "url": "https://github.com/scheb/2fa-bundle.git",
           "type": "vcs",
-          "comment": "source reference: 745f7fb4f1afee0351535161608f1c577625cd70"
+          "comment": "source reference: 56becece2a18dab01e0c73a92e1044fd3da348be"
         },
         {
           "url": "https://github.com/scheb/2fa",
@@ -9552,7 +9552,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/scheb/2fa-bundle/tree/v8.8.1",
+          "url": "https://github.com/scheb/2fa-bundle/tree/v8.9.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -9560,11 +9560,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "745f7fb4f1afee0351535161608f1c577625cd70"
+          "value": "56becece2a18dab01e0c73a92e1044fd3da348be"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "745f7fb4f1afee0351535161608f1c577625cd70"
+          "value": "56becece2a18dab01e0c73a92e1044fd3da348be"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9574,11 +9574,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "scheb/2fa-google-authenticator-8.8.1.0",
+      "bom-ref": "scheb/2fa-google-authenticator-8.9.0.0",
       "author": "Christian Scheb",
       "group": "scheb",
       "name": "2fa-google-authenticator",
-      "version": "v8.8.1",
+      "version": "v8.9.0",
       "description": "Extends scheb/2fa-bundle with two-factor authentication using Google Authenticator",
       "licenses": [
         {
@@ -9588,17 +9588,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/scheb/2fa-google-authenticator@v8.8.1",
+      "purl": "pkg:composer/scheb/2fa-google-authenticator@v8.9.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/scheb/2fa-google-authenticator/zipball/d551e5ad0a3fbf25a4f48747482eb0f75886887e",
+          "url": "https://api.github.com/repos/scheb/2fa-google-authenticator/zipball/7f6ed1d8c431190c6420662ae8381f0b2aa8547e",
           "type": "distribution",
-          "comment": "dist reference: d551e5ad0a3fbf25a4f48747482eb0f75886887e"
+          "comment": "dist reference: 7f6ed1d8c431190c6420662ae8381f0b2aa8547e"
         },
         {
           "url": "https://github.com/scheb/2fa-google-authenticator.git",
           "type": "vcs",
-          "comment": "source reference: d551e5ad0a3fbf25a4f48747482eb0f75886887e"
+          "comment": "source reference: 7f6ed1d8c431190c6420662ae8381f0b2aa8547e"
         },
         {
           "url": "https://github.com/scheb/2fa",
@@ -9606,7 +9606,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/scheb/2fa-google-authenticator/tree/v8.8.1",
+          "url": "https://github.com/scheb/2fa-google-authenticator/tree/v8.9.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -9614,11 +9614,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "d551e5ad0a3fbf25a4f48747482eb0f75886887e"
+          "value": "7f6ed1d8c431190c6420662ae8381f0b2aa8547e"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "d551e5ad0a3fbf25a4f48747482eb0f75886887e"
+          "value": "7f6ed1d8c431190c6420662ae8381f0b2aa8547e"
         },
         {
           "name": "cdx:composer:package:type",
@@ -10247,11 +10247,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "symfony/css-selector-8.1.10.0",
+      "bom-ref": "symfony/css-selector-8.2.0.0",
       "author": "Fabien Potencier, Jean-Fran\u00E7ois Simon, Symfony Community",
       "group": "symfony",
       "name": "css-selector",
-      "version": "v8.1.10",
+      "version": "v8.2.0",
       "description": "Converts CSS selectors to XPath expressions",
       "licenses": [
         {
@@ -10261,7 +10261,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/symfony/css-selector@v8.1.10",
+      "purl": "pkg:composer/symfony/css-selector@v8.2.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/symfony/css-selector/zipball/9cfd588b8b07cf83e3426b030dbafd2291c132d9",
@@ -10279,7 +10279,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/symfony/css-selector/tree/v8.1.10",
+          "url": "https://github.com/symfony/css-selector/tree/v8.2.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14876,7 +14876,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 48b6100",
+      "version": "2026.3.x-dev 221844b",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14886,15 +14886,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2048b6100",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20221844b",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "48b61006c8f6efd4d976f87c2173c85ca660ba35"
+          "value": "221844b17a94e45bc5a3a95622aa53319a778dd1"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "48b61006c8f6efd4d976f87c2173c85ca660ba35"
+          "value": "221844b17a94e45bc5a3a95622aa53319a778dd1"
         },
         {
           "name": "cdx:composer:package:type",
@@ -562787,21 +562787,21 @@
         "defuse/php-encryption-2.4.0.0",
         "lcobucci/jwt-5.7.0.0",
         "league/event-3.0.3.0",
-        "league/uri-7.10.0.0",
+        "league/uri-7.10.1.0",
         "psr/clock-1.0.0.0",
         "psr/http-message-2.0.0.0",
         "psr/http-server-middleware-1.0.2.0"
       ]
     },
     {
-      "ref": "league/uri-7.10.0.0",
+      "ref": "league/uri-7.10.1.0",
       "dependsOn": [
-        "league/uri-interfaces-7.10.0.0",
+        "league/uri-interfaces-7.10.1.0",
         "psr/http-factory-1.1.0.0"
       ]
     },
     {
-      "ref": "league/uri-interfaces-7.10.0.0",
+      "ref": "league/uri-interfaces-7.10.1.0",
       "dependsOn": [
         "psr/http-message-2.0.0.0"
       ]
@@ -562911,7 +562911,7 @@
       "ref": "nikic/phlexy-0.1.0.0"
     },
     {
-      "ref": "nikic/php-parser-5.9.0.0"
+      "ref": "nikic/php-parser-5.10.0.0"
     },
     {
       "ref": "onnov/detect-encoding-2.0.0.0"
@@ -563007,7 +563007,7 @@
         "doctrine/deprecations-1.2.0.0",
         "phpdocumentor/reflection-common-2.2.1.0",
         "phpdocumentor/type-resolver-2.1.0.0",
-        "phpstan/phpdoc-parser-2.4.2.0",
+        "phpstan/phpdoc-parser-2.5.1.0",
         "webmozart/assert-2.5.1.0"
       ]
     },
@@ -563016,7 +563016,7 @@
       "dependsOn": [
         "doctrine/deprecations-1.2.0.0",
         "phpdocumentor/reflection-common-2.2.1.0",
-        "phpstan/phpdoc-parser-2.4.2.0"
+        "phpstan/phpdoc-parser-2.5.1.0"
       ]
     },
     {
@@ -563041,7 +563041,7 @@
       ]
     },
     {
-      "ref": "phpstan/phpdoc-parser-2.4.2.0"
+      "ref": "phpstan/phpdoc-parser-2.5.1.0"
     },
     {
       "ref": "pimcore/asset-metadata-class-definitions-2026.3.6.0",
@@ -563370,8 +563370,8 @@
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "presta/sitemap-bundle-4.3.1.0",
         "sabre/dav-4.7.1.0",
-        "scheb/2fa-bundle-8.8.1.0",
-        "scheb/2fa-google-authenticator-8.8.1.0",
+        "scheb/2fa-bundle-8.9.0.0",
+        "scheb/2fa-google-authenticator-8.9.0.0",
         "spatie/image-optimizer-1.10.1.0",
         "symfony-cmf/routing-bundle-3.2.0.0",
         "symfony/cache-7.4.25.0",
@@ -563709,7 +563709,7 @@
       ]
     },
     {
-      "ref": "scheb/2fa-bundle-8.8.1.0",
+      "ref": "scheb/2fa-bundle-8.9.0.0",
       "dependsOn": [
         "symfony/config-7.4.24.0",
         "symfony/dependency-injection-7.4.25.0",
@@ -563723,9 +563723,9 @@
       ]
     },
     {
-      "ref": "scheb/2fa-google-authenticator-8.8.1.0",
+      "ref": "scheb/2fa-google-authenticator-8.9.0.0",
       "dependsOn": [
-        "scheb/2fa-bundle-8.8.1.0",
+        "scheb/2fa-bundle-8.9.0.0",
         "spomky-labs/otphp-11.5.1.0"
       ]
     },
@@ -563805,7 +563805,7 @@
       ]
     },
     {
-      "ref": "symfony/css-selector-8.1.10.0"
+      "ref": "symfony/css-selector-8.2.0.0"
     },
     {
       "ref": "symfony/debug-bundle-7.4.25.0",
@@ -563906,7 +563906,7 @@
     {
       "ref": "symfony/html-sanitizer-7.4.25.0",
       "dependsOn": [
-        "league/uri-7.10.0.0",
+        "league/uri-7.10.1.0",
         "masterminds/html5-2.12.0.0"
       ]
     },
@@ -564254,7 +564254,7 @@
     {
       "ref": "tijsverkoyen/css-to-inline-styles-2.4.0.0",
       "dependsOn": [
-        "symfony/css-selector-8.1.10.0"
+        "symfony/css-selector-8.2.0.0"
       ]
     },
     {
@@ -564328,8 +564328,8 @@
     {
       "ref": "zircote/swagger-php-5.5.2.0",
       "dependsOn": [
-        "nikic/php-parser-5.9.0.0",
-        "phpstan/phpdoc-parser-2.4.2.0",
+        "nikic/php-parser-5.10.0.0",
+        "phpstan/phpdoc-parser-2.5.1.0",
         "psr/log-3.0.2.0",
         "symfony/finder-7.4.25.0",
         "symfony/yaml-7.4.25.0"
