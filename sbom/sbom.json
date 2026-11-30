@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:d804b8a1-eed7-4924-93ea-839d9e2494a0",
+  "serialNumber": "urn:uuid:df2b052f-7ce4-458d-ae8c-0cd329274198",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-29T00:05:26Z",
+    "timestamp": "2026-11-30T00:05:30Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 05ed541",
+      "version": "2026.x-dev 1ae14b2",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%2005ed541",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%201ae14b2",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "05ed541e1b25f05ef1da4f9e94bf6c9a27936d38"
+          "value": "1ae14b2400408a1720de81e4a9cebfcaaf4d01bf"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "05ed541e1b25f05ef1da4f9e94bf6c9a27936d38"
+          "value": "1ae14b2400408a1720de81e4a9cebfcaaf4d01bf"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4071,11 +4071,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "mtdowling/jmespath.php-2.10.0.0",
+      "bom-ref": "mtdowling/jmespath.php-2.11.0.0",
       "author": "Graham Campbell, Michael Dowling",
       "group": "mtdowling",
       "name": "jmespath.php",
-      "version": "2.10.0",
+      "version": "2.11.0",
       "description": "Declaratively specify how to extract elements from a JSON document",
       "licenses": [
         {
@@ -4085,17 +4085,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/mtdowling/jmespath.php@2.10.0",
+      "purl": "pkg:composer/mtdowling/jmespath.php@2.11.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/jmespath/jmespath.php/zipball/3fec5e616a35a06a65bc3c0b97aa6f384c218814",
+          "url": "https://api.github.com/repos/jmespath/jmespath.php/zipball/eba15fffa2c76e272a41428548a0166d3075c35a",
           "type": "distribution",
-          "comment": "dist reference: 3fec5e616a35a06a65bc3c0b97aa6f384c218814"
+          "comment": "dist reference: eba15fffa2c76e272a41428548a0166d3075c35a"
         },
         {
           "url": "https://github.com/jmespath/jmespath.php.git",
           "type": "vcs",
-          "comment": "source reference: 3fec5e616a35a06a65bc3c0b97aa6f384c218814"
+          "comment": "source reference: eba15fffa2c76e272a41428548a0166d3075c35a"
         },
         {
           "url": "https://github.com/jmespath/jmespath.php/issues",
@@ -4103,7 +4103,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/jmespath/jmespath.php/tree/2.10.0",
+          "url": "https://github.com/jmespath/jmespath.php/tree/2.11.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4111,11 +4111,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "3fec5e616a35a06a65bc3c0b97aa6f384c218814"
+          "value": "eba15fffa2c76e272a41428548a0166d3075c35a"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "3fec5e616a35a06a65bc3c0b97aa6f384c218814"
+          "value": "eba15fffa2c76e272a41428548a0166d3075c35a"
         },
         {
           "name": "cdx:composer:package:type",
@@ -5585,11 +5585,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "php-http/discovery-1.20.0.0",
+      "bom-ref": "php-http/discovery-1.21.0.0",
       "author": "M\u00E1rk S\u00E1gi-Kaz\u00E1r",
       "group": "php-http",
       "name": "discovery",
-      "version": "1.20.0",
+      "version": "1.21.0",
       "description": "Finds and installs PSR-7, PSR-17, PSR-18 and HTTPlug implementations",
       "licenses": [
         {
@@ -5599,17 +5599,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/php-http/discovery@1.20.0",
+      "purl": "pkg:composer/php-http/discovery@1.21.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/php-http/discovery/zipball/82fe4c73ef3363caed49ff8dd1539ba06044910d",
+          "url": "https://api.github.com/repos/php-http/discovery/zipball/ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
           "type": "distribution",
-          "comment": "dist reference: 82fe4c73ef3363caed49ff8dd1539ba06044910d"
+          "comment": "dist reference: ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
         },
         {
           "url": "https://github.com/php-http/discovery.git",
           "type": "vcs",
-          "comment": "source reference: 82fe4c73ef3363caed49ff8dd1539ba06044910d"
+          "comment": "source reference: ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
         },
         {
           "url": "http://php-http.org",
@@ -5622,7 +5622,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/php-http/discovery/tree/1.20.0",
+          "url": "https://github.com/php-http/discovery/tree/1.21.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -5630,11 +5630,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "82fe4c73ef3363caed49ff8dd1539ba06044910d"
+          "value": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "82fe4c73ef3363caed49ff8dd1539ba06044910d"
+          "value": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7762,7 +7762,7 @@
       "bom-ref": "pimcore/studio-backend-bundle-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "studio-backend-bundle",
-      "version": "2026.x-dev 2a6159f",
+      "version": "2026.x-dev a066b95",
       "description": "Pimcore Studio Backend Bundle",
       "licenses": [
         {
@@ -7772,17 +7772,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/studio-backend-bundle@2026.x-dev%202a6159f",
+      "purl": "pkg:composer/pimcore/studio-backend-bundle@2026.x-dev%20a066b95",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/pimcore/studio-backend-bundle/zipball/2a6159f8a661527383ead8b837cb28b9cd208960",
+          "url": "https://api.github.com/repos/pimcore/studio-backend-bundle/zipball/a066b95ee32d840749282cc313446fe91e14471d",
           "type": "distribution",
-          "comment": "dist reference: 2a6159f8a661527383ead8b837cb28b9cd208960"
+          "comment": "dist reference: a066b95ee32d840749282cc313446fe91e14471d"
         },
         {
           "url": "https://github.com/pimcore/studio-backend-bundle.git",
           "type": "vcs",
-          "comment": "source reference: 2a6159f8a661527383ead8b837cb28b9cd208960"
+          "comment": "source reference: a066b95ee32d840749282cc313446fe91e14471d"
         },
         {
           "url": "https://github.com/pimcore/studio-backend-bundle/issues",
@@ -7798,11 +7798,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "2a6159f8a661527383ead8b837cb28b9cd208960"
+          "value": "a066b95ee32d840749282cc313446fe91e14471d"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "2a6159f8a661527383ead8b837cb28b9cd208960"
+          "value": "a066b95ee32d840749282cc313446fe91e14471d"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14105,10 +14105,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "thecodingmachine/safe-3.4.0.0",
+      "bom-ref": "thecodingmachine/safe-3.5.0.0",
       "group": "thecodingmachine",
       "name": "safe",
-      "version": "v3.4.0",
+      "version": "v3.5.0",
       "description": "PHP core functions that throw exceptions instead of returning FALSE on error",
       "licenses": [
         {
@@ -14118,17 +14118,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/thecodingmachine/safe@v3.4.0",
+      "purl": "pkg:composer/thecodingmachine/safe@v3.5.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thecodingmachine/safe/zipball/705683a25bacf0d4860c7dea4d7947bfd09eea19",
+          "url": "https://api.github.com/repos/thecodingmachine/safe/zipball/3ac56348fcbaadf7547057320e2795c41e6e0c6d",
           "type": "distribution",
-          "comment": "dist reference: 705683a25bacf0d4860c7dea4d7947bfd09eea19"
+          "comment": "dist reference: 3ac56348fcbaadf7547057320e2795c41e6e0c6d"
         },
         {
           "url": "https://github.com/thecodingmachine/safe.git",
           "type": "vcs",
-          "comment": "source reference: 705683a25bacf0d4860c7dea4d7947bfd09eea19"
+          "comment": "source reference: 3ac56348fcbaadf7547057320e2795c41e6e0c6d"
         },
         {
           "url": "https://github.com/thecodingmachine/safe/issues",
@@ -14136,7 +14136,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thecodingmachine/safe/tree/v3.4.0",
+          "url": "https://github.com/thecodingmachine/safe/tree/v3.5.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14144,11 +14144,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "705683a25bacf0d4860c7dea4d7947bfd09eea19"
+          "value": "3ac56348fcbaadf7547057320e2795c41e6e0c6d"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "705683a25bacf0d4860c7dea4d7947bfd09eea19"
+          "value": "3ac56348fcbaadf7547057320e2795c41e6e0c6d"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14604,11 +14604,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "web-token/jwt-library-4.2.8.0",
+      "bom-ref": "web-token/jwt-library-4.3.0.0",
       "author": "Florent Morselli, All contributors",
       "group": "web-token",
       "name": "jwt-library",
-      "version": "4.2.8",
+      "version": "4.3.0",
       "description": "JWT library",
       "licenses": [
         {
@@ -14618,17 +14618,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/web-token/jwt-library@4.2.8",
+      "purl": "pkg:composer/web-token/jwt-library@4.3.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/web-token/jwt-library/zipball/a1909b6b7c9171529f65e6bb6ecae615cd8a92ed",
+          "url": "https://api.github.com/repos/web-token/jwt-library/zipball/62e5cad9675b9147522ad8d09e1addbea0887708",
           "type": "distribution",
-          "comment": "dist reference: a1909b6b7c9171529f65e6bb6ecae615cd8a92ed"
+          "comment": "dist reference: 62e5cad9675b9147522ad8d09e1addbea0887708"
         },
         {
           "url": "https://github.com/web-token/jwt-library.git",
           "type": "vcs",
-          "comment": "source reference: a1909b6b7c9171529f65e6bb6ecae615cd8a92ed"
+          "comment": "source reference: 62e5cad9675b9147522ad8d09e1addbea0887708"
         },
         {
           "url": "https://github.com/web-token",
@@ -14636,7 +14636,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/web-token/jwt-library/tree/4.2.8",
+          "url": "https://github.com/web-token/jwt-library/tree/4.3.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14644,11 +14644,119 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a1909b6b7c9171529f65e6bb6ecae615cd8a92ed"
+          "value": "62e5cad9675b9147522ad8d09e1addbea0887708"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a1909b6b7c9171529f65e6bb6ecae615cd8a92ed"
+          "value": "62e5cad9675b9147522ad8d09e1addbea0887708"
+        },
+        {
+          "name": "cdx:composer:package:type",
+          "value": "library"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "web-token/jwt-rsa15-4.3.0.0",
+      "author": "Florent Morselli, All contributors",
+      "group": "web-token",
+      "name": "jwt-rsa15",
+      "version": "4.3.0",
+      "description": "The RSA1_5 key encryption algorithm for the JWT Framework.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:composer/web-token/jwt-rsa15@4.3.0",
+      "externalReferences": [
+        {
+          "url": "https://api.github.com/repos/web-token/jwt-rsa15/zipball/a5b6ab912f9d9d775a09612e504a9d97c98bb644",
+          "type": "distribution",
+          "comment": "dist reference: a5b6ab912f9d9d775a09612e504a9d97c98bb644"
+        },
+        {
+          "url": "https://github.com/web-token/jwt-rsa15.git",
+          "type": "vcs",
+          "comment": "source reference: a5b6ab912f9d9d775a09612e504a9d97c98bb644"
+        },
+        {
+          "url": "https://github.com/web-token",
+          "type": "website",
+          "comment": "as detected from Composer manifest \u0027homepage\u0027"
+        },
+        {
+          "url": "https://github.com/web-token/jwt-rsa15/tree/4.3.0",
+          "type": "vcs",
+          "comment": "as detected from Composer manifest \u0027support.source\u0027"
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:composer:package:distReference",
+          "value": "a5b6ab912f9d9d775a09612e504a9d97c98bb644"
+        },
+        {
+          "name": "cdx:composer:package:sourceReference",
+          "value": "a5b6ab912f9d9d775a09612e504a9d97c98bb644"
+        },
+        {
+          "name": "cdx:composer:package:type",
+          "value": "library"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "web-token/jwt-unsecured-4.3.0.0",
+      "author": "Florent Morselli, All contributors",
+      "group": "web-token",
+      "name": "jwt-unsecured",
+      "version": "4.3.0",
+      "description": "Unsecured JWS (the \u0022none\u0022 algorithm) for the JWT Framework.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:composer/web-token/jwt-unsecured@4.3.0",
+      "externalReferences": [
+        {
+          "url": "https://api.github.com/repos/web-token/jwt-unsecured/zipball/0e092afc284993f80d57f7645385c212bb04f929",
+          "type": "distribution",
+          "comment": "dist reference: 0e092afc284993f80d57f7645385c212bb04f929"
+        },
+        {
+          "url": "https://github.com/web-token/jwt-unsecured.git",
+          "type": "vcs",
+          "comment": "source reference: 0e092afc284993f80d57f7645385c212bb04f929"
+        },
+        {
+          "url": "https://github.com/web-token",
+          "type": "website",
+          "comment": "as detected from Composer manifest \u0027homepage\u0027"
+        },
+        {
+          "url": "https://github.com/web-token/jwt-unsecured/tree/4.3.0",
+          "type": "vcs",
+          "comment": "as detected from Composer manifest \u0027support.source\u0027"
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:composer:package:distReference",
+          "value": "0e092afc284993f80d57f7645385c212bb04f929"
+        },
+        {
+          "name": "cdx:composer:package:sourceReference",
+          "value": "0e092afc284993f80d57f7645385c212bb04f929"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14940,7 +15048,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 05ed541",
+      "version": "2026.x-dev 1ae14b2",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14950,15 +15058,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%2005ed541",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%201ae14b2",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "05ed541e1b25f05ef1da4f9e94bf6c9a27936d38"
+          "value": "1ae14b2400408a1720de81e4a9cebfcaaf4d01bf"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "05ed541e1b25f05ef1da4f9e94bf6c9a27936d38"
+          "value": "1ae14b2400408a1720de81e4a9cebfcaaf4d01bf"
         },
         {
           "name": "cdx:composer:package:type",
@@ -541330,7 +541438,7 @@
       "dependsOn": [
         "nyholm/psr7-1.8.3.0",
         "open-telemetry/api-1.13.0.0",
-        "php-http/discovery-1.20.0.0",
+        "php-http/discovery-1.21.0.0",
         "php-http/httplug-2.4.1.0",
         "psr/http-client-1.0.3.0",
         "psr/http-factory-1.1.0.0",
@@ -541387,7 +541495,7 @@
       "ref": "gotenberg/gotenberg-php-2.27.0.0",
       "dependsOn": [
         "guzzlehttp/psr7-3.6.0.0",
-        "php-http/discovery-1.20.0.0",
+        "php-http/discovery-1.21.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-message-2.0.0.0"
       ]
@@ -541561,7 +541669,7 @@
       "ref": "mcp/sdk-0.9.0.0",
       "dependsOn": [
         "opis/json-schema-2.6.3.0",
-        "php-http/discovery-1.20.0.0",
+        "php-http/discovery-1.21.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "psr/clock-1.0.0.0",
         "psr/container-2.0.2.0",
@@ -541588,7 +541696,7 @@
       "ref": "mpratt/embera-2.0.44.0"
     },
     {
-      "ref": "mtdowling/jmespath.php-2.10.0.0",
+      "ref": "mtdowling/jmespath.php-2.11.0.0",
       "dependsOn": [
         "symfony/polyfill-mbstring-1.43.3.0"
       ]
@@ -541649,7 +541757,7 @@
       "ref": "opensearch-project/opensearch-php-2.7.1.0",
       "dependsOn": [
         "ezimuel/ringphp-1.4.1.0",
-        "php-http/discovery-1.20.0.0",
+        "php-http/discovery-1.21.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-factory-1.1.0.0",
         "psr/http-message-2.0.0.0",
@@ -541708,7 +541816,7 @@
       "ref": "pear/pear_exception-1.0.2.0"
     },
     {
-      "ref": "php-http/discovery-1.20.0.0"
+      "ref": "php-http/discovery-1.21.0.0"
     },
     {
       "ref": "php-http/httplug-2.4.1.0",
@@ -541907,7 +542015,7 @@
         "doctrine/dbal-4.6.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
         "league/flysystem-sftp-v3-3.36.0.0",
-        "mtdowling/jmespath.php-2.10.0.0",
+        "mtdowling/jmespath.php-2.11.0.0",
         "nesbot/carbon-3.15.1.0",
         "phpoffice/phpspreadsheet-5.12.0.0",
         "pimcore/data-hub-2026.9999999.9999999.9999999-dev",
@@ -542033,7 +542141,7 @@
         "pimcore/studio-backend-bundle-2026.9999999.9999999.9999999-dev",
         "pimcore/studio-ui-bundle-2026.9999999.9999999.9999999-dev",
         "symfony/clock-7.4.21.0",
-        "web-token/jwt-library-4.2.8.0"
+        "web-token/jwt-library-4.3.0.0"
       ]
     },
     {
@@ -542088,7 +542196,7 @@
         "nesbot/carbon-3.15.1.0",
         "onnov/detect-encoding-2.0.0.0",
         "pear/net_url2-2.2.3.0",
-        "php-http/discovery-1.20.0.0",
+        "php-http/discovery-1.21.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "presta/sitemap-bundle-4.3.1.0",
         "sabre/dav-4.7.1.0",
@@ -542232,7 +542340,7 @@
         "league/oauth2-server-9.5.0.0",
         "mcp/sdk-0.9.0.0",
         "nesbot/carbon-3.15.1.0",
-        "php-http/discovery-1.20.0.0",
+        "php-http/discovery-1.21.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "phpoffice/phpspreadsheet-5.12.0.0",
         "pimcore/generic-data-index-bundle-2026.9999999.9999999.9999999-dev",
@@ -542984,7 +543092,7 @@
       ]
     },
     {
-      "ref": "thecodingmachine/safe-3.4.0.0"
+      "ref": "thecodingmachine/safe-3.5.0.0"
     },
     {
       "ref": "tijsverkoyen/css-to-inline-styles-2.4.0.0",
@@ -543031,11 +543139,25 @@
       "ref": "umpirsky/country-list-2.0.6.0"
     },
     {
-      "ref": "web-token/jwt-library-4.2.8.0",
+      "ref": "web-token/jwt-library-4.3.0.0",
       "dependsOn": [
         "brick/math-1.0.0.0",
         "psr/clock-1.0.0.0",
-        "spomky-labs/pki-framework-1.6.3.0"
+        "spomky-labs/pki-framework-1.6.3.0",
+        "web-token/jwt-rsa15-4.3.0.0",
+        "web-token/jwt-unsecured-4.3.0.0"
+      ]
+    },
+    {
+      "ref": "web-token/jwt-rsa15-4.3.0.0",
+      "dependsOn": [
+        "web-token/jwt-library-4.3.0.0"
+      ]
+    },
+    {
+      "ref": "web-token/jwt-unsecured-4.3.0.0",
+      "dependsOn": [
+        "web-token/jwt-library-4.3.0.0"
       ]
     },
     {
@@ -543050,7 +543172,7 @@
         "symfony/console-7.4.24.0",
         "symfony/dependency-injection-7.4.25.0",
         "symfony/process-7.4.24.0",
-        "thecodingmachine/safe-3.4.0.0",
+        "thecodingmachine/safe-3.5.0.0",
         "webmozart/assert-2.5.1.0"
       ]
     },
