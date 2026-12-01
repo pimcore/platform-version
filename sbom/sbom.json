@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:a2f95580-b0a7-4050-aba4-e8a39c3f3d40",
+  "serialNumber": "urn:uuid:91830cfc-3d50-406b-b485-1d2694e50cdd",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-30T00:05:07Z",
+    "timestamp": "2026-12-01T00:05:26Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev e99420f",
+      "version": "2026.3.x-dev fec419f",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20e99420f",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20fec419f",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "e99420f723e64fbed5420edff59ffa6fb90f1e7f"
+          "value": "fec419fed69869ca0edc6b016be46efe018be2e4"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "e99420f723e64fbed5420edff59ffa6fb90f1e7f"
+          "value": "fec419fed69869ca0edc6b016be46efe018be2e4"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2592,11 +2592,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/csv-9.30.0.0",
+      "bom-ref": "league/csv-9.30.1.0",
       "author": "Ignace Nyamagana Butera",
       "group": "league",
       "name": "csv",
-      "version": "9.30.0",
+      "version": "9.30.1",
       "description": "CSV data manipulation made easy in PHP",
       "licenses": [
         {
@@ -2606,17 +2606,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/csv@9.30.0",
+      "purl": "pkg:composer/league/csv@9.30.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/csv/zipball/710d3c7db4a50691951b0465a10c552e08a56c07",
+          "url": "https://api.github.com/repos/thephpleague/csv/zipball/1f06e189bb56e5b5ab86b52b5d484ade97b64797",
           "type": "distribution",
-          "comment": "dist reference: 710d3c7db4a50691951b0465a10c552e08a56c07"
+          "comment": "dist reference: 1f06e189bb56e5b5ab86b52b5d484ade97b64797"
         },
         {
           "url": "https://github.com/thephpleague/csv.git",
           "type": "vcs",
-          "comment": "source reference: 710d3c7db4a50691951b0465a10c552e08a56c07"
+          "comment": "source reference: 1f06e189bb56e5b5ab86b52b5d484ade97b64797"
         },
         {
           "url": "https://csv.thephpleague.com",
@@ -2647,11 +2647,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "710d3c7db4a50691951b0465a10c552e08a56c07"
+          "value": "1f06e189bb56e5b5ab86b52b5d484ade97b64797"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "710d3c7db4a50691951b0465a10c552e08a56c07"
+          "value": "1f06e189bb56e5b5ab86b52b5d484ade97b64797"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14810,10 +14810,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "webonyx/graphql-php-15.39.0.0",
+      "bom-ref": "webonyx/graphql-php-15.43.0.0",
       "group": "webonyx",
       "name": "graphql-php",
-      "version": "v15.39.0",
+      "version": "v15.43.0",
       "description": "A PHP port of GraphQL reference implementation",
       "licenses": [
         {
@@ -14823,17 +14823,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/webonyx/graphql-php@v15.39.0",
+      "purl": "pkg:composer/webonyx/graphql-php@v15.43.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/efa6b239d48f9ebe37ac0407d04a091b3685a869",
+          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/46c339b13a6e4e3c3699c88c5e356bd9267ac79f",
           "type": "distribution",
-          "comment": "dist reference: efa6b239d48f9ebe37ac0407d04a091b3685a869"
+          "comment": "dist reference: 46c339b13a6e4e3c3699c88c5e356bd9267ac79f"
         },
         {
           "url": "https://github.com/webonyx/graphql-php.git",
           "type": "vcs",
-          "comment": "source reference: efa6b239d48f9ebe37ac0407d04a091b3685a869"
+          "comment": "source reference: 46c339b13a6e4e3c3699c88c5e356bd9267ac79f"
         },
         {
           "url": "https://github.com/webonyx/graphql-php",
@@ -14846,7 +14846,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/webonyx/graphql-php/tree/v15.39.0",
+          "url": "https://github.com/webonyx/graphql-php/tree/v15.43.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14854,11 +14854,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "efa6b239d48f9ebe37ac0407d04a091b3685a869"
+          "value": "46c339b13a6e4e3c3699c88c5e356bd9267ac79f"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "efa6b239d48f9ebe37ac0407d04a091b3685a869"
+          "value": "46c339b13a6e4e3c3699c88c5e356bd9267ac79f"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,7 +14984,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev e99420f",
+      "version": "2026.3.x-dev fec419f",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14994,15 +14994,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20e99420f",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20fec419f",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "e99420f723e64fbed5420edff59ffa6fb90f1e7f"
+          "value": "fec419fed69869ca0edc6b016be46efe018be2e4"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "e99420f723e64fbed5420edff59ffa6fb90f1e7f"
+          "value": "fec419fed69869ca0edc6b016be46efe018be2e4"
         },
         {
           "name": "cdx:composer:package:type",
@@ -562836,7 +562836,7 @@
       ]
     },
     {
-      "ref": "league/csv-9.30.0.0"
+      "ref": "league/csv-9.30.1.0"
     },
     {
       "ref": "league/event-3.0.3.0",
@@ -563223,7 +563223,7 @@
         "pimcore/pimcore-2026.3.7.0",
         "pimcore/studio-backend-bundle-2026.3.7.0",
         "pimcore/studio-ui-bundle-2026.3.7.0",
-        "webonyx/graphql-php-15.39.0.0"
+        "webonyx/graphql-php-15.43.0.0"
       ]
     },
     {
@@ -563462,7 +563462,7 @@
         "guzzlehttp/guzzle-7.17.0.0",
         "http-interop/http-factory-guzzle-1.2.1.0",
         "knplabs/knp-paginator-bundle-6.11.0.0",
-        "league/csv-9.30.0.0",
+        "league/csv-9.30.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
         "league/html-to-markdown-5.2.3.0",
@@ -563609,7 +563609,7 @@
       "ref": "pimcore/studio-backend-bundle-2026.3.7.0",
       "dependsOn": [
         "lcobucci/jwt-5.7.0.0",
-        "league/csv-9.30.0.0",
+        "league/csv-9.30.1.0",
         "league/oauth2-server-9.5.0.0",
         "nesbot/carbon-3.15.1.0",
         "php-http/discovery-1.21.0.0",
@@ -564442,7 +564442,7 @@
       ]
     },
     {
-      "ref": "webonyx/graphql-php-15.39.0.0"
+      "ref": "webonyx/graphql-php-15.43.0.0"
     },
     {
       "ref": "willdurand/jsonp-callback-validator-2.0.0.0"
