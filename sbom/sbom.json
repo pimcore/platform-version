@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:472a0943-3dbc-4ba7-837d-c3f5f62dc50d",
+  "serialNumber": "urn:uuid:0d4f9421-29de-4fee-a8b9-48da26272238",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-02T00:04:31Z",
+    "timestamp": "2026-12-03T00:05:47Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 596b2f7",
+      "version": "2026.3.x-dev 9b6a5df",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20596b2f7",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%209b6a5df",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "596b2f7537217b496cd2357626f87afe193b1148"
+          "value": "9b6a5df325848b45fe3078ab462f6d95697d91e2"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "596b2f7537217b496cd2357626f87afe193b1148"
+          "value": "9b6a5df325848b45fe3078ab462f6d95697d91e2"
         },
         {
           "name": "cdx:composer:package:type",
@@ -1836,11 +1836,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "fidry/cpu-core-counter-1.4.1.0",
+      "bom-ref": "fidry/cpu-core-counter-1.5.0.0",
       "author": "Th\u00E9o FIDRY",
       "group": "fidry",
       "name": "cpu-core-counter",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "description": "Tiny utility to get the number of CPU cores.",
       "licenses": [
         {
@@ -1850,17 +1850,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/fidry/cpu-core-counter@1.4.1",
+      "purl": "pkg:composer/fidry/cpu-core-counter@1.5.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/d384a7d0d6e67aa497327260ca95023e92dc2032",
+          "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/89ae8704b52a5a762789503878ed632fc172b3cc",
           "type": "distribution",
-          "comment": "dist reference: d384a7d0d6e67aa497327260ca95023e92dc2032"
+          "comment": "dist reference: 89ae8704b52a5a762789503878ed632fc172b3cc"
         },
         {
           "url": "https://github.com/theofidry/cpu-core-counter.git",
           "type": "vcs",
-          "comment": "source reference: d384a7d0d6e67aa497327260ca95023e92dc2032"
+          "comment": "source reference: 89ae8704b52a5a762789503878ed632fc172b3cc"
         },
         {
           "url": "https://github.com/theofidry/cpu-core-counter/issues",
@@ -1868,7 +1868,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/theofidry/cpu-core-counter/tree/1.4.1",
+          "url": "https://github.com/theofidry/cpu-core-counter/tree/1.5.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -1876,11 +1876,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "d384a7d0d6e67aa497327260ca95023e92dc2032"
+          "value": "89ae8704b52a5a762789503878ed632fc172b3cc"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "d384a7d0d6e67aa497327260ca95023e92dc2032"
+          "value": "89ae8704b52a5a762789503878ed632fc172b3cc"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4409,11 +4409,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "nesbot/carbon-3.15.1.0",
+      "bom-ref": "nesbot/carbon-3.15.2.0",
       "author": "Brian Nesbitt, kylekatarnls",
       "group": "nesbot",
       "name": "carbon",
-      "version": "3.15.1",
+      "version": "3.15.2",
       "description": "An API extension for DateTime that supports 281 different languages.",
       "licenses": [
         {
@@ -4423,17 +4423,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/nesbot/carbon@3.15.1",
+      "purl": "pkg:composer/nesbot/carbon@3.15.2",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+          "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
           "type": "distribution",
-          "comment": "dist reference: ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+          "comment": "dist reference: 43b160763c066ffa86450b215fde6253e5c866b1"
         },
         {
           "url": "https://github.com/CarbonPHP/carbon.git",
           "type": "vcs",
-          "comment": "source reference: ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+          "comment": "source reference: 43b160763c066ffa86450b215fde6253e5c866b1"
         },
         {
           "url": "https://carbonphp.github.io/carbon/",
@@ -4459,11 +4459,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+          "value": "43b160763c066ffa86450b215fde6253e5c866b1"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+          "value": "43b160763c066ffa86450b215fde6253e5c866b1"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7490,10 +7490,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/portal-ui-kit-2026.3.6.0",
+      "bom-ref": "pimcore/portal-ui-kit-2026.3.8.0",
       "group": "pimcore",
       "name": "portal-ui-kit",
-      "version": "v2026.3.6",
+      "version": "v2026.3.8",
       "description": "Portal UI Kit \u2014 the reusable Studio-stack host framework for building standalone Portal Engine (and other) frontends. Ships the @pimcore/portal-ui-kit facade package under frontend/. This package contains no PHP: it exists purely to distribute that frontend to consumers, the same way pimcore/studio-ui-bundle distributes its own assets/ tree.",
       "licenses": [
         {
@@ -7503,20 +7503,20 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/portal-ui-kit@v2026.3.6",
+      "purl": "pkg:composer/pimcore/portal-ui-kit@v2026.3.8",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/portal-ui-kit/2026.3.6.0/r74ee266654b1a8c096efd6583a6385a17f4b1895.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/portal-ui-kit/2026.3.8.0/r2c5bd8b0b1459e74b691605ed0fd70940c1639f2.zip",
           "type": "distribution",
-          "comment": "dist reference: 74ee266654b1a8c096efd6583a6385a17f4b1895"
+          "comment": "dist reference: 2c5bd8b0b1459e74b691605ed0fd70940c1639f2"
         },
         {
-          "url": "https://api.github.com/repos/pimcore/portal-ui-kit/zipball/74ee266654b1a8c096efd6583a6385a17f4b1895",
+          "url": "https://api.github.com/repos/pimcore/portal-ui-kit/zipball/2c5bd8b0b1459e74b691605ed0fd70940c1639f2",
           "type": "distribution",
-          "comment": "dist reference: 74ee266654b1a8c096efd6583a6385a17f4b1895"
+          "comment": "dist reference: 2c5bd8b0b1459e74b691605ed0fd70940c1639f2"
         },
         {
-          "url": "https://github.com/pimcore/portal-ui-kit/tree/v2026.3.6",
+          "url": "https://github.com/pimcore/portal-ui-kit/tree/v2026.3.8",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7529,11 +7529,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "74ee266654b1a8c096efd6583a6385a17f4b1895"
+          "value": "2c5bd8b0b1459e74b691605ed0fd70940c1639f2"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "74ee266654b1a8c096efd6583a6385a17f4b1895"
+          "value": "2c5bd8b0b1459e74b691605ed0fd70940c1639f2"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14810,10 +14810,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "webonyx/graphql-php-15.43.0.0",
+      "bom-ref": "webonyx/graphql-php-15.44.3.0",
       "group": "webonyx",
       "name": "graphql-php",
-      "version": "v15.43.0",
+      "version": "v15.44.3",
       "description": "A PHP port of GraphQL reference implementation",
       "licenses": [
         {
@@ -14823,17 +14823,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/webonyx/graphql-php@v15.43.0",
+      "purl": "pkg:composer/webonyx/graphql-php@v15.44.3",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/46c339b13a6e4e3c3699c88c5e356bd9267ac79f",
+          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/7b1a52a52d0959f06b21212a36fe2c0afdb209aa",
           "type": "distribution",
-          "comment": "dist reference: 46c339b13a6e4e3c3699c88c5e356bd9267ac79f"
+          "comment": "dist reference: 7b1a52a52d0959f06b21212a36fe2c0afdb209aa"
         },
         {
           "url": "https://github.com/webonyx/graphql-php.git",
           "type": "vcs",
-          "comment": "source reference: 46c339b13a6e4e3c3699c88c5e356bd9267ac79f"
+          "comment": "source reference: 7b1a52a52d0959f06b21212a36fe2c0afdb209aa"
         },
         {
           "url": "https://github.com/webonyx/graphql-php",
@@ -14846,7 +14846,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/webonyx/graphql-php/tree/v15.43.0",
+          "url": "https://github.com/webonyx/graphql-php/tree/v15.44.3",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14854,11 +14854,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "46c339b13a6e4e3c3699c88c5e356bd9267ac79f"
+          "value": "7b1a52a52d0959f06b21212a36fe2c0afdb209aa"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "46c339b13a6e4e3c3699c88c5e356bd9267ac79f"
+          "value": "7b1a52a52d0959f06b21212a36fe2c0afdb209aa"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,7 +14984,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 596b2f7",
+      "version": "2026.3.x-dev 9b6a5df",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14994,15 +14994,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20596b2f7",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%209b6a5df",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "596b2f7537217b496cd2357626f87afe193b1148"
+          "value": "9b6a5df325848b45fe3078ab462f6d95697d91e2"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "596b2f7537217b496cd2357626f87afe193b1148"
+          "value": "9b6a5df325848b45fe3078ab462f6d95697d91e2"
         },
         {
           "name": "cdx:composer:package:type",
@@ -562749,7 +562749,7 @@
       ]
     },
     {
-      "ref": "fidry/cpu-core-counter-1.4.1.0"
+      "ref": "fidry/cpu-core-counter-1.5.0.0"
     },
     {
       "ref": "friendsofphp/proxy-manager-lts-1.0.19.0",
@@ -563002,7 +563002,7 @@
       "ref": "neitanod/forceutf8-2.0.4.0"
     },
     {
-      "ref": "nesbot/carbon-3.15.1.0",
+      "ref": "nesbot/carbon-3.15.2.0",
       "dependsOn": [
         "carbonphp/carbon-doctrine-types-3.2.1.0",
         "psr/clock-1.0.0.0",
@@ -563154,7 +563154,7 @@
     {
       "ref": "pimcore/asset-metadata-class-definitions-2026.3.8.0",
       "dependsOn": [
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/generic-data-index-bundle-2026.3.8.0",
         "pimcore/pimcore-2026.3.8.0",
@@ -563168,7 +563168,7 @@
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "doctrine/orm-3.8.0.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "phpoffice/phpspreadsheet-5.12.0.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/generic-data-index-bundle-2026.3.8.0",
@@ -563202,7 +563202,7 @@
         "guzzlehttp/guzzle-7.17.2.0",
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.11.0.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "openspout/openspout-4.33.0.0",
         "pear/archive_tar-1.6.1.0",
         "pimcore/number-sequence-generator-2026.3.0.0",
@@ -563219,11 +563219,11 @@
     {
       "ref": "pimcore/data-hub-2026.3.8.0",
       "dependsOn": [
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/studio-backend-bundle-2026.3.8.0",
         "pimcore/studio-ui-bundle-2026.3.8.0",
-        "webonyx/graphql-php-15.43.0.0"
+        "webonyx/graphql-php-15.44.3.0"
       ]
     },
     {
@@ -563232,7 +563232,7 @@
         "dragonmantank/cron-expression-3.6.1.0",
         "league/flysystem-bundle-3.7.1.0",
         "league/flysystem-sftp-v3-3.36.0.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/data-hub-2026.3.8.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/pimcore-2026.3.8.0",
@@ -563243,7 +563243,7 @@
     {
       "ref": "pimcore/data-hub-productsup-2026.3.4.0",
       "dependsOn": [
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/data-hub-2026.3.8.0",
         "pimcore/data-hub-file-export-2026.3.4.0",
         "pimcore/ecommerce-framework-bundle-2026.3.8.0",
@@ -563259,7 +563259,7 @@
       "dependsOn": [
         "doctrine/annotations-2.0.2.0",
         "mcp/sdk-0.7.1.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/data-hub-2026.3.8.0",
         "pimcore/elasticsearch-client-2026.3.0.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
@@ -563276,7 +563276,7 @@
     {
       "ref": "pimcore/data-hub-webhooks-2026.3.4.0",
       "dependsOn": [
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/data-hub-2026.3.8.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/pimcore-2026.3.8.0",
@@ -563293,7 +563293,7 @@
         "dragonmantank/cron-expression-3.6.1.0",
         "league/flysystem-sftp-v3-3.36.0.0",
         "mtdowling/jmespath.php-2.11.0.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "phpoffice/phpspreadsheet-5.12.0.0",
         "pimcore/data-hub-2026.3.8.0",
         "pimcore/pimcore-2026.3.8.0",
@@ -563332,7 +563332,7 @@
       "dependsOn": [
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.11.0.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/generic-data-index-bundle-2026.3.8.0",
         "pimcore/personalization-bundle-2026.3.6.0",
         "pimcore/pimcore-2026.3.8.0",
@@ -563374,7 +563374,7 @@
         "doctrine/orm-3.8.0.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-local-3.35.3.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/elasticsearch-client-2026.3.0.0",
         "pimcore/opensearch-client-2026.3.4.0",
         "pimcore/pimcore-2026.3.8.0",
@@ -563471,7 +563471,7 @@
         "mpratt/embera-2.0.44.0",
         "myclabs/deep-copy-1.14.0.0",
         "neitanod/forceutf8-2.0.4.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "onnov/detect-encoding-2.0.0.0",
         "pear/net_url2-2.2.3.0",
         "php-http/discovery-1.21.0.0",
@@ -563543,13 +563543,13 @@
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.11.0.0",
         "myclabs/php-enum-1.8.5.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/asset-metadata-class-definitions-2026.3.8.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/frontend-permission-toolkit-bundle-2026.3.0.0",
         "pimcore/generic-data-index-bundle-2026.3.8.0",
         "pimcore/pimcore-2026.3.8.0",
-        "pimcore/portal-ui-kit-2026.3.6.0",
+        "pimcore/portal-ui-kit-2026.3.8.0",
         "pimcore/statistics-explorer-2026.3.4.0",
         "pimcore/studio-backend-bundle-2026.3.8.0",
         "pimcore/studio-ui-bundle-2026.3.8.0",
@@ -563562,7 +563562,7 @@
       ]
     },
     {
-      "ref": "pimcore/portal-ui-kit-2026.3.6.0",
+      "ref": "pimcore/portal-ui-kit-2026.3.8.0",
       "dependsOn": [
         "pimcore/studio-ui-bundle-2026.3.8.0"
       ]
@@ -563611,7 +563611,7 @@
         "lcobucci/jwt-5.7.0.0",
         "league/csv-9.30.1.0",
         "league/oauth2-server-9.5.0.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "php-http/discovery-1.21.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "phpoffice/phpspreadsheet-5.12.0.0",
@@ -563661,7 +563661,7 @@
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "mashape/unirest-php-3.0.4.0",
-        "nesbot/carbon-3.15.1.0",
+        "nesbot/carbon-3.15.2.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/studio-backend-bundle-2026.3.8.0",
@@ -564431,7 +564431,7 @@
     {
       "ref": "webmozarts/console-parallelization-2.3.1.0",
       "dependsOn": [
-        "fidry/cpu-core-counter-1.4.1.0",
+        "fidry/cpu-core-counter-1.5.0.0",
         "nikic/iter-2.4.1.0",
         "psr/log-3.0.2.0",
         "symfony/console-7.4.24.0",
@@ -564442,7 +564442,7 @@
       ]
     },
     {
-      "ref": "webonyx/graphql-php-15.43.0.0"
+      "ref": "webonyx/graphql-php-15.44.3.0"
     },
     {
       "ref": "willdurand/jsonp-callback-validator-2.0.0.0"
@@ -564481,7 +564481,7 @@
         "pimcore/personalization-bundle-2026.3.6.0",
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/portal-engine-2026.3.8.0",
-        "pimcore/portal-ui-kit-2026.3.6.0",
+        "pimcore/portal-ui-kit-2026.3.8.0",
         "pimcore/quill-bundle-2026.3.6.0",
         "pimcore/static-resolver-bundle-2026.3.4.0",
         "pimcore/statistics-explorer-2026.3.4.0",
