@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:0d4f9421-29de-4fee-a8b9-48da26272238",
+  "serialNumber": "urn:uuid:4b705573-6f42-483f-8e57-736bb554d85c",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-03T00:05:47Z",
+    "timestamp": "2026-12-04T00:04:53Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 9b6a5df",
+      "version": "2026.3.x-dev dc61555",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%209b6a5df",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20dc61555",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "9b6a5df325848b45fe3078ab462f6d95697d91e2"
+          "value": "dc615550678fe7e963f294b370b7aa84ad70c1e3"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "9b6a5df325848b45fe3078ab462f6d95697d91e2"
+          "value": "dc615550678fe7e963f294b370b7aa84ad70c1e3"
         },
         {
           "name": "cdx:composer:package:type",
@@ -6101,10 +6101,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "phpstan/phpdoc-parser-2.6.0.0",
+      "bom-ref": "phpstan/phpdoc-parser-2.6.1.0",
       "group": "phpstan",
       "name": "phpdoc-parser",
-      "version": "2.6.0",
+      "version": "2.6.1",
       "description": "PHPDoc parser with support for nullable, intersection and generic types",
       "licenses": [
         {
@@ -6114,17 +6114,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/phpstan/phpdoc-parser@2.6.0",
+      "purl": "pkg:composer/phpstan/phpdoc-parser@2.6.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/516c0ce982f41343e4bb18dd6aa503a2d1fa72d0",
+          "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/1bc0488cf416c438c4b2194bebf57840f16c1eb6",
           "type": "distribution",
-          "comment": "dist reference: 516c0ce982f41343e4bb18dd6aa503a2d1fa72d0"
+          "comment": "dist reference: 1bc0488cf416c438c4b2194bebf57840f16c1eb6"
         },
         {
           "url": "https://github.com/phpstan/phpdoc-parser.git",
           "type": "vcs",
-          "comment": "source reference: 516c0ce982f41343e4bb18dd6aa503a2d1fa72d0"
+          "comment": "source reference: 1bc0488cf416c438c4b2194bebf57840f16c1eb6"
         },
         {
           "url": "https://github.com/phpstan/phpdoc-parser/issues",
@@ -6132,7 +6132,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/phpstan/phpdoc-parser/tree/2.6.0",
+          "url": "https://github.com/phpstan/phpdoc-parser/tree/2.6.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -6140,11 +6140,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "516c0ce982f41343e4bb18dd6aa503a2d1fa72d0"
+          "value": "1bc0488cf416c438c4b2194bebf57840f16c1eb6"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "516c0ce982f41343e4bb18dd6aa503a2d1fa72d0"
+          "value": "1bc0488cf416c438c4b2194bebf57840f16c1eb6"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14153,10 +14153,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "tinymce/tinymce-8.11.0.0",
+      "bom-ref": "tinymce/tinymce-8.11.1.0",
       "group": "tinymce",
       "name": "tinymce",
-      "version": "8.11.0",
+      "version": "8.11.1",
       "description": "Web based JavaScript HTML WYSIWYG editor control.",
       "licenses": [
         {
@@ -14166,17 +14166,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/tinymce/tinymce@8.11.0",
+      "purl": "pkg:composer/tinymce/tinymce@8.11.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/tinymce/tinymce-dist/zipball/c3b7b02cbf7bde14582c5e41eb0a82112ca52269",
+          "url": "https://api.github.com/repos/tinymce/tinymce-dist/zipball/adce78c25c191077a35bb6cd8f7dc0f75308eb05",
           "type": "distribution",
-          "comment": "dist reference: c3b7b02cbf7bde14582c5e41eb0a82112ca52269"
+          "comment": "dist reference: adce78c25c191077a35bb6cd8f7dc0f75308eb05"
         },
         {
           "url": "https://github.com/tinymce/tinymce-dist.git",
           "type": "vcs",
-          "comment": "source reference: c3b7b02cbf7bde14582c5e41eb0a82112ca52269"
+          "comment": "source reference: adce78c25c191077a35bb6cd8f7dc0f75308eb05"
         },
         {
           "url": "https://www.tiny.cloud/",
@@ -14184,7 +14184,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/tinymce/tinymce-dist/tree/8.11.0",
+          "url": "https://github.com/tinymce/tinymce-dist/tree/8.11.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14192,11 +14192,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "c3b7b02cbf7bde14582c5e41eb0a82112ca52269"
+          "value": "adce78c25c191077a35bb6cd8f7dc0f75308eb05"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "c3b7b02cbf7bde14582c5e41eb0a82112ca52269"
+          "value": "adce78c25c191077a35bb6cd8f7dc0f75308eb05"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14810,10 +14810,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "webonyx/graphql-php-15.44.3.0",
+      "bom-ref": "webonyx/graphql-php-15.49.0.0",
       "group": "webonyx",
       "name": "graphql-php",
-      "version": "v15.44.3",
+      "version": "v15.49.0",
       "description": "A PHP port of GraphQL reference implementation",
       "licenses": [
         {
@@ -14823,17 +14823,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/webonyx/graphql-php@v15.44.3",
+      "purl": "pkg:composer/webonyx/graphql-php@v15.49.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/7b1a52a52d0959f06b21212a36fe2c0afdb209aa",
+          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/2dc041cb18c211b67edb80916daf31f807b6405b",
           "type": "distribution",
-          "comment": "dist reference: 7b1a52a52d0959f06b21212a36fe2c0afdb209aa"
+          "comment": "dist reference: 2dc041cb18c211b67edb80916daf31f807b6405b"
         },
         {
           "url": "https://github.com/webonyx/graphql-php.git",
           "type": "vcs",
-          "comment": "source reference: 7b1a52a52d0959f06b21212a36fe2c0afdb209aa"
+          "comment": "source reference: 2dc041cb18c211b67edb80916daf31f807b6405b"
         },
         {
           "url": "https://github.com/webonyx/graphql-php",
@@ -14846,7 +14846,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/webonyx/graphql-php/tree/v15.44.3",
+          "url": "https://github.com/webonyx/graphql-php/tree/v15.49.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14854,11 +14854,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "7b1a52a52d0959f06b21212a36fe2c0afdb209aa"
+          "value": "2dc041cb18c211b67edb80916daf31f807b6405b"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "7b1a52a52d0959f06b21212a36fe2c0afdb209aa"
+          "value": "2dc041cb18c211b67edb80916daf31f807b6405b"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,7 +14984,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 9b6a5df",
+      "version": "2026.3.x-dev dc61555",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14994,15 +14994,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%209b6a5df",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20dc61555",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "9b6a5df325848b45fe3078ab462f6d95697d91e2"
+          "value": "dc615550678fe7e963f294b370b7aa84ad70c1e3"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "9b6a5df325848b45fe3078ab462f6d95697d91e2"
+          "value": "dc615550678fe7e963f294b370b7aa84ad70c1e3"
         },
         {
           "name": "cdx:composer:package:type",
@@ -563115,7 +563115,7 @@
         "doctrine/deprecations-1.2.0.0",
         "phpdocumentor/reflection-common-2.2.1.0",
         "phpdocumentor/type-resolver-2.1.0.0",
-        "phpstan/phpdoc-parser-2.6.0.0",
+        "phpstan/phpdoc-parser-2.6.1.0",
         "webmozart/assert-2.5.1.0"
       ]
     },
@@ -563124,7 +563124,7 @@
       "dependsOn": [
         "doctrine/deprecations-1.2.0.0",
         "phpdocumentor/reflection-common-2.2.1.0",
-        "phpstan/phpdoc-parser-2.6.0.0"
+        "phpstan/phpdoc-parser-2.6.1.0"
       ]
     },
     {
@@ -563149,7 +563149,7 @@
       ]
     },
     {
-      "ref": "phpstan/phpdoc-parser-2.6.0.0"
+      "ref": "phpstan/phpdoc-parser-2.6.1.0"
     },
     {
       "ref": "pimcore/asset-metadata-class-definitions-2026.3.8.0",
@@ -563223,7 +563223,7 @@
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/studio-backend-bundle-2026.3.8.0",
         "pimcore/studio-ui-bundle-2026.3.8.0",
-        "webonyx/graphql-php-15.44.3.0"
+        "webonyx/graphql-php-15.49.0.0"
       ]
     },
     {
@@ -563653,7 +563653,7 @@
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/studio-backend-bundle-2026.3.8.0",
         "pimcore/studio-ui-bundle-2026.3.8.0",
-        "tinymce/tinymce-8.11.0.0"
+        "tinymce/tinymce-8.11.1.0"
       ]
     },
     {
@@ -564366,7 +564366,7 @@
       ]
     },
     {
-      "ref": "tinymce/tinymce-8.11.0.0"
+      "ref": "tinymce/tinymce-8.11.1.0"
     },
     {
       "ref": "translations-com/globallink-connect-api-php-4.18.6.0"
@@ -564442,7 +564442,7 @@
       ]
     },
     {
-      "ref": "webonyx/graphql-php-15.44.3.0"
+      "ref": "webonyx/graphql-php-15.49.0.0"
     },
     {
       "ref": "willdurand/jsonp-callback-validator-2.0.0.0"
@@ -564451,7 +564451,7 @@
       "ref": "zircote/swagger-php-5.5.2.0",
       "dependsOn": [
         "nikic/php-parser-5.10.0.0",
-        "phpstan/phpdoc-parser-2.6.0.0",
+        "phpstan/phpdoc-parser-2.6.1.0",
         "psr/log-3.0.2.0",
         "symfony/finder-7.4.25.0",
         "symfony/yaml-7.4.25.0"
