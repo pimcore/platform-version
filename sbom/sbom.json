@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:4b705573-6f42-483f-8e57-736bb554d85c",
+  "serialNumber": "urn:uuid:1453c558-9998-45ee-ac21-02619dd874fa",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-04T00:04:53Z",
+    "timestamp": "2026-12-05T00:04:07Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev dc61555",
+      "version": "2026.3.x-dev 06c0981",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20dc61555",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2006c0981",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "dc615550678fe7e963f294b370b7aa84ad70c1e3"
+          "value": "06c09811187dafe6cdeaf21fa21ce8c538778c63"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "dc615550678fe7e963f294b370b7aa84ad70c1e3"
+          "value": "06c09811187dafe6cdeaf21fa21ce8c538778c63"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4758,11 +4758,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "open-telemetry/context-1.6.0.0",
+      "bom-ref": "open-telemetry/context-1.7.0.0",
       "author": "opentelemetry-php contributors",
       "group": "open-telemetry",
       "name": "context",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "description": "Context implementation for OpenTelemetry PHP.",
       "licenses": [
         {
@@ -4772,17 +4772,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/open-telemetry/context@1.6.0",
+      "purl": "pkg:composer/open-telemetry/context@1.7.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/opentelemetry-php/context/zipball/711e7291d9cf8a984c059c5afd926e45ab444b7f",
+          "url": "https://api.github.com/repos/opentelemetry-php/context/zipball/7105441b23cfa89fed4c701465648db7a973d945",
           "type": "distribution",
-          "comment": "dist reference: 711e7291d9cf8a984c059c5afd926e45ab444b7f"
+          "comment": "dist reference: 7105441b23cfa89fed4c701465648db7a973d945"
         },
         {
           "url": "https://github.com/opentelemetry-php/context.git",
           "type": "vcs",
-          "comment": "source reference: 711e7291d9cf8a984c059c5afd926e45ab444b7f"
+          "comment": "source reference: 7105441b23cfa89fed4c701465648db7a973d945"
         },
         {
           "url": "https://app.slack.com/client/T08PSQ7BQ/C01NFPCV44V",
@@ -4808,11 +4808,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "711e7291d9cf8a984c059c5afd926e45ab444b7f"
+          "value": "7105441b23cfa89fed4c701465648db7a973d945"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "711e7291d9cf8a984c059c5afd926e45ab444b7f"
+          "value": "7105441b23cfa89fed4c701465648db7a973d945"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14540,11 +14540,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "web-token/jwt-library-4.3.0.0",
+      "bom-ref": "web-token/jwt-library-4.3.1.0",
       "author": "Florent Morselli, All contributors",
       "group": "web-token",
       "name": "jwt-library",
-      "version": "4.3.0",
+      "version": "4.3.1",
       "description": "JWT library",
       "licenses": [
         {
@@ -14554,17 +14554,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/web-token/jwt-library@4.3.0",
+      "purl": "pkg:composer/web-token/jwt-library@4.3.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/web-token/jwt-library/zipball/62e5cad9675b9147522ad8d09e1addbea0887708",
+          "url": "https://api.github.com/repos/web-token/jwt-library/zipball/f04599474d46d782106b9656f3d4a89aa8868794",
           "type": "distribution",
-          "comment": "dist reference: 62e5cad9675b9147522ad8d09e1addbea0887708"
+          "comment": "dist reference: f04599474d46d782106b9656f3d4a89aa8868794"
         },
         {
           "url": "https://github.com/web-token/jwt-library.git",
           "type": "vcs",
-          "comment": "source reference: 62e5cad9675b9147522ad8d09e1addbea0887708"
+          "comment": "source reference: f04599474d46d782106b9656f3d4a89aa8868794"
         },
         {
           "url": "https://github.com/web-token",
@@ -14572,7 +14572,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/web-token/jwt-library/tree/4.3.0",
+          "url": "https://github.com/web-token/jwt-library/tree/4.3.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14580,11 +14580,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "62e5cad9675b9147522ad8d09e1addbea0887708"
+          "value": "f04599474d46d782106b9656f3d4a89aa8868794"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "62e5cad9675b9147522ad8d09e1addbea0887708"
+          "value": "f04599474d46d782106b9656f3d4a89aa8868794"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14594,11 +14594,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "web-token/jwt-rsa15-4.3.0.0",
+      "bom-ref": "web-token/jwt-rsa15-4.3.1.0",
       "author": "Florent Morselli, All contributors",
       "group": "web-token",
       "name": "jwt-rsa15",
-      "version": "4.3.0",
+      "version": "4.3.1",
       "description": "The RSA1_5 key encryption algorithm for the JWT Framework.",
       "licenses": [
         {
@@ -14608,7 +14608,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/web-token/jwt-rsa15@4.3.0",
+      "purl": "pkg:composer/web-token/jwt-rsa15@4.3.1",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/web-token/jwt-rsa15/zipball/a5b6ab912f9d9d775a09612e504a9d97c98bb644",
@@ -14626,7 +14626,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/web-token/jwt-rsa15/tree/4.3.0",
+          "url": "https://github.com/web-token/jwt-rsa15/tree/4.3.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14648,11 +14648,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "web-token/jwt-unsecured-4.3.0.0",
+      "bom-ref": "web-token/jwt-unsecured-4.3.1.0",
       "author": "Florent Morselli, All contributors",
       "group": "web-token",
       "name": "jwt-unsecured",
-      "version": "4.3.0",
+      "version": "4.3.1",
       "description": "Unsecured JWS (the \u0022none\u0022 algorithm) for the JWT Framework.",
       "licenses": [
         {
@@ -14662,7 +14662,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/web-token/jwt-unsecured@4.3.0",
+      "purl": "pkg:composer/web-token/jwt-unsecured@4.3.1",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/web-token/jwt-unsecured/zipball/0e092afc284993f80d57f7645385c212bb04f929",
@@ -14680,7 +14680,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/web-token/jwt-unsecured/tree/4.3.0",
+          "url": "https://github.com/web-token/jwt-unsecured/tree/4.3.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14810,10 +14810,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "webonyx/graphql-php-15.49.0.0",
+      "bom-ref": "webonyx/graphql-php-15.52.1.0",
       "group": "webonyx",
       "name": "graphql-php",
-      "version": "v15.49.0",
+      "version": "v15.52.1",
       "description": "A PHP port of GraphQL reference implementation",
       "licenses": [
         {
@@ -14823,17 +14823,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/webonyx/graphql-php@v15.49.0",
+      "purl": "pkg:composer/webonyx/graphql-php@v15.52.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/2dc041cb18c211b67edb80916daf31f807b6405b",
+          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/c173db0f9d454b43c400dd82de0f52b285ff8915",
           "type": "distribution",
-          "comment": "dist reference: 2dc041cb18c211b67edb80916daf31f807b6405b"
+          "comment": "dist reference: c173db0f9d454b43c400dd82de0f52b285ff8915"
         },
         {
           "url": "https://github.com/webonyx/graphql-php.git",
           "type": "vcs",
-          "comment": "source reference: 2dc041cb18c211b67edb80916daf31f807b6405b"
+          "comment": "source reference: c173db0f9d454b43c400dd82de0f52b285ff8915"
         },
         {
           "url": "https://github.com/webonyx/graphql-php",
@@ -14846,7 +14846,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/webonyx/graphql-php/tree/v15.49.0",
+          "url": "https://github.com/webonyx/graphql-php/tree/v15.52.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14854,11 +14854,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "2dc041cb18c211b67edb80916daf31f807b6405b"
+          "value": "c173db0f9d454b43c400dd82de0f52b285ff8915"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "2dc041cb18c211b67edb80916daf31f807b6405b"
+          "value": "c173db0f9d454b43c400dd82de0f52b285ff8915"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,7 +14984,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev dc61555",
+      "version": "2026.3.x-dev 06c0981",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14994,15 +14994,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20dc61555",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2006c0981",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "dc615550678fe7e963f294b370b7aa84ad70c1e3"
+          "value": "06c09811187dafe6cdeaf21fa21ce8c538778c63"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "dc615550678fe7e963f294b370b7aa84ad70c1e3"
+          "value": "06c09811187dafe6cdeaf21fa21ce8c538778c63"
         },
         {
           "name": "cdx:composer:package:type",
@@ -563027,12 +563027,12 @@
     {
       "ref": "open-telemetry/api-1.13.0.0",
       "dependsOn": [
-        "open-telemetry/context-1.6.0.0",
+        "open-telemetry/context-1.7.0.0",
         "psr/log-3.0.2.0"
       ]
     },
     {
-      "ref": "open-telemetry/context-1.6.0.0"
+      "ref": "open-telemetry/context-1.7.0.0"
     },
     {
       "ref": "opensearch-project/opensearch-php-2.3.1.0",
@@ -563223,7 +563223,7 @@
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/studio-backend-bundle-2026.3.8.0",
         "pimcore/studio-ui-bundle-2026.3.8.0",
-        "webonyx/graphql-php-15.49.0.0"
+        "webonyx/graphql-php-15.52.1.0"
       ]
     },
     {
@@ -563418,7 +563418,7 @@
         "pimcore/studio-backend-bundle-2026.3.8.0",
         "pimcore/studio-ui-bundle-2026.3.8.0",
         "symfony/clock-7.4.21.0",
-        "web-token/jwt-library-4.3.0.0"
+        "web-token/jwt-library-4.3.1.0"
       ]
     },
     {
@@ -564404,25 +564404,25 @@
       "ref": "umpirsky/country-list-2.0.6.0"
     },
     {
-      "ref": "web-token/jwt-library-4.3.0.0",
+      "ref": "web-token/jwt-library-4.3.1.0",
       "dependsOn": [
         "brick/math-1.0.0.0",
         "psr/clock-1.0.0.0",
         "spomky-labs/pki-framework-1.6.3.0",
-        "web-token/jwt-rsa15-4.3.0.0",
-        "web-token/jwt-unsecured-4.3.0.0"
+        "web-token/jwt-rsa15-4.3.1.0",
+        "web-token/jwt-unsecured-4.3.1.0"
       ]
     },
     {
-      "ref": "web-token/jwt-rsa15-4.3.0.0",
+      "ref": "web-token/jwt-rsa15-4.3.1.0",
       "dependsOn": [
-        "web-token/jwt-library-4.3.0.0"
+        "web-token/jwt-library-4.3.1.0"
       ]
     },
     {
-      "ref": "web-token/jwt-unsecured-4.3.0.0",
+      "ref": "web-token/jwt-unsecured-4.3.1.0",
       "dependsOn": [
-        "web-token/jwt-library-4.3.0.0"
+        "web-token/jwt-library-4.3.1.0"
       ]
     },
     {
@@ -564442,7 +564442,7 @@
       ]
     },
     {
-      "ref": "webonyx/graphql-php-15.49.0.0"
+      "ref": "webonyx/graphql-php-15.52.1.0"
     },
     {
       "ref": "willdurand/jsonp-callback-validator-2.0.0.0"
