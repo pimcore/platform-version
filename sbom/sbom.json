@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:1453c558-9998-45ee-ac21-02619dd874fa",
+  "serialNumber": "urn:uuid:29f80a8a-124b-4ad1-9ca3-8d062faff354",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-05T00:04:07Z",
+    "timestamp": "2026-12-06T00:05:23Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 06c0981",
+      "version": "2026.3.x-dev d322815",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2006c0981",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20d322815",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "06c09811187dafe6cdeaf21fa21ce8c538778c63"
+          "value": "d322815d7c4a3a8331780d737a6699b0f9855584"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "06c09811187dafe6cdeaf21fa21ce8c538778c63"
+          "value": "d322815d7c4a3a8331780d737a6699b0f9855584"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2921,11 +2921,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/html-to-markdown-5.2.3.0",
+      "bom-ref": "league/html-to-markdown-5.2.4.0",
       "author": "Colin O\u0027Dell, Nick Cernis",
       "group": "league",
       "name": "html-to-markdown",
-      "version": "5.2.3",
+      "version": "5.2.4",
       "description": "An HTML-to-markdown conversion helper for PHP",
       "licenses": [
         {
@@ -2935,17 +2935,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/html-to-markdown@5.2.3",
+      "purl": "pkg:composer/league/html-to-markdown@5.2.4",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/905eb9374feee6cedf9b972fc47c7c26a86bbec1",
+          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/18ab72b9c26d25ad43107632e8448a63c67e7483",
           "type": "distribution",
-          "comment": "dist reference: 905eb9374feee6cedf9b972fc47c7c26a86bbec1"
+          "comment": "dist reference: 18ab72b9c26d25ad43107632e8448a63c67e7483"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown.git",
           "type": "vcs",
-          "comment": "source reference: 905eb9374feee6cedf9b972fc47c7c26a86bbec1"
+          "comment": "source reference: 18ab72b9c26d25ad43107632e8448a63c67e7483"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown",
@@ -2958,7 +2958,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.3",
+          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.4",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2966,11 +2966,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "905eb9374feee6cedf9b972fc47c7c26a86bbec1"
+          "value": "18ab72b9c26d25ad43107632e8448a63c67e7483"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "905eb9374feee6cedf9b972fc47c7c26a86bbec1"
+          "value": "18ab72b9c26d25ad43107632e8448a63c67e7483"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9687,11 +9687,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "spomky-labs/otphp-11.5.1.0",
+      "bom-ref": "spomky-labs/otphp-11.6.0.0",
       "author": "Florent Morselli, All contributors",
       "group": "spomky-labs",
       "name": "otphp",
-      "version": "11.5.1",
+      "version": "11.6.0",
       "description": "A PHP library for generating one time passwords according to RFC 4226 (HOTP Algorithm) and the RFC 6238 (TOTP Algorithm) and compatible with Google Authenticator",
       "licenses": [
         {
@@ -9701,17 +9701,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/spomky-labs/otphp@11.5.1",
+      "purl": "pkg:composer/spomky-labs/otphp@11.6.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/Spomky-Labs/otphp/zipball/16866d2206d6f0c0421294357da23a28b78852f7",
+          "url": "https://api.github.com/repos/Spomky-Labs/otphp/zipball/890d7d0110131899f1bf1c14663b9095d9c032e7",
           "type": "distribution",
-          "comment": "dist reference: 16866d2206d6f0c0421294357da23a28b78852f7"
+          "comment": "dist reference: 890d7d0110131899f1bf1c14663b9095d9c032e7"
         },
         {
           "url": "https://github.com/Spomky-Labs/otphp.git",
           "type": "vcs",
-          "comment": "source reference: 16866d2206d6f0c0421294357da23a28b78852f7"
+          "comment": "source reference: 890d7d0110131899f1bf1c14663b9095d9c032e7"
         },
         {
           "url": "https://github.com/Spomky-Labs/otphp",
@@ -9724,7 +9724,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/Spomky-Labs/otphp/tree/11.5.1",
+          "url": "https://github.com/Spomky-Labs/otphp/tree/11.6.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -9732,11 +9732,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "16866d2206d6f0c0421294357da23a28b78852f7"
+          "value": "890d7d0110131899f1bf1c14663b9095d9c032e7"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "16866d2206d6f0c0421294357da23a28b78852f7"
+          "value": "890d7d0110131899f1bf1c14663b9095d9c032e7"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9746,11 +9746,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "spomky-labs/pki-framework-1.6.3.0",
+      "bom-ref": "spomky-labs/pki-framework-1.6.4.0",
       "author": "Joni Eskelinen, Florent Morselli",
       "group": "spomky-labs",
       "name": "pki-framework",
-      "version": "1.6.3",
+      "version": "1.6.4",
       "description": "A PHP framework for managing Public Key Infrastructures. It comprises X.509 public key certificates, attribute certificates, certification requests and certification path validation.",
       "licenses": [
         {
@@ -9760,17 +9760,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/spomky-labs/pki-framework@1.6.3",
+      "purl": "pkg:composer/spomky-labs/pki-framework@1.6.4",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/Spomky-Labs/pki-framework/zipball/792e909d4e387adffe3c4f404451c7d57a3d2022",
+          "url": "https://api.github.com/repos/Spomky-Labs/pki-framework/zipball/7768557b0dfce77f4be5fa45085fedf195b3b589",
           "type": "distribution",
-          "comment": "dist reference: 792e909d4e387adffe3c4f404451c7d57a3d2022"
+          "comment": "dist reference: 7768557b0dfce77f4be5fa45085fedf195b3b589"
         },
         {
           "url": "https://github.com/Spomky-Labs/pki-framework.git",
           "type": "vcs",
-          "comment": "source reference: 792e909d4e387adffe3c4f404451c7d57a3d2022"
+          "comment": "source reference: 7768557b0dfce77f4be5fa45085fedf195b3b589"
         },
         {
           "url": "https://github.com/spomky-labs/pki-framework",
@@ -9783,7 +9783,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/Spomky-Labs/pki-framework/tree/1.6.3",
+          "url": "https://github.com/Spomky-Labs/pki-framework/tree/1.6.4",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -9791,11 +9791,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "792e909d4e387adffe3c4f404451c7d57a3d2022"
+          "value": "7768557b0dfce77f4be5fa45085fedf195b3b589"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "792e909d4e387adffe3c4f404451c7d57a3d2022"
+          "value": "7768557b0dfce77f4be5fa45085fedf195b3b589"
         },
         {
           "name": "cdx:composer:package:type",
@@ -11881,11 +11881,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "symfony/polyfill-intl-grapheme-1.43.3.0",
+      "bom-ref": "symfony/polyfill-intl-grapheme-1.44.1.0",
       "author": "Nicolas Grekas, Symfony Community",
       "group": "symfony",
       "name": "polyfill-intl-grapheme",
-      "version": "v1.43.3",
+      "version": "v1.44.1",
       "description": "Symfony polyfill for intl\u0027s grapheme_* functions",
       "licenses": [
         {
@@ -11895,17 +11895,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/symfony/polyfill-intl-grapheme@v1.43.3",
+      "purl": "pkg:composer/symfony/polyfill-intl-grapheme@v1.44.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/5a8f33c87aeecffce24e721b5064fab05f4becf8",
+          "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
           "type": "distribution",
-          "comment": "dist reference: 5a8f33c87aeecffce24e721b5064fab05f4becf8"
+          "comment": "dist reference: 68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9"
         },
         {
           "url": "https://github.com/symfony/polyfill-intl-grapheme.git",
           "type": "vcs",
-          "comment": "source reference: 5a8f33c87aeecffce24e721b5064fab05f4becf8"
+          "comment": "source reference: 68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9"
         },
         {
           "url": "https://symfony.com",
@@ -11913,7 +11913,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.43.3",
+          "url": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.44.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -11921,11 +11921,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "5a8f33c87aeecffce24e721b5064fab05f4becf8"
+          "value": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "5a8f33c87aeecffce24e721b5064fab05f4becf8"
+          "value": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9"
         },
         {
           "name": "cdx:composer:package:type",
@@ -11935,11 +11935,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "symfony/polyfill-intl-icu-1.43.3.0",
+      "bom-ref": "symfony/polyfill-intl-icu-1.44.1.0",
       "author": "Nicolas Grekas, Symfony Community",
       "group": "symfony",
       "name": "polyfill-intl-icu",
-      "version": "v1.43.3",
+      "version": "v1.44.1",
       "description": "Symfony polyfill for intl\u0027s ICU-related data and classes",
       "licenses": [
         {
@@ -11949,17 +11949,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/symfony/polyfill-intl-icu@v1.43.3",
+      "purl": "pkg:composer/symfony/polyfill-intl-icu@v1.44.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/symfony/polyfill-intl-icu/zipball/aad9cd259a9a4d2810e7ba778ed093bbd76a5ab9",
+          "url": "https://api.github.com/repos/symfony/polyfill-intl-icu/zipball/db3908fddc18608cda2443a800ec8b0d1549ce06",
           "type": "distribution",
-          "comment": "dist reference: aad9cd259a9a4d2810e7ba778ed093bbd76a5ab9"
+          "comment": "dist reference: db3908fddc18608cda2443a800ec8b0d1549ce06"
         },
         {
           "url": "https://github.com/symfony/polyfill-intl-icu.git",
           "type": "vcs",
-          "comment": "source reference: aad9cd259a9a4d2810e7ba778ed093bbd76a5ab9"
+          "comment": "source reference: db3908fddc18608cda2443a800ec8b0d1549ce06"
         },
         {
           "url": "https://symfony.com",
@@ -11967,7 +11967,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/symfony/polyfill-intl-icu/tree/v1.43.3",
+          "url": "https://github.com/symfony/polyfill-intl-icu/tree/v1.44.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -11975,11 +11975,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "aad9cd259a9a4d2810e7ba778ed093bbd76a5ab9"
+          "value": "db3908fddc18608cda2443a800ec8b0d1549ce06"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "aad9cd259a9a4d2810e7ba778ed093bbd76a5ab9"
+          "value": "db3908fddc18608cda2443a800ec8b0d1549ce06"
         },
         {
           "name": "cdx:composer:package:type",
@@ -12097,11 +12097,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "symfony/polyfill-mbstring-1.43.3.0",
+      "bom-ref": "symfony/polyfill-mbstring-1.44.1.0",
       "author": "Nicolas Grekas, Symfony Community",
       "group": "symfony",
       "name": "polyfill-mbstring",
-      "version": "v1.43.3",
+      "version": "v1.44.1",
       "description": "Symfony polyfill for the Mbstring extension",
       "licenses": [
         {
@@ -12111,17 +12111,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/symfony/polyfill-mbstring@v1.43.3",
+      "purl": "pkg:composer/symfony/polyfill-mbstring@v1.44.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+          "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
           "type": "distribution",
-          "comment": "dist reference: 122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+          "comment": "dist reference: 405fab322b57b5de45db8af1b1ef00d2190c8637"
         },
         {
           "url": "https://github.com/symfony/polyfill-mbstring.git",
           "type": "vcs",
-          "comment": "source reference: 122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+          "comment": "source reference: 405fab322b57b5de45db8af1b1ef00d2190c8637"
         },
         {
           "url": "https://symfony.com",
@@ -12129,7 +12129,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3",
+          "url": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -12137,11 +12137,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+          "value": "405fab322b57b5de45db8af1b1ef00d2190c8637"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+          "value": "405fab322b57b5de45db8af1b1ef00d2190c8637"
         },
         {
           "name": "cdx:composer:package:type",
@@ -12205,11 +12205,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "symfony/polyfill-php83-1.43.0.0",
+      "bom-ref": "symfony/polyfill-php83-1.44.1.0",
       "author": "Nicolas Grekas, Symfony Community",
       "group": "symfony",
       "name": "polyfill-php83",
-      "version": "v1.43.0",
+      "version": "v1.44.1",
       "description": "Symfony polyfill backporting some PHP 8.3\u002B features to lower PHP versions",
       "licenses": [
         {
@@ -12219,17 +12219,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/symfony/polyfill-php83@v1.43.0",
+      "purl": "pkg:composer/symfony/polyfill-php83@v1.44.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/80ccff923a8d61f73ebe9da0aa94e25232f004ce",
+          "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
           "type": "distribution",
-          "comment": "dist reference: 80ccff923a8d61f73ebe9da0aa94e25232f004ce"
+          "comment": "dist reference: 8d93f651f4021e21a5f4bf8d993062bd7665d1b0"
         },
         {
           "url": "https://github.com/symfony/polyfill-php83.git",
           "type": "vcs",
-          "comment": "source reference: 80ccff923a8d61f73ebe9da0aa94e25232f004ce"
+          "comment": "source reference: 8d93f651f4021e21a5f4bf8d993062bd7665d1b0"
         },
         {
           "url": "https://symfony.com",
@@ -12237,7 +12237,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/symfony/polyfill-php83/tree/v1.43.0",
+          "url": "https://github.com/symfony/polyfill-php83/tree/v1.44.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -12245,11 +12245,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "80ccff923a8d61f73ebe9da0aa94e25232f004ce"
+          "value": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "80ccff923a8d61f73ebe9da0aa94e25232f004ce"
+          "value": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0"
         },
         {
           "name": "cdx:composer:package:type",
@@ -12367,11 +12367,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "symfony/polyfill-php86-1.43.0.0",
+      "bom-ref": "symfony/polyfill-php86-1.44.1.0",
       "author": "Nicolas Grekas, Symfony Community",
       "group": "symfony",
       "name": "polyfill-php86",
-      "version": "v1.43.0",
+      "version": "v1.44.1",
       "description": "Symfony polyfill backporting some PHP 8.6\u002B features to lower PHP versions",
       "licenses": [
         {
@@ -12381,17 +12381,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/symfony/polyfill-php86@v1.43.0",
+      "purl": "pkg:composer/symfony/polyfill-php86@v1.44.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/symfony/polyfill-php86/zipball/8840df45b24f33a49dc419fa18dc0057231ae1d8",
+          "url": "https://api.github.com/repos/symfony/polyfill-php86/zipball/f21550b79a9ab7aafc90c05837329890eed078af",
           "type": "distribution",
-          "comment": "dist reference: 8840df45b24f33a49dc419fa18dc0057231ae1d8"
+          "comment": "dist reference: f21550b79a9ab7aafc90c05837329890eed078af"
         },
         {
           "url": "https://github.com/symfony/polyfill-php86.git",
           "type": "vcs",
-          "comment": "source reference: 8840df45b24f33a49dc419fa18dc0057231ae1d8"
+          "comment": "source reference: f21550b79a9ab7aafc90c05837329890eed078af"
         },
         {
           "url": "https://symfony.com",
@@ -12399,7 +12399,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/symfony/polyfill-php86/tree/v1.43.0",
+          "url": "https://github.com/symfony/polyfill-php86/tree/v1.44.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -12407,11 +12407,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "8840df45b24f33a49dc419fa18dc0057231ae1d8"
+          "value": "f21550b79a9ab7aafc90c05837329890eed078af"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "8840df45b24f33a49dc419fa18dc0057231ae1d8"
+          "value": "f21550b79a9ab7aafc90c05837329890eed078af"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,7 +14984,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 06c0981",
+      "version": "2026.3.x-dev d322815",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14994,15 +14994,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2006c0981",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20d322815",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "06c09811187dafe6cdeaf21fa21ce8c538778c63"
+          "value": "d322815d7c4a3a8331780d737a6699b0f9855584"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "06c09811187dafe6cdeaf21fa21ce8c538778c63"
+          "value": "d322815d7c4a3a8331780d737a6699b0f9855584"
         },
         {
           "name": "cdx:composer:package:type",
@@ -562608,7 +562608,7 @@
       "ref": "doctrine/collections-3.1.1.0",
       "dependsOn": [
         "doctrine/deprecations-1.2.0.0",
-        "symfony/polyfill-php86-1.43.0.0"
+        "symfony/polyfill-php86-1.44.1.0"
       ]
     },
     {
@@ -562689,7 +562689,7 @@
         "doctrine/persistence-3.4.5.0",
         "psr/cache-3.0.0.0",
         "symfony/console-7.4.24.0",
-        "symfony/polyfill-php86-1.43.0.0",
+        "symfony/polyfill-php86-1.44.1.0",
         "symfony/var-exporter-7.4.22.0"
       ]
     },
@@ -562877,7 +562877,7 @@
       ]
     },
     {
-      "ref": "league/html-to-markdown-5.2.3.0"
+      "ref": "league/html-to-markdown-5.2.4.0"
     },
     {
       "ref": "league/mime-type-detection-1.17.0.0"
@@ -562986,7 +562986,7 @@
     {
       "ref": "mtdowling/jmespath.php-2.11.0.0",
       "dependsOn": [
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -563007,7 +563007,7 @@
         "carbonphp/carbon-doctrine-types-3.2.1.0",
         "psr/clock-1.0.0.0",
         "symfony/clock-7.4.21.0",
-        "symfony/polyfill-mbstring-1.43.3.0",
+        "symfony/polyfill-mbstring-1.44.1.0",
         "symfony/polyfill-time-1.42.0.0",
         "symfony/translation-7.4.24.0"
       ]
@@ -563465,7 +563465,7 @@
         "league/csv-9.30.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
-        "league/html-to-markdown-5.2.3.0",
+        "league/html-to-markdown-5.2.4.0",
         "matthiasmullie/minify-1.3.76.0",
         "monolog/monolog-3.13.0.0",
         "mpratt/embera-2.0.44.0",
@@ -563834,7 +563834,7 @@
       "ref": "scheb/2fa-google-authenticator-8.9.0.0",
       "dependsOn": [
         "scheb/2fa-bundle-8.9.0.0",
-        "spomky-labs/otphp-11.5.1.0"
+        "spomky-labs/otphp-11.6.0.0"
       ]
     },
     {
@@ -563845,14 +563845,14 @@
       ]
     },
     {
-      "ref": "spomky-labs/otphp-11.5.1.0",
+      "ref": "spomky-labs/otphp-11.6.0.0",
       "dependsOn": [
         "paragonie/constant_time_encoding-3.1.5.0",
         "psr/clock-1.0.0.0"
       ]
     },
     {
-      "ref": "spomky-labs/pki-framework-1.6.3.0",
+      "ref": "spomky-labs/pki-framework-1.6.4.0",
       "dependsOn": [
         "brick/math-1.0.0.0"
       ]
@@ -563887,7 +563887,7 @@
       "ref": "symfony/clock-7.4.21.0",
       "dependsOn": [
         "psr/clock-1.0.0.0",
-        "symfony/polyfill-php83-1.43.0.0"
+        "symfony/polyfill-php83-1.44.1.0"
       ]
     },
     {
@@ -563900,7 +563900,7 @@
     {
       "ref": "symfony/console-7.4.24.0",
       "dependsOn": [
-        "symfony/polyfill-mbstring-1.43.3.0",
+        "symfony/polyfill-mbstring-1.44.1.0",
         "symfony/string-7.4.25.0"
       ]
     },
@@ -563938,7 +563938,7 @@
         "doctrine/event-manager-2.1.1.0",
         "doctrine/persistence-3.4.5.0",
         "symfony/polyfill-ctype-1.37.0.0",
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -563953,7 +563953,7 @@
       "dependsOn": [
         "masterminds/html5-2.12.0.0",
         "symfony/polyfill-ctype-1.37.0.0",
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -563977,7 +563977,7 @@
       "ref": "symfony/filesystem-7.4.25.0",
       "dependsOn": [
         "symfony/polyfill-ctype-1.37.0.0",
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -563989,8 +563989,8 @@
         "symfony/event-dispatcher-7.4.17.0",
         "symfony/options-resolver-7.4.22.0",
         "symfony/polyfill-ctype-1.37.0.0",
-        "symfony/polyfill-intl-icu-1.43.3.0",
-        "symfony/polyfill-mbstring-1.43.3.0",
+        "symfony/polyfill-intl-icu-1.44.1.0",
+        "symfony/polyfill-mbstring-1.44.1.0",
         "symfony/property-access-7.4.25.0"
       ]
     },
@@ -564006,7 +564006,7 @@
         "symfony/finder-7.4.25.0",
         "symfony/http-foundation-7.4.25.0",
         "symfony/http-kernel-7.4.25.0",
-        "symfony/polyfill-mbstring-1.43.3.0",
+        "symfony/polyfill-mbstring-1.44.1.0",
         "symfony/polyfill-php85-1.44.0.0",
         "symfony/routing-7.4.24.0"
       ]
@@ -564022,13 +564022,13 @@
       "ref": "symfony/http-client-7.4.25.0",
       "dependsOn": [
         "psr/log-3.0.2.0",
-        "symfony/polyfill-php83-1.43.0.0"
+        "symfony/polyfill-php83-1.44.1.0"
       ]
     },
     {
       "ref": "symfony/http-foundation-7.4.25.0",
       "dependsOn": [
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -564091,7 +564091,7 @@
       "ref": "symfony/mime-7.4.24.0",
       "dependsOn": [
         "symfony/polyfill-intl-idn-1.43.0.0",
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -564130,10 +564130,10 @@
       "ref": "symfony/polyfill-ctype-1.37.0.0"
     },
     {
-      "ref": "symfony/polyfill-intl-grapheme-1.43.3.0"
+      "ref": "symfony/polyfill-intl-grapheme-1.44.1.0"
     },
     {
-      "ref": "symfony/polyfill-intl-icu-1.43.3.0"
+      "ref": "symfony/polyfill-intl-icu-1.44.1.0"
     },
     {
       "ref": "symfony/polyfill-intl-idn-1.43.0.0",
@@ -564145,13 +564145,13 @@
       "ref": "symfony/polyfill-intl-normalizer-1.43.0.0"
     },
     {
-      "ref": "symfony/polyfill-mbstring-1.43.3.0"
+      "ref": "symfony/polyfill-mbstring-1.44.1.0"
     },
     {
       "ref": "symfony/polyfill-php80-1.43.0.0"
     },
     {
-      "ref": "symfony/polyfill-php83-1.43.0.0"
+      "ref": "symfony/polyfill-php83-1.44.1.0"
     },
     {
       "ref": "symfony/polyfill-php84-1.43.0.0"
@@ -564160,7 +564160,7 @@
       "ref": "symfony/polyfill-php85-1.44.0.0"
     },
     {
-      "ref": "symfony/polyfill-php86-1.43.0.0"
+      "ref": "symfony/polyfill-php86-1.44.1.0"
     },
     {
       "ref": "symfony/polyfill-time-1.42.0.0"
@@ -564239,7 +564239,7 @@
         "symfony/event-dispatcher-7.4.17.0",
         "symfony/http-foundation-7.4.25.0",
         "symfony/http-kernel-7.4.25.0",
-        "symfony/polyfill-mbstring-1.43.3.0",
+        "symfony/polyfill-mbstring-1.44.1.0",
         "symfony/property-access-7.4.25.0",
         "symfony/security-core-7.4.25.0"
       ]
@@ -564258,9 +564258,9 @@
       "ref": "symfony/string-7.4.25.0",
       "dependsOn": [
         "symfony/polyfill-ctype-1.37.0.0",
-        "symfony/polyfill-intl-grapheme-1.43.3.0",
+        "symfony/polyfill-intl-grapheme-1.44.1.0",
         "symfony/polyfill-intl-normalizer-1.43.0.0",
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -564272,7 +564272,7 @@
     {
       "ref": "symfony/translation-7.4.24.0",
       "dependsOn": [
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -564308,14 +564308,14 @@
       "ref": "symfony/validator-7.4.25.0",
       "dependsOn": [
         "symfony/polyfill-ctype-1.37.0.0",
-        "symfony/polyfill-mbstring-1.43.3.0",
-        "symfony/polyfill-php83-1.43.0.0"
+        "symfony/polyfill-mbstring-1.44.1.0",
+        "symfony/polyfill-php83-1.44.1.0"
       ]
     },
     {
       "ref": "symfony/var-dumper-7.4.24.0",
       "dependsOn": [
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -564397,7 +564397,7 @@
       "ref": "twig/twig-3.31.1.0",
       "dependsOn": [
         "symfony/polyfill-ctype-1.37.0.0",
-        "symfony/polyfill-mbstring-1.43.3.0"
+        "symfony/polyfill-mbstring-1.44.1.0"
       ]
     },
     {
@@ -564408,7 +564408,7 @@
       "dependsOn": [
         "brick/math-1.0.0.0",
         "psr/clock-1.0.0.0",
-        "spomky-labs/pki-framework-1.6.3.0",
+        "spomky-labs/pki-framework-1.6.4.0",
         "web-token/jwt-rsa15-4.3.1.0",
         "web-token/jwt-unsecured-4.3.1.0"
       ]
