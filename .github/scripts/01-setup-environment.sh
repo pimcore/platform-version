@@ -93,6 +93,10 @@ echo ">>> Copying configuration files..."
 mkdir -p "${PROJECT_PATH}/src/Installer"
 cp "${FILES_DIR}/ApiTestProfile.php" "${PROJECT_PATH}/src/Installer/"
 
+# Pin Direct Edit to protocol 1: its default (2) needs the Studio OAuth server and breaks the kernel boot without it.
+mkdir -p "${PROJECT_PATH}/config/packages"
+cp "${FILES_DIR}/ci_direct_edit_protocol.php" "${PROJECT_PATH}/config/packages/"
+
 cp "${FILES_DIR}/docker-compose.yaml" "${PROJECT_PATH}/docker-compose.yaml"
 if [[ "$CI_MODE" == true ]]; then
     cp "${FILES_DIR}/docker-compose.ci.yaml" "${PROJECT_PATH}/docker-compose.override.yaml"
