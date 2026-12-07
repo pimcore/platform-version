@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:29f80a8a-124b-4ad1-9ca3-8d062faff354",
+  "serialNumber": "urn:uuid:91f4c346-0352-4c11-bad4-c4043f463e0a",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-06T00:05:23Z",
+    "timestamp": "2026-12-07T00:05:00Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev d322815",
+      "version": "2026.3.x-dev 0aa669e",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20d322815",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%200aa669e",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "d322815d7c4a3a8331780d737a6699b0f9855584"
+          "value": "0aa669e50b13f6acee0dee21aa896f66bad00079"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "d322815d7c4a3a8331780d737a6699b0f9855584"
+          "value": "0aa669e50b13f6acee0dee21aa896f66bad00079"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2234,11 +2234,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/psr7-2.13.6.0",
+      "bom-ref": "guzzlehttp/psr7-2.13.7.0",
       "author": "Graham Campbell, Michael Dowling, George Mponos, Tobias Nyholm, M\u00E1rk S\u00E1gi-Kaz\u00E1r, Tobias Schultze, M\u00E1rk S\u00E1gi-Kaz\u00E1r",
       "group": "guzzlehttp",
       "name": "psr7",
-      "version": "2.13.6",
+      "version": "2.13.7",
       "description": "PSR-7 message implementation that also provides common utility methods",
       "licenses": [
         {
@@ -2248,17 +2248,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/psr7@2.13.6",
+      "purl": "pkg:composer/guzzlehttp/psr7@2.13.7",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/psr7/zipball/2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2",
+          "url": "https://api.github.com/repos/guzzle/psr7/zipball/efbd6638fa19e42cefbe89ed4f3467ed473991bb",
           "type": "distribution",
-          "comment": "dist reference: 2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2"
+          "comment": "dist reference: efbd6638fa19e42cefbe89ed4f3467ed473991bb"
         },
         {
           "url": "https://github.com/guzzle/psr7.git",
           "type": "vcs",
-          "comment": "source reference: 2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2"
+          "comment": "source reference: efbd6638fa19e42cefbe89ed4f3467ed473991bb"
         },
         {
           "url": "https://github.com/guzzle/psr7/issues",
@@ -2266,7 +2266,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/psr7/tree/2.13.6",
+          "url": "https://github.com/guzzle/psr7/tree/2.13.7",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2274,11 +2274,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2"
+          "value": "efbd6638fa19e42cefbe89ed4f3467ed473991bb"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2"
+          "value": "efbd6638fa19e42cefbe89ed4f3467ed473991bb"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2401,11 +2401,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "knplabs/knp-paginator-bundle-6.11.0.0",
+      "bom-ref": "knplabs/knp-paginator-bundle-6.12.0.0",
       "author": "KnpLabs Team, Symfony Community",
       "group": "knplabs",
       "name": "knp-paginator-bundle",
-      "version": "v6.11.0",
+      "version": "v6.12.0",
       "description": "Paginator bundle for Symfony to automate pagination and simplify sorting and other features",
       "licenses": [
         {
@@ -2415,17 +2415,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/knplabs/knp-paginator-bundle@v6.11.0",
+      "purl": "pkg:composer/knplabs/knp-paginator-bundle@v6.12.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/KnpLabs/KnpPaginatorBundle/zipball/a91a854720df2dbfd04cbf8c44c3dad6ce22fdca",
+          "url": "https://api.github.com/repos/KnpLabs/KnpPaginatorBundle/zipball/f77900cbdd63113b59936d4fadbf2bece6c87739",
           "type": "distribution",
-          "comment": "dist reference: a91a854720df2dbfd04cbf8c44c3dad6ce22fdca"
+          "comment": "dist reference: f77900cbdd63113b59936d4fadbf2bece6c87739"
         },
         {
           "url": "https://github.com/KnpLabs/KnpPaginatorBundle.git",
           "type": "vcs",
-          "comment": "source reference: a91a854720df2dbfd04cbf8c44c3dad6ce22fdca"
+          "comment": "source reference: f77900cbdd63113b59936d4fadbf2bece6c87739"
         },
         {
           "url": "https://github.com/KnpLabs/KnpPaginatorBundle",
@@ -2438,7 +2438,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/KnpLabs/KnpPaginatorBundle/tree/v6.11.0",
+          "url": "https://github.com/KnpLabs/KnpPaginatorBundle/tree/v6.12.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2446,11 +2446,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a91a854720df2dbfd04cbf8c44c3dad6ce22fdca"
+          "value": "f77900cbdd63113b59936d4fadbf2bece6c87739"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a91a854720df2dbfd04cbf8c44c3dad6ce22fdca"
+          "value": "f77900cbdd63113b59936d4fadbf2bece6c87739"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,7 +14984,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev d322815",
+      "version": "2026.3.x-dev 0aa669e",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14994,15 +14994,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20d322815",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%200aa669e",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "d322815d7c4a3a8331780d737a6699b0f9855584"
+          "value": "0aa669e50b13f6acee0dee21aa896f66bad00079"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "d322815d7c4a3a8331780d737a6699b0f9855584"
+          "value": "0aa669e50b13f6acee0dee21aa896f66bad00079"
         },
         {
           "name": "cdx:composer:package:type",
@@ -562777,7 +562777,7 @@
     {
       "ref": "gotenberg/gotenberg-php-2.27.0.0",
       "dependsOn": [
-        "guzzlehttp/psr7-2.13.6.0",
+        "guzzlehttp/psr7-2.13.7.0",
         "php-http/discovery-1.21.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-message-2.0.0.0"
@@ -562787,7 +562787,7 @@
       "ref": "guzzlehttp/guzzle-7.17.2.0",
       "dependsOn": [
         "guzzlehttp/promises-2.6.2.0",
-        "guzzlehttp/psr7-2.13.6.0",
+        "guzzlehttp/psr7-2.13.7.0",
         "psr/http-client-1.0.3.0",
         "symfony/polyfill-php80-1.43.0.0"
       ]
@@ -562796,7 +562796,7 @@
       "ref": "guzzlehttp/promises-2.6.2.0"
     },
     {
-      "ref": "guzzlehttp/psr7-2.13.6.0",
+      "ref": "guzzlehttp/psr7-2.13.7.0",
       "dependsOn": [
         "psr/http-factory-1.1.0.0",
         "psr/http-message-2.0.0.0",
@@ -562807,7 +562807,7 @@
     {
       "ref": "http-interop/http-factory-guzzle-1.2.1.0",
       "dependsOn": [
-        "guzzlehttp/psr7-2.13.6.0",
+        "guzzlehttp/psr7-2.13.7.0",
         "psr/http-factory-1.1.0.0"
       ]
     },
@@ -562815,7 +562815,7 @@
       "ref": "knplabs/knp-components-5.3.0.0"
     },
     {
-      "ref": "knplabs/knp-paginator-bundle-6.11.0.0",
+      "ref": "knplabs/knp-paginator-bundle-6.12.0.0",
       "dependsOn": [
         "knplabs/knp-components-5.3.0.0",
         "symfony/config-7.4.24.0",
@@ -562886,7 +562886,7 @@
       "ref": "league/oauth2-client-2.9.1.0",
       "dependsOn": [
         "guzzlehttp/guzzle-7.17.2.0",
-        "guzzlehttp/psr7-2.13.6.0"
+        "guzzlehttp/psr7-2.13.7.0"
       ]
     },
     {
@@ -563201,7 +563201,7 @@
         "drewm/mailchimp-api-2.5.4.0",
         "guzzlehttp/guzzle-7.17.2.0",
         "knplabs/knp-components-5.3.0.0",
-        "knplabs/knp-paginator-bundle-6.11.0.0",
+        "knplabs/knp-paginator-bundle-6.12.0.0",
         "nesbot/carbon-3.15.2.0",
         "openspout/openspout-4.33.0.0",
         "pear/archive_tar-1.6.1.0",
@@ -563331,7 +563331,7 @@
       "ref": "pimcore/ecommerce-framework-bundle-2026.3.8.0",
       "dependsOn": [
         "knplabs/knp-components-5.3.0.0",
-        "knplabs/knp-paginator-bundle-6.11.0.0",
+        "knplabs/knp-paginator-bundle-6.12.0.0",
         "nesbot/carbon-3.15.2.0",
         "pimcore/generic-data-index-bundle-2026.3.8.0",
         "pimcore/personalization-bundle-2026.3.6.0",
@@ -563461,7 +563461,7 @@
         "gotenberg/gotenberg-php-2.27.0.0",
         "guzzlehttp/guzzle-7.17.2.0",
         "http-interop/http-factory-guzzle-1.2.1.0",
-        "knplabs/knp-paginator-bundle-6.11.0.0",
+        "knplabs/knp-paginator-bundle-6.12.0.0",
         "league/csv-9.30.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
@@ -563541,7 +563541,7 @@
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "knplabs/knp-components-5.3.0.0",
-        "knplabs/knp-paginator-bundle-6.11.0.0",
+        "knplabs/knp-paginator-bundle-6.12.0.0",
         "myclabs/php-enum-1.8.5.0",
         "nesbot/carbon-3.15.2.0",
         "pimcore/asset-metadata-class-definitions-2026.3.8.0",
