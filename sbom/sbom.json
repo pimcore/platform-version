@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:91f4c346-0352-4c11-bad4-c4043f463e0a",
+  "serialNumber": "urn:uuid:d6dc660c-7789-443c-86b3-eaeb3ebc3db0",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-07T00:05:00Z",
+    "timestamp": "2026-12-08T00:04:33Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 0aa669e",
+      "version": "2026.3.x-dev f625fa7",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%200aa669e",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20f625fa7",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "0aa669e50b13f6acee0dee21aa896f66bad00079"
+          "value": "f625fa7d846f785167f7828ec0cb11f5749717c0"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "0aa669e50b13f6acee0dee21aa896f66bad00079"
+          "value": "f625fa7d846f785167f7828ec0cb11f5749717c0"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2126,11 +2126,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/guzzle-7.17.2.0",
+      "bom-ref": "guzzlehttp/guzzle-7.17.4.0",
       "author": "Graham Campbell, Michael Dowling, Jeremy Lindblom, George Mponos, Tobias Nyholm, M\u00E1rk S\u00E1gi-Kaz\u00E1r, Tobias Schultze",
       "group": "guzzlehttp",
       "name": "guzzle",
-      "version": "7.17.2",
+      "version": "7.17.4",
       "description": "Guzzle is a PHP HTTP client library",
       "licenses": [
         {
@@ -2140,17 +2140,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/guzzle@7.17.2",
+      "purl": "pkg:composer/guzzlehttp/guzzle@7.17.4",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
+          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3",
           "type": "distribution",
-          "comment": "dist reference: fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
+          "comment": "dist reference: 12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
         },
         {
           "url": "https://github.com/guzzle/guzzle.git",
           "type": "vcs",
-          "comment": "source reference: fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
+          "comment": "source reference: 12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
         },
         {
           "url": "https://github.com/guzzle/guzzle/issues",
@@ -2158,7 +2158,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/guzzle/tree/7.17.2",
+          "url": "https://github.com/guzzle/guzzle/tree/7.17.4",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2166,11 +2166,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
+          "value": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
+          "value": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
         },
         {
           "name": "cdx:composer:package:type",
@@ -6365,10 +6365,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/data-hub-2026.3.8.0",
+      "bom-ref": "pimcore/data-hub-2026.3.9.0",
       "group": "pimcore",
       "name": "data-hub",
-      "version": "v2026.3.8",
+      "version": "v2026.3.9",
       "description": "Pimcore Datahub",
       "licenses": [
         {
@@ -6378,17 +6378,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/data-hub@v2026.3.8",
+      "purl": "pkg:composer/pimcore/data-hub@v2026.3.9",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/pimcore/data-hub/zipball/2a6e6ed9e2372067254a2fe5e1288c2c7db13bb9",
+          "url": "https://api.github.com/repos/pimcore/data-hub/zipball/db040a3777bec50fddc73079e9c2701931b79032",
           "type": "distribution",
-          "comment": "dist reference: 2a6e6ed9e2372067254a2fe5e1288c2c7db13bb9"
+          "comment": "dist reference: db040a3777bec50fddc73079e9c2701931b79032"
         },
         {
           "url": "https://github.com/pimcore/data-hub.git",
           "type": "vcs",
-          "comment": "source reference: 2a6e6ed9e2372067254a2fe5e1288c2c7db13bb9"
+          "comment": "source reference: db040a3777bec50fddc73079e9c2701931b79032"
         },
         {
           "url": "https://github.com/pimcore/data-hub/issues",
@@ -6396,7 +6396,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/data-hub/tree/v2026.3.8",
+          "url": "https://github.com/pimcore/data-hub/tree/v2026.3.9",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -6404,11 +6404,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "2a6e6ed9e2372067254a2fe5e1288c2c7db13bb9"
+          "value": "db040a3777bec50fddc73079e9c2701931b79032"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "2a6e6ed9e2372067254a2fe5e1288c2c7db13bb9"
+          "value": "db040a3777bec50fddc73079e9c2701931b79032"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,7 +14984,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 0aa669e",
+      "version": "2026.3.x-dev f625fa7",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14994,15 +14994,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%200aa669e",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20f625fa7",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "0aa669e50b13f6acee0dee21aa896f66bad00079"
+          "value": "f625fa7d846f785167f7828ec0cb11f5749717c0"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "0aa669e50b13f6acee0dee21aa896f66bad00079"
+          "value": "f625fa7d846f785167f7828ec0cb11f5749717c0"
         },
         {
           "name": "cdx:composer:package:type",
@@ -562732,7 +562732,7 @@
       "ref": "elasticsearch/elasticsearch-8.19.0.0",
       "dependsOn": [
         "elastic/transport-8.11.1.0",
-        "guzzlehttp/guzzle-7.17.2.0",
+        "guzzlehttp/guzzle-7.17.4.0",
         "psr/http-client-1.0.3.0",
         "psr/http-message-2.0.0.0",
         "psr/log-3.0.2.0"
@@ -562784,7 +562784,7 @@
       ]
     },
     {
-      "ref": "guzzlehttp/guzzle-7.17.2.0",
+      "ref": "guzzlehttp/guzzle-7.17.4.0",
       "dependsOn": [
         "guzzlehttp/promises-2.6.2.0",
         "guzzlehttp/psr7-2.13.7.0",
@@ -562885,7 +562885,7 @@
     {
       "ref": "league/oauth2-client-2.9.1.0",
       "dependsOn": [
-        "guzzlehttp/guzzle-7.17.2.0",
+        "guzzlehttp/guzzle-7.17.4.0",
         "guzzlehttp/psr7-2.13.7.0"
       ]
     },
@@ -563199,7 +563199,7 @@
         "doctrine/migrations-3.10.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
         "drewm/mailchimp-api-2.5.4.0",
-        "guzzlehttp/guzzle-7.17.2.0",
+        "guzzlehttp/guzzle-7.17.4.0",
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "nesbot/carbon-3.15.2.0",
@@ -563217,7 +563217,7 @@
       ]
     },
     {
-      "ref": "pimcore/data-hub-2026.3.8.0",
+      "ref": "pimcore/data-hub-2026.3.9.0",
       "dependsOn": [
         "nesbot/carbon-3.15.2.0",
         "pimcore/pimcore-2026.3.8.0",
@@ -563233,7 +563233,7 @@
         "league/flysystem-bundle-3.7.1.0",
         "league/flysystem-sftp-v3-3.36.0.0",
         "nesbot/carbon-3.15.2.0",
-        "pimcore/data-hub-2026.3.8.0",
+        "pimcore/data-hub-2026.3.9.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/studio-backend-bundle-2026.3.8.0",
@@ -563244,7 +563244,7 @@
       "ref": "pimcore/data-hub-productsup-2026.3.4.0",
       "dependsOn": [
         "nesbot/carbon-3.15.2.0",
-        "pimcore/data-hub-2026.3.8.0",
+        "pimcore/data-hub-2026.3.9.0",
         "pimcore/data-hub-file-export-2026.3.4.0",
         "pimcore/ecommerce-framework-bundle-2026.3.8.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
@@ -563260,7 +563260,7 @@
         "doctrine/annotations-2.0.2.0",
         "mcp/sdk-0.7.1.0",
         "nesbot/carbon-3.15.2.0",
-        "pimcore/data-hub-2026.3.8.0",
+        "pimcore/data-hub-2026.3.9.0",
         "pimcore/elasticsearch-client-2026.3.0.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/opensearch-client-2026.3.4.0",
@@ -563277,7 +563277,7 @@
       "ref": "pimcore/data-hub-webhooks-2026.3.4.0",
       "dependsOn": [
         "nesbot/carbon-3.15.2.0",
-        "pimcore/data-hub-2026.3.8.0",
+        "pimcore/data-hub-2026.3.9.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/static-resolver-bundle-2026.3.4.0",
@@ -563295,7 +563295,7 @@
         "mtdowling/jmespath.php-2.11.0.0",
         "nesbot/carbon-3.15.2.0",
         "phpoffice/phpspreadsheet-5.12.0.0",
-        "pimcore/data-hub-2026.3.8.0",
+        "pimcore/data-hub-2026.3.9.0",
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/studio-backend-bundle-2026.3.8.0",
         "pimcore/studio-ui-bundle-2026.3.8.0",
@@ -563387,7 +563387,7 @@
     {
       "ref": "pimcore/headless-documents-2026.3.8.0",
       "dependsOn": [
-        "pimcore/data-hub-2026.3.8.0",
+        "pimcore/data-hub-2026.3.9.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/static-resolver-bundle-2026.3.4.0",
@@ -563459,7 +563459,7 @@
         "egulias/email-validator-4.0.5.0",
         "friendsofsymfony/jsrouting-bundle-3.6.1.0",
         "gotenberg/gotenberg-php-2.27.0.0",
-        "guzzlehttp/guzzle-7.17.2.0",
+        "guzzlehttp/guzzle-7.17.4.0",
         "http-interop/http-factory-guzzle-1.2.1.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "league/csv-9.30.1.0",
@@ -563683,7 +563683,7 @@
     {
       "ref": "pimcore/workflow-automation-integration-bundle-2026.3.0.0",
       "dependsOn": [
-        "pimcore/data-hub-2026.3.8.0",
+        "pimcore/data-hub-2026.3.9.0",
         "pimcore/enterprise-subscription-tools-2026.3.6.0",
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/static-resolver-bundle-2026.3.4.0",
@@ -564464,7 +564464,7 @@
         "pimcore/backend-power-tools-bundle-2026.3.8.0",
         "pimcore/copilot-bundle-2026.3.8.0",
         "pimcore/customer-management-framework-bundle-2026.3.8.0",
-        "pimcore/data-hub-2026.3.8.0",
+        "pimcore/data-hub-2026.3.9.0",
         "pimcore/data-hub-file-export-2026.3.4.0",
         "pimcore/data-hub-productsup-2026.3.4.0",
         "pimcore/data-hub-simple-rest-2026.3.5.0",
