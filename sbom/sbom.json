@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:d6dc660c-7789-443c-86b3-eaeb3ebc3db0",
+  "serialNumber": "urn:uuid:9ef16e6d-2453-4ed1-ab15-db21f9150293",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-08T00:04:33Z",
+    "timestamp": "2026-12-09T00:04:31Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev f625fa7",
+      "version": "2026.3.x-dev 5dd345a",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20f625fa7",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%205dd345a",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "f625fa7d846f785167f7828ec0cb11f5749717c0"
+          "value": "5dd345a6dc9bc5dcb9651acf5e73a78525e94e42"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "f625fa7d846f785167f7828ec0cb11f5749717c0"
+          "value": "5dd345a6dc9bc5dcb9651acf5e73a78525e94e42"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2592,11 +2592,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/csv-9.30.1.0",
+      "bom-ref": "league/csv-9.31.0.0",
       "author": "Ignace Nyamagana Butera",
       "group": "league",
       "name": "csv",
-      "version": "9.30.1",
+      "version": "9.31.0",
       "description": "CSV data manipulation made easy in PHP",
       "licenses": [
         {
@@ -2606,17 +2606,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/csv@9.30.1",
+      "purl": "pkg:composer/league/csv@9.31.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/csv/zipball/1f06e189bb56e5b5ab86b52b5d484ade97b64797",
+          "url": "https://api.github.com/repos/thephpleague/csv/zipball/e11aa2ee8b2030e6f159c3fb3292e2015301d6be",
           "type": "distribution",
-          "comment": "dist reference: 1f06e189bb56e5b5ab86b52b5d484ade97b64797"
+          "comment": "dist reference: e11aa2ee8b2030e6f159c3fb3292e2015301d6be"
         },
         {
           "url": "https://github.com/thephpleague/csv.git",
           "type": "vcs",
-          "comment": "source reference: 1f06e189bb56e5b5ab86b52b5d484ade97b64797"
+          "comment": "source reference: e11aa2ee8b2030e6f159c3fb3292e2015301d6be"
         },
         {
           "url": "https://csv.thephpleague.com",
@@ -2647,11 +2647,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "1f06e189bb56e5b5ab86b52b5d484ade97b64797"
+          "value": "e11aa2ee8b2030e6f159c3fb3292e2015301d6be"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "1f06e189bb56e5b5ab86b52b5d484ade97b64797"
+          "value": "e11aa2ee8b2030e6f159c3fb3292e2015301d6be"
         },
         {
           "name": "cdx:composer:package:type",
@@ -3520,11 +3520,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "masterminds/html5-2.12.0.0",
+      "bom-ref": "masterminds/html5-2.13.0.0",
       "author": "Matt Butcher, Matt Farina, Asmir Mustafic",
       "group": "masterminds",
       "name": "html5",
-      "version": "2.12.0",
+      "version": "2.13.0",
       "description": "An HTML5 parser and serializer.",
       "licenses": [
         {
@@ -3534,17 +3534,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/masterminds/html5@2.12.0",
+      "purl": "pkg:composer/masterminds/html5@2.13.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/15e16663bd6f512352209d0e3a789c0a691c0d9b",
+          "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/a0d4fa584963d60c6abef6606e1f11ad91df07fd",
           "type": "distribution",
-          "comment": "dist reference: 15e16663bd6f512352209d0e3a789c0a691c0d9b"
+          "comment": "dist reference: a0d4fa584963d60c6abef6606e1f11ad91df07fd"
         },
         {
           "url": "https://github.com/Masterminds/html5-php.git",
           "type": "vcs",
-          "comment": "source reference: 15e16663bd6f512352209d0e3a789c0a691c0d9b"
+          "comment": "source reference: a0d4fa584963d60c6abef6606e1f11ad91df07fd"
         },
         {
           "url": "http://masterminds.github.io/html5-php",
@@ -3557,7 +3557,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/Masterminds/html5-php/tree/2.12.0",
+          "url": "https://github.com/Masterminds/html5-php/tree/2.13.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -3565,11 +3565,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "15e16663bd6f512352209d0e3a789c0a691c0d9b"
+          "value": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "15e16663bd6f512352209d0e3a789c0a691c0d9b"
+          "value": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14810,10 +14810,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "webonyx/graphql-php-15.52.1.0",
+      "bom-ref": "webonyx/graphql-php-15.52.5.0",
       "group": "webonyx",
       "name": "graphql-php",
-      "version": "v15.52.1",
+      "version": "v15.52.5",
       "description": "A PHP port of GraphQL reference implementation",
       "licenses": [
         {
@@ -14823,17 +14823,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/webonyx/graphql-php@v15.52.1",
+      "purl": "pkg:composer/webonyx/graphql-php@v15.52.5",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/c173db0f9d454b43c400dd82de0f52b285ff8915",
+          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/d34974c6b35d9dd8117866ff6f25cafae9c6fdcf",
           "type": "distribution",
-          "comment": "dist reference: c173db0f9d454b43c400dd82de0f52b285ff8915"
+          "comment": "dist reference: d34974c6b35d9dd8117866ff6f25cafae9c6fdcf"
         },
         {
           "url": "https://github.com/webonyx/graphql-php.git",
           "type": "vcs",
-          "comment": "source reference: c173db0f9d454b43c400dd82de0f52b285ff8915"
+          "comment": "source reference: d34974c6b35d9dd8117866ff6f25cafae9c6fdcf"
         },
         {
           "url": "https://github.com/webonyx/graphql-php",
@@ -14846,7 +14846,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/webonyx/graphql-php/tree/v15.52.1",
+          "url": "https://github.com/webonyx/graphql-php/tree/v15.52.5",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14854,11 +14854,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "c173db0f9d454b43c400dd82de0f52b285ff8915"
+          "value": "d34974c6b35d9dd8117866ff6f25cafae9c6fdcf"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "c173db0f9d454b43c400dd82de0f52b285ff8915"
+          "value": "d34974c6b35d9dd8117866ff6f25cafae9c6fdcf"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,7 +14984,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev f625fa7",
+      "version": "2026.3.x-dev 5dd345a",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14994,15 +14994,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20f625fa7",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%205dd345a",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "f625fa7d846f785167f7828ec0cb11f5749717c0"
+          "value": "5dd345a6dc9bc5dcb9651acf5e73a78525e94e42"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "f625fa7d846f785167f7828ec0cb11f5749717c0"
+          "value": "5dd345a6dc9bc5dcb9651acf5e73a78525e94e42"
         },
         {
           "name": "cdx:composer:package:type",
@@ -562836,7 +562836,7 @@
       ]
     },
     {
-      "ref": "league/csv-9.30.1.0"
+      "ref": "league/csv-9.31.0.0"
     },
     {
       "ref": "league/event-3.0.3.0",
@@ -562927,7 +562927,7 @@
       "ref": "mashape/unirest-php-3.0.4.0"
     },
     {
-      "ref": "masterminds/html5-2.12.0.0"
+      "ref": "masterminds/html5-2.13.0.0"
     },
     {
       "ref": "matomo/device-detector-6.5.2.0",
@@ -563223,7 +563223,7 @@
         "pimcore/pimcore-2026.3.8.0",
         "pimcore/studio-backend-bundle-2026.3.8.0",
         "pimcore/studio-ui-bundle-2026.3.8.0",
-        "webonyx/graphql-php-15.52.1.0"
+        "webonyx/graphql-php-15.52.5.0"
       ]
     },
     {
@@ -563462,7 +563462,7 @@
         "guzzlehttp/guzzle-7.17.4.0",
         "http-interop/http-factory-guzzle-1.2.1.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
-        "league/csv-9.30.1.0",
+        "league/csv-9.31.0.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
         "league/html-to-markdown-5.2.4.0",
@@ -563609,7 +563609,7 @@
       "ref": "pimcore/studio-backend-bundle-2026.3.8.0",
       "dependsOn": [
         "lcobucci/jwt-5.7.0.0",
-        "league/csv-9.30.1.0",
+        "league/csv-9.31.0.0",
         "league/oauth2-server-9.5.0.0",
         "nesbot/carbon-3.15.2.0",
         "php-http/discovery-1.21.0.0",
@@ -563951,7 +563951,7 @@
     {
       "ref": "symfony/dom-crawler-7.4.22.0",
       "dependsOn": [
-        "masterminds/html5-2.12.0.0",
+        "masterminds/html5-2.13.0.0",
         "symfony/polyfill-ctype-1.37.0.0",
         "symfony/polyfill-mbstring-1.44.1.0"
       ]
@@ -564015,7 +564015,7 @@
       "ref": "symfony/html-sanitizer-7.4.25.0",
       "dependsOn": [
         "league/uri-7.10.1.0",
-        "masterminds/html5-2.12.0.0"
+        "masterminds/html5-2.13.0.0"
       ]
     },
     {
@@ -564442,7 +564442,7 @@
       ]
     },
     {
-      "ref": "webonyx/graphql-php-15.52.1.0"
+      "ref": "webonyx/graphql-php-15.52.5.0"
     },
     {
       "ref": "willdurand/jsonp-callback-validator-2.0.0.0"
