@@ -6,13 +6,13 @@
 #   ./02-install-pimcore.sh <TOKEN> <PLATFORM_VERSION> [--ci]
 #
 #   TOKEN            Enterprise packagist token
-#   PLATFORM_VERSION e.g. 2026.3.x (release branch) or 2026.x (dev branch)
+#   PLATFORM_VERSION e.g. 2026.4.x (release branch) or 2026.x (dev branch)
 #   --ci             CI mode: use github-actions repo URL
 #
 set -euo pipefail
 
 TOKEN="${1:-}"
-PLATFORM_VERSION="${2:-2026.3.x}"
+PLATFORM_VERSION="${2:-2026.4.x}"
 CI_MODE=false
 for arg in "$@"; do [[ "$arg" == "--ci" ]] && CI_MODE=true; done
 
@@ -70,6 +70,10 @@ docker compose exec -T -- php composer config prefer-stable true
 
 # ─── Require enterprise bundles ───────────────────────────────────────────────
 echo ">>> Installing enterprise bundles via composer..."
+# Seven pimcore/* packages (copilot-showcase-bundle, payment-provider-paypal-smart-payment-button,
+# elasticsearch-client, enterprise-subscription-tools, number-sequence-generator, opensearch-client,
+# search-query-parser) are not covered by Platform Version's conflict ranges. Pinned explicitly, otherwise
+# they resolve to a tag of the previous line or to the dev line while the new line is untagged.
 docker compose exec -T -- php composer require -W --no-interaction \
     pimcore/platform-version:${PLATFORM_CONSTRAINT} \
     pimcore/pimcore:${PLATFORM_CONSTRAINT} \
@@ -81,7 +85,7 @@ docker compose exec -T -- php composer require -W --no-interaction \
     pimcore/asset-metadata-class-definitions \
     pimcore/backend-power-tools-bundle \
     pimcore/copilot-bundle \
-    pimcore/copilot-showcase-bundle \
+    pimcore/copilot-showcase-bundle:${PLATFORM_CONSTRAINT} \
     pimcore/customer-management-framework-bundle \
     pimcore/data-hub \
     pimcore/data-hub-file-export \
@@ -96,7 +100,7 @@ docker compose exec -T -- php composer require -W --no-interaction \
     pimcore/headless-documents \
     pimcore/object-merger \
     pimcore/openid-connect \
-    pimcore/payment-provider-paypal-smart-payment-button \
+    pimcore/payment-provider-paypal-smart-payment-button:${PLATFORM_CONSTRAINT} \
     pimcore/personalization-bundle \
     pimcore/portal-engine \
     pimcore/statistics-explorer \
@@ -104,6 +108,11 @@ docker compose exec -T -- php composer require -W --no-interaction \
     pimcore/web-to-print-bundle \
     pimcore/workflow-automation-integration-bundle \
     pimcore/workflow-designer \
+    pimcore/elasticsearch-client:${PLATFORM_CONSTRAINT} \
+    pimcore/enterprise-subscription-tools:${PLATFORM_CONSTRAINT} \
+    pimcore/number-sequence-generator:${PLATFORM_CONSTRAINT} \
+    pimcore/opensearch-client:${PLATFORM_CONSTRAINT} \
+    pimcore/search-query-parser:${PLATFORM_CONSTRAINT} \
     gotenberg/gotenberg-php:^2.2 \
     php-http/guzzle7-adapter:^0.1.1 \
     php-http/httplug-bundle:^1 \
