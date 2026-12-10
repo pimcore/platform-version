@@ -1,14 +1,14 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:9ef16e6d-2453-4ed1-ab15-db21f9150293",
+  "serialNumber": "urn:uuid:dc56cca4-09f2-4be5-9005-386c31754f43",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-09T00:04:31Z",
+    "timestamp": "2026-12-10T00:04:19Z",
     "tools": [
       {
         "name": "composer",
-        "version": "2.11.3"
+        "version": "2.11.4"
       },
       {
         "vendor": "cyclonedx",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 5dd345a",
+      "version": "2026.3.x-dev 0b9221b",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%205dd345a",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%200b9221b",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "5dd345a6dc9bc5dcb9651acf5e73a78525e94e42"
+          "value": "0b9221b18b52680d30bd72289d92e63c08447928"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "5dd345a6dc9bc5dcb9651acf5e73a78525e94e42"
+          "value": "0b9221b18b52680d30bd72289d92e63c08447928"
         },
         {
           "name": "cdx:composer:package:type",
@@ -281,11 +281,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer/ca-bundle-1.6.1.0",
+      "bom-ref": "composer/ca-bundle-1.6.2.0",
       "author": "Jordi Boggiano",
       "group": "composer",
       "name": "ca-bundle",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "description": "Lets you find a path to the system CA bundle, and includes a fallback to the Mozilla CA bundle.",
       "licenses": [
         {
@@ -295,17 +295,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/composer/ca-bundle@1.6.1",
+      "purl": "pkg:composer/composer/ca-bundle@1.6.2",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/composer/ca-bundle/zipball/0c64479fae6952ba4cf021a72c0ac530394c91d4",
+          "url": "https://api.github.com/repos/composer/ca-bundle/zipball/5bb2520e8dd254a7c1fc89f5bc33cc549d01d9b1",
           "type": "distribution",
-          "comment": "dist reference: 0c64479fae6952ba4cf021a72c0ac530394c91d4"
+          "comment": "dist reference: 5bb2520e8dd254a7c1fc89f5bc33cc549d01d9b1"
         },
         {
           "url": "https://github.com/composer/ca-bundle.git",
           "type": "vcs",
-          "comment": "source reference: 0c64479fae6952ba4cf021a72c0ac530394c91d4"
+          "comment": "source reference: 5bb2520e8dd254a7c1fc89f5bc33cc549d01d9b1"
         },
         {
           "url": "irc://irc.freenode.org/composer",
@@ -318,7 +318,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/composer/ca-bundle/tree/1.6.1",
+          "url": "https://github.com/composer/ca-bundle/tree/1.6.2",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -326,11 +326,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "0c64479fae6952ba4cf021a72c0ac530394c91d4"
+          "value": "5bb2520e8dd254a7c1fc89f5bc33cc549d01d9b1"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "0c64479fae6952ba4cf021a72c0ac530394c91d4"
+          "value": "5bb2520e8dd254a7c1fc89f5bc33cc549d01d9b1"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2126,11 +2126,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/guzzle-7.17.4.0",
+      "bom-ref": "guzzlehttp/guzzle-7.17.5.0",
       "author": "Graham Campbell, Michael Dowling, Jeremy Lindblom, George Mponos, Tobias Nyholm, M\u00E1rk S\u00E1gi-Kaz\u00E1r, Tobias Schultze",
       "group": "guzzlehttp",
       "name": "guzzle",
-      "version": "7.17.4",
+      "version": "7.17.5",
       "description": "Guzzle is a PHP HTTP client library",
       "licenses": [
         {
@@ -2140,17 +2140,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/guzzle@7.17.4",
+      "purl": "pkg:composer/guzzlehttp/guzzle@7.17.5",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3",
+          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/e69909f90dfeee0bd3e170057b18e0e82df030dc",
           "type": "distribution",
-          "comment": "dist reference: 12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
+          "comment": "dist reference: e69909f90dfeee0bd3e170057b18e0e82df030dc"
         },
         {
           "url": "https://github.com/guzzle/guzzle.git",
           "type": "vcs",
-          "comment": "source reference: 12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
+          "comment": "source reference: e69909f90dfeee0bd3e170057b18e0e82df030dc"
         },
         {
           "url": "https://github.com/guzzle/guzzle/issues",
@@ -2158,7 +2158,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/guzzle/tree/7.17.4",
+          "url": "https://github.com/guzzle/guzzle/tree/7.17.5",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2166,11 +2166,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
+          "value": "e69909f90dfeee0bd3e170057b18e0e82df030dc"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
+          "value": "e69909f90dfeee0bd3e170057b18e0e82df030dc"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2592,11 +2592,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/csv-9.31.0.0",
+      "bom-ref": "league/csv-9.31.1.0",
       "author": "Ignace Nyamagana Butera",
       "group": "league",
       "name": "csv",
-      "version": "9.31.0",
+      "version": "9.31.1",
       "description": "CSV data manipulation made easy in PHP",
       "licenses": [
         {
@@ -2606,17 +2606,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/csv@9.31.0",
+      "purl": "pkg:composer/league/csv@9.31.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/csv/zipball/e11aa2ee8b2030e6f159c3fb3292e2015301d6be",
+          "url": "https://api.github.com/repos/thephpleague/csv/zipball/e12434c912f478c5f5751ddcdfd2389326bf0aa0",
           "type": "distribution",
-          "comment": "dist reference: e11aa2ee8b2030e6f159c3fb3292e2015301d6be"
+          "comment": "dist reference: e12434c912f478c5f5751ddcdfd2389326bf0aa0"
         },
         {
           "url": "https://github.com/thephpleague/csv.git",
           "type": "vcs",
-          "comment": "source reference: e11aa2ee8b2030e6f159c3fb3292e2015301d6be"
+          "comment": "source reference: e12434c912f478c5f5751ddcdfd2389326bf0aa0"
         },
         {
           "url": "https://csv.thephpleague.com",
@@ -2647,11 +2647,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "e11aa2ee8b2030e6f159c3fb3292e2015301d6be"
+          "value": "e12434c912f478c5f5751ddcdfd2389326bf0aa0"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "e11aa2ee8b2030e6f159c3fb3292e2015301d6be"
+          "value": "e12434c912f478c5f5751ddcdfd2389326bf0aa0"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14702,11 +14702,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "webmozart/assert-2.5.1.0",
+      "bom-ref": "webmozart/assert-2.6.0.0",
       "author": "Bernhard Schussek, Woody Gilk",
       "group": "webmozart",
       "name": "assert",
-      "version": "2.5.1",
+      "version": "2.6.0",
       "description": "Assertions to validate method input/output with nice error messages.",
       "licenses": [
         {
@@ -14716,17 +14716,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/webmozart/assert@2.5.1",
+      "purl": "pkg:composer/webmozart/assert@2.6.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/webmozarts/assert/zipball/e578132c01bd0c64108386ab20d8217cd175ddec",
+          "url": "https://api.github.com/repos/webmozarts/assert/zipball/b0d359fa709f74e89a1bd1e83c502aed6209f4eb",
           "type": "distribution",
-          "comment": "dist reference: e578132c01bd0c64108386ab20d8217cd175ddec"
+          "comment": "dist reference: b0d359fa709f74e89a1bd1e83c502aed6209f4eb"
         },
         {
           "url": "https://github.com/webmozarts/assert.git",
           "type": "vcs",
-          "comment": "source reference: e578132c01bd0c64108386ab20d8217cd175ddec"
+          "comment": "source reference: b0d359fa709f74e89a1bd1e83c502aed6209f4eb"
         },
         {
           "url": "https://github.com/webmozarts/assert/issues",
@@ -14734,7 +14734,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/webmozarts/assert/tree/2.5.1",
+          "url": "https://github.com/webmozarts/assert/tree/2.6.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14742,11 +14742,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "e578132c01bd0c64108386ab20d8217cd175ddec"
+          "value": "b0d359fa709f74e89a1bd1e83c502aed6209f4eb"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "e578132c01bd0c64108386ab20d8217cd175ddec"
+          "value": "b0d359fa709f74e89a1bd1e83c502aed6209f4eb"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,7 +14984,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 5dd345a",
+      "version": "2026.3.x-dev 0b9221b",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -14994,15 +14994,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%205dd345a",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%200b9221b",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "5dd345a6dc9bc5dcb9651acf5e73a78525e94e42"
+          "value": "0b9221b18b52680d30bd72289d92e63c08447928"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "5dd345a6dc9bc5dcb9651acf5e73a78525e94e42"
+          "value": "0b9221b18b52680d30bd72289d92e63c08447928"
         },
         {
           "name": "cdx:composer:package:type",
@@ -562568,7 +562568,7 @@
       "ref": "colinmollenhour/credis-1.17.1.0"
     },
     {
-      "ref": "composer/ca-bundle-1.6.1.0"
+      "ref": "composer/ca-bundle-1.6.2.0"
     },
     {
       "ref": "composer/pcre-3.4.0.0"
@@ -562732,7 +562732,7 @@
       "ref": "elasticsearch/elasticsearch-8.19.0.0",
       "dependsOn": [
         "elastic/transport-8.11.1.0",
-        "guzzlehttp/guzzle-7.17.4.0",
+        "guzzlehttp/guzzle-7.17.5.0",
         "psr/http-client-1.0.3.0",
         "psr/http-message-2.0.0.0",
         "psr/log-3.0.2.0"
@@ -562784,7 +562784,7 @@
       ]
     },
     {
-      "ref": "guzzlehttp/guzzle-7.17.4.0",
+      "ref": "guzzlehttp/guzzle-7.17.5.0",
       "dependsOn": [
         "guzzlehttp/promises-2.6.2.0",
         "guzzlehttp/psr7-2.13.7.0",
@@ -562836,7 +562836,7 @@
       ]
     },
     {
-      "ref": "league/csv-9.31.0.0"
+      "ref": "league/csv-9.31.1.0"
     },
     {
       "ref": "league/event-3.0.3.0",
@@ -562885,7 +562885,7 @@
     {
       "ref": "league/oauth2-client-2.9.1.0",
       "dependsOn": [
-        "guzzlehttp/guzzle-7.17.4.0",
+        "guzzlehttp/guzzle-7.17.5.0",
         "guzzlehttp/psr7-2.13.7.0"
       ]
     },
@@ -562950,7 +562950,7 @@
     {
       "ref": "maxmind/web-service-common-0.12.0.0",
       "dependsOn": [
-        "composer/ca-bundle-1.6.1.0"
+        "composer/ca-bundle-1.6.2.0"
       ]
     },
     {
@@ -563116,7 +563116,7 @@
         "phpdocumentor/reflection-common-2.2.1.0",
         "phpdocumentor/type-resolver-2.1.0.0",
         "phpstan/phpdoc-parser-2.6.1.0",
-        "webmozart/assert-2.5.1.0"
+        "webmozart/assert-2.6.0.0"
       ]
     },
     {
@@ -563199,7 +563199,7 @@
         "doctrine/migrations-3.10.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
         "drewm/mailchimp-api-2.5.4.0",
-        "guzzlehttp/guzzle-7.17.4.0",
+        "guzzlehttp/guzzle-7.17.5.0",
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "nesbot/carbon-3.15.2.0",
@@ -563448,7 +563448,7 @@
     {
       "ref": "pimcore/pimcore-2026.3.8.0",
       "dependsOn": [
-        "composer/ca-bundle-1.6.1.0",
+        "composer/ca-bundle-1.6.2.0",
         "defuse/php-encryption-2.4.0.0",
         "doctrine/dbal-4.6.0.0",
         "doctrine/doctrine-bundle-2.19.4.0",
@@ -563459,10 +563459,10 @@
         "egulias/email-validator-4.0.5.0",
         "friendsofsymfony/jsrouting-bundle-3.6.1.0",
         "gotenberg/gotenberg-php-2.27.0.0",
-        "guzzlehttp/guzzle-7.17.4.0",
+        "guzzlehttp/guzzle-7.17.5.0",
         "http-interop/http-factory-guzzle-1.2.1.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
-        "league/csv-9.31.0.0",
+        "league/csv-9.31.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
         "league/html-to-markdown-5.2.4.0",
@@ -563609,7 +563609,7 @@
       "ref": "pimcore/studio-backend-bundle-2026.3.8.0",
       "dependsOn": [
         "lcobucci/jwt-5.7.0.0",
-        "league/csv-9.31.0.0",
+        "league/csv-9.31.1.0",
         "league/oauth2-server-9.5.0.0",
         "nesbot/carbon-3.15.2.0",
         "php-http/discovery-1.21.0.0",
@@ -564426,7 +564426,7 @@
       ]
     },
     {
-      "ref": "webmozart/assert-2.5.1.0"
+      "ref": "webmozart/assert-2.6.0.0"
     },
     {
       "ref": "webmozarts/console-parallelization-2.3.1.0",
@@ -564438,7 +564438,7 @@
         "symfony/dependency-injection-7.4.25.0",
         "symfony/process-7.4.24.0",
         "thecodingmachine/safe-3.5.0.0",
-        "webmozart/assert-2.5.1.0"
+        "webmozart/assert-2.6.0.0"
       ]
     },
     {
