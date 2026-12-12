@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:4733b2b1-1965-4ee4-bed0-6f37a3ecaa3c",
+  "serialNumber": "urn:uuid:92744e20-5469-4461-b49c-da215ccdeec0",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-11T00:04:44Z",
+    "timestamp": "2026-12-12T00:04:42Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 61af166",
+      "version": "2026.x-dev ab80c2e",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%2061af166",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20ab80c2e",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "61af16674289842085ad474c7f0b7c4739ec4d43"
+          "value": "ab80c2efe9e0a35d0ae4ee1f565fcf25f5cdc035"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "61af16674289842085ad474c7f0b7c4739ec4d43"
+          "value": "ab80c2efe9e0a35d0ae4ee1f565fcf25f5cdc035"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2067,11 +2067,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "gotenberg/gotenberg-php-3.12.0.0",
+      "bom-ref": "gotenberg/gotenberg-php-3.12.1.0",
       "author": "Julien Neuhart",
       "group": "gotenberg",
       "name": "gotenberg-php",
-      "version": "v3.12.0",
+      "version": "v3.12.1",
       "description": "A PHP client for interacting with Gotenberg, a developer-friendly API for converting numerous document formats into PDF files, and more!",
       "licenses": [
         {
@@ -2081,17 +2081,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/gotenberg/gotenberg-php@v3.12.0",
+      "purl": "pkg:composer/gotenberg/gotenberg-php@v3.12.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/gotenberg/gotenberg-php/zipball/55f63145fb763dac53d78f83e3d684cda379e77a",
+          "url": "https://api.github.com/repos/gotenberg/gotenberg-php/zipball/ff0efca6682582e7852e5ca577f06a76c454202c",
           "type": "distribution",
-          "comment": "dist reference: 55f63145fb763dac53d78f83e3d684cda379e77a"
+          "comment": "dist reference: ff0efca6682582e7852e5ca577f06a76c454202c"
         },
         {
           "url": "https://github.com/gotenberg/gotenberg-php.git",
           "type": "vcs",
-          "comment": "source reference: 55f63145fb763dac53d78f83e3d684cda379e77a"
+          "comment": "source reference: ff0efca6682582e7852e5ca577f06a76c454202c"
         },
         {
           "url": "https://github.com/gotenberg/gotenberg-php",
@@ -2104,7 +2104,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/gotenberg/gotenberg-php/tree/v3.12.0",
+          "url": "https://github.com/gotenberg/gotenberg-php/tree/v3.12.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2112,11 +2112,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "55f63145fb763dac53d78f83e3d684cda379e77a"
+          "value": "ff0efca6682582e7852e5ca577f06a76c454202c"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "55f63145fb763dac53d78f83e3d684cda379e77a"
+          "value": "ff0efca6682582e7852e5ca577f06a76c454202c"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4941,11 +4941,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "openspout/openspout-5.15.4.0",
+      "bom-ref": "openspout/openspout-5.16.0.0",
       "author": "Adrien Loison",
       "group": "openspout",
       "name": "openspout",
-      "version": "v5.15.4",
+      "version": "v5.16.0",
       "description": "PHP Library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way",
       "licenses": [
         {
@@ -4955,17 +4955,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/openspout/openspout@v5.15.4",
+      "purl": "pkg:composer/openspout/openspout@v5.16.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/openspout/openspout/zipball/52094ff9a2fb0cf1e1fc21dcf6770fed4e72ef3e",
+          "url": "https://api.github.com/repos/openspout/openspout/zipball/5320eff55d0b6c7153f6df261510a0a341541132",
           "type": "distribution",
-          "comment": "dist reference: 52094ff9a2fb0cf1e1fc21dcf6770fed4e72ef3e"
+          "comment": "dist reference: 5320eff55d0b6c7153f6df261510a0a341541132"
         },
         {
           "url": "https://github.com/openspout/openspout.git",
           "type": "vcs",
-          "comment": "source reference: 52094ff9a2fb0cf1e1fc21dcf6770fed4e72ef3e"
+          "comment": "source reference: 5320eff55d0b6c7153f6df261510a0a341541132"
         },
         {
           "url": "https://github.com/openspout/openspout",
@@ -4978,7 +4978,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/openspout/openspout/tree/v5.15.4",
+          "url": "https://github.com/openspout/openspout/tree/v5.16.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4986,11 +4986,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "52094ff9a2fb0cf1e1fc21dcf6770fed4e72ef3e"
+          "value": "5320eff55d0b6c7153f6df261510a0a341541132"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "52094ff9a2fb0cf1e1fc21dcf6770fed4e72ef3e"
+          "value": "5320eff55d0b6c7153f6df261510a0a341541132"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7426,7 +7426,7 @@
       "author": "pimcore Team",
       "group": "pimcore",
       "name": "pimcore",
-      "version": "2026.x-dev e915965",
+      "version": "2026.x-dev 83682fb",
       "description": "Content \u0026 Product Management Framework (CMS/PIM/E-Commerce)",
       "licenses": [
         {
@@ -7436,17 +7436,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/pimcore@2026.x-dev%20e915965",
+      "purl": "pkg:composer/pimcore/pimcore@2026.x-dev%2083682fb",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/pimcore/2026.9999999.9999999.9999999-dev/re91596505c8c307ee696e515a51287937f84a772.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/pimcore/2026.9999999.9999999.9999999-dev/r83682fbb5118a8204b3e72201cc13ab0a1267399.zip",
           "type": "distribution",
-          "comment": "dist reference: e91596505c8c307ee696e515a51287937f84a772"
+          "comment": "dist reference: 83682fbb5118a8204b3e72201cc13ab0a1267399"
         },
         {
-          "url": "https://api.github.com/repos/pimcore/ee-pimcore/zipball/e91596505c8c307ee696e515a51287937f84a772",
+          "url": "https://api.github.com/repos/pimcore/ee-pimcore/zipball/83682fbb5118a8204b3e72201cc13ab0a1267399",
           "type": "distribution",
-          "comment": "dist reference: e91596505c8c307ee696e515a51287937f84a772"
+          "comment": "dist reference: 83682fbb5118a8204b3e72201cc13ab0a1267399"
         },
         {
           "url": "https://www.pimcore.com/",
@@ -7482,11 +7482,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "e91596505c8c307ee696e515a51287937f84a772"
+          "value": "83682fbb5118a8204b3e72201cc13ab0a1267399"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "e91596505c8c307ee696e515a51287937f84a772"
+          "value": "83682fbb5118a8204b3e72201cc13ab0a1267399"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7499,7 +7499,7 @@
       "bom-ref": "pimcore/portal-engine-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "portal-engine",
-      "version": "2026.x-dev 8f91da2",
+      "version": "2026.x-dev ebd9594",
       "description": "Pimcore Portal Engine",
       "licenses": [
         {
@@ -7509,17 +7509,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/portal-engine@2026.x-dev%208f91da2",
+      "purl": "pkg:composer/pimcore/portal-engine@2026.x-dev%20ebd9594",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/portal-engine/2026.9999999.9999999.9999999-dev/r8f91da29aee5227c11cec313c32dc8b2b238ff4c.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/portal-engine/2026.9999999.9999999.9999999-dev/rebd9594c4f404f1ba0120c27059b84fb8c678680.zip",
           "type": "distribution",
-          "comment": "dist reference: 8f91da29aee5227c11cec313c32dc8b2b238ff4c"
+          "comment": "dist reference: ebd9594c4f404f1ba0120c27059b84fb8c678680"
         },
         {
-          "url": "https://api.github.com/repos/pimcore/portal-engine/zipball/8f91da29aee5227c11cec313c32dc8b2b238ff4c",
+          "url": "https://api.github.com/repos/pimcore/portal-engine/zipball/ebd9594c4f404f1ba0120c27059b84fb8c678680",
           "type": "distribution",
-          "comment": "dist reference: 8f91da29aee5227c11cec313c32dc8b2b238ff4c"
+          "comment": "dist reference: ebd9594c4f404f1ba0120c27059b84fb8c678680"
         },
         {
           "url": "https://github.com/pimcore/portal-engine/tree/2026.x",
@@ -7535,11 +7535,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "8f91da29aee5227c11cec313c32dc8b2b238ff4c"
+          "value": "ebd9594c4f404f1ba0120c27059b84fb8c678680"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "8f91da29aee5227c11cec313c32dc8b2b238ff4c"
+          "value": "ebd9594c4f404f1ba0120c27059b84fb8c678680"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7763,7 +7763,7 @@
       "bom-ref": "pimcore/statistics-explorer-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "statistics-explorer",
-      "version": "2026.x-dev 58ea2f7",
+      "version": "2026.x-dev 43a71d0",
       "description": "A simple statistics tool, that can be integrated into your application and allows users to dig into data and create statistic reports.",
       "licenses": [
         {
@@ -7773,17 +7773,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/statistics-explorer@2026.x-dev%2058ea2f7",
+      "purl": "pkg:composer/pimcore/statistics-explorer@2026.x-dev%2043a71d0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/statistics-explorer/2026.9999999.9999999.9999999-dev/r58ea2f79d409ac1e1883d463c7cea211a3a7f045.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/statistics-explorer/2026.9999999.9999999.9999999-dev/r43a71d08a9cbe56489c1fd1c5f256c0f1a529202.zip",
           "type": "distribution",
-          "comment": "dist reference: 58ea2f79d409ac1e1883d463c7cea211a3a7f045"
+          "comment": "dist reference: 43a71d08a9cbe56489c1fd1c5f256c0f1a529202"
         },
         {
-          "url": "https://api.github.com/repos/pimcore/statistics-explorer/zipball/58ea2f79d409ac1e1883d463c7cea211a3a7f045",
+          "url": "https://api.github.com/repos/pimcore/statistics-explorer/zipball/43a71d08a9cbe56489c1fd1c5f256c0f1a529202",
           "type": "distribution",
-          "comment": "dist reference: 58ea2f79d409ac1e1883d463c7cea211a3a7f045"
+          "comment": "dist reference: 43a71d08a9cbe56489c1fd1c5f256c0f1a529202"
         },
         {
           "url": "https://github.com/pimcore/statistics-explorer/tree/2026.x",
@@ -7799,11 +7799,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "58ea2f79d409ac1e1883d463c7cea211a3a7f045"
+          "value": "43a71d08a9cbe56489c1fd1c5f256c0f1a529202"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "58ea2f79d409ac1e1883d463c7cea211a3a7f045"
+          "value": "43a71d08a9cbe56489c1fd1c5f256c0f1a529202"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7869,7 +7869,7 @@
       "bom-ref": "pimcore/studio-dashboards-bundle-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "studio-dashboards-bundle",
-      "version": "2026.x-dev a983cdc",
+      "version": "2026.x-dev ee1131d",
       "description": "Pimcore Studio Dashboards Bundle",
       "licenses": [
         {
@@ -7879,17 +7879,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/studio-dashboards-bundle@2026.x-dev%20a983cdc",
+      "purl": "pkg:composer/pimcore/studio-dashboards-bundle@2026.x-dev%20ee1131d",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/studio-dashboards-bundle/2026.9999999.9999999.9999999-dev/ra983cdccb601f8fcc6e7d87d4cb4e6a4ade83cf6.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/studio-dashboards-bundle/2026.9999999.9999999.9999999-dev/ree1131de12234cf26fff9db5ad1c829636b1dd19.zip",
           "type": "distribution",
-          "comment": "dist reference: a983cdccb601f8fcc6e7d87d4cb4e6a4ade83cf6"
+          "comment": "dist reference: ee1131de12234cf26fff9db5ad1c829636b1dd19"
         },
         {
-          "url": "https://api.github.com/repos/pimcore/studio-dashboards-bundle/zipball/a983cdccb601f8fcc6e7d87d4cb4e6a4ade83cf6",
+          "url": "https://api.github.com/repos/pimcore/studio-dashboards-bundle/zipball/ee1131de12234cf26fff9db5ad1c829636b1dd19",
           "type": "distribution",
-          "comment": "dist reference: a983cdccb601f8fcc6e7d87d4cb4e6a4ade83cf6"
+          "comment": "dist reference: ee1131de12234cf26fff9db5ad1c829636b1dd19"
         },
         {
           "url": "https://github.com/pimcore/studio-dashboards-bundle/tree/2026.x",
@@ -7905,11 +7905,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a983cdccb601f8fcc6e7d87d4cb4e6a4ade83cf6"
+          "value": "ee1131de12234cf26fff9db5ad1c829636b1dd19"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a983cdccb601f8fcc6e7d87d4cb4e6a4ade83cf6"
+          "value": "ee1131de12234cf26fff9db5ad1c829636b1dd19"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7922,7 +7922,7 @@
       "bom-ref": "pimcore/studio-ui-bundle-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "studio-ui-bundle",
-      "version": "2026.x-dev a1374ab",
+      "version": "2026.x-dev a277c70",
       "description": "Pimcore Studio Ui Bundle",
       "licenses": [
         {
@@ -7932,17 +7932,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/studio-ui-bundle@2026.x-dev%20a1374ab",
+      "purl": "pkg:composer/pimcore/studio-ui-bundle@2026.x-dev%20a277c70",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/pimcore/studio-ui-bundle/zipball/a1374abde30dde8a3d324b112dec264f695c8f4b",
+          "url": "https://api.github.com/repos/pimcore/studio-ui-bundle/zipball/a277c70a92f2b680fd33dde145b2d5297e6353d4",
           "type": "distribution",
-          "comment": "dist reference: a1374abde30dde8a3d324b112dec264f695c8f4b"
+          "comment": "dist reference: a277c70a92f2b680fd33dde145b2d5297e6353d4"
         },
         {
           "url": "https://github.com/pimcore/studio-ui-bundle.git",
           "type": "vcs",
-          "comment": "source reference: a1374abde30dde8a3d324b112dec264f695c8f4b"
+          "comment": "source reference: a277c70a92f2b680fd33dde145b2d5297e6353d4"
         },
         {
           "url": "https://github.com/pimcore/studio-ui-bundle/issues",
@@ -7958,11 +7958,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a1374abde30dde8a3d324b112dec264f695c8f4b"
+          "value": "a277c70a92f2b680fd33dde145b2d5297e6353d4"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a1374abde30dde8a3d324b112dec264f695c8f4b"
+          "value": "a277c70a92f2b680fd33dde145b2d5297e6353d4"
         },
         {
           "name": "cdx:composer:package:type",
@@ -8926,11 +8926,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "radebatz/type-info-extras-1.1.1.0",
+      "bom-ref": "radebatz/type-info-extras-1.1.2.0",
       "author": "Martin Rademacher",
       "group": "radebatz",
       "name": "type-info-extras",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "Extras for symfony/type-info",
       "licenses": [
         {
@@ -8940,17 +8940,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/radebatz/type-info-extras@1.1.1",
+      "purl": "pkg:composer/radebatz/type-info-extras@1.1.2",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/DerManoMann/type-info-extras/zipball/b836c0d9100e3908982abbe53c0750a1066c71f0",
+          "url": "https://api.github.com/repos/DerManoMann/type-info-extras/zipball/3d7a13334c95fe743bc37ba36840274a1e2b698b",
           "type": "distribution",
-          "comment": "dist reference: b836c0d9100e3908982abbe53c0750a1066c71f0"
+          "comment": "dist reference: 3d7a13334c95fe743bc37ba36840274a1e2b698b"
         },
         {
           "url": "https://github.com/DerManoMann/type-info-extras.git",
           "type": "vcs",
-          "comment": "source reference: b836c0d9100e3908982abbe53c0750a1066c71f0"
+          "comment": "source reference: 3d7a13334c95fe743bc37ba36840274a1e2b698b"
         },
         {
           "url": "http://radebatz.net/mano/",
@@ -8963,7 +8963,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/DerManoMann/type-info-extras/tree/1.1.1",
+          "url": "https://github.com/DerManoMann/type-info-extras/tree/1.1.2",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -8971,11 +8971,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "b836c0d9100e3908982abbe53c0750a1066c71f0"
+          "value": "3d7a13334c95fe743bc37ba36840274a1e2b698b"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "b836c0d9100e3908982abbe53c0750a1066c71f0"
+          "value": "3d7a13334c95fe743bc37ba36840274a1e2b698b"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15102,7 +15102,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 61af166",
+      "version": "2026.x-dev ab80c2e",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15112,15 +15112,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%2061af166",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20ab80c2e",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "61af16674289842085ad474c7f0b7c4739ec4d43"
+          "value": "ab80c2efe9e0a35d0ae4ee1f565fcf25f5cdc035"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "61af16674289842085ad474c7f0b7c4739ec4d43"
+          "value": "ab80c2efe9e0a35d0ae4ee1f565fcf25f5cdc035"
         },
         {
           "name": "cdx:composer:package:type",
@@ -534329,7 +534329,7 @@
       ]
     },
     {
-      "ref": "gotenberg/gotenberg-php-3.12.0.0",
+      "ref": "gotenberg/gotenberg-php-3.12.1.0",
       "dependsOn": [
         "guzzlehttp/psr7-3.6.1.0",
         "php-http/discovery-1.21.0.0",
@@ -534606,7 +534606,7 @@
       ]
     },
     {
-      "ref": "openspout/openspout-5.15.4.0"
+      "ref": "openspout/openspout-5.16.0.0"
     },
     {
       "ref": "opis/json-schema-2.6.3.0",
@@ -534766,7 +534766,7 @@
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "nesbot/carbon-3.15.2.0",
-        "openspout/openspout-5.15.4.0",
+        "openspout/openspout-5.16.0.0",
         "pear/archive_tar-1.6.1.0",
         "pimcore/number-sequence-generator-2026.3.0.0",
         "pimcore/object-merger-2026.9999999.9999999.9999999-dev",
@@ -535024,7 +535024,7 @@
         "doctrine/persistence-4.2.1.0",
         "egulias/email-validator-4.0.5.0",
         "friendsofsymfony/jsrouting-bundle-3.6.1.0",
-        "gotenberg/gotenberg-php-3.12.0.0",
+        "gotenberg/gotenberg-php-3.12.1.0",
         "guzzlehttp/guzzle-8.7.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "league/csv-9.31.1.0",
@@ -535329,7 +535329,7 @@
       "ref": "psr/simple-cache-3.0.0.0"
     },
     {
-      "ref": "radebatz/type-info-extras-1.1.1.0",
+      "ref": "radebatz/type-info-extras-1.1.2.0",
       "dependsOn": [
         "phpstan/phpdoc-parser-2.6.1.0",
         "symfony/type-info-8.1.14.0"
@@ -536032,7 +536032,7 @@
         "nikic/php-parser-5.10.0.0",
         "phpstan/phpdoc-parser-2.6.1.0",
         "psr/log-3.0.2.0",
-        "radebatz/type-info-extras-1.1.1.0",
+        "radebatz/type-info-extras-1.1.2.0",
         "symfony/console-7.4.26.0",
         "symfony/finder-7.4.26.0",
         "symfony/yaml-7.4.26.0"
