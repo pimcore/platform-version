@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:77194155-11de-415a-b8b7-cea4370780bd",
+  "serialNumber": "urn:uuid:46879cbc-9ac3-46f2-bc02-17eb97158f21",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-13T00:05:48Z",
+    "timestamp": "2026-12-14T00:05:42Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 3d2367c",
+      "version": "2026.x-dev 1150426",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%203d2367c",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%201150426",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "3d2367c7c4d7e2c4ab3db27b54512cf53ae983ef"
+          "value": "11504262d16a9d3319d47de2ba21b99fc949168a"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "3d2367c7c4d7e2c4ab3db27b54512cf53ae983ef"
+          "value": "11504262d16a9d3319d47de2ba21b99fc949168a"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7426,7 +7426,7 @@
       "author": "pimcore Team",
       "group": "pimcore",
       "name": "pimcore",
-      "version": "2026.x-dev 1772c3b",
+      "version": "2026.x-dev 56e56f9",
       "description": "Content \u0026 Product Management Framework (CMS/PIM/E-Commerce)",
       "licenses": [
         {
@@ -7436,17 +7436,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/pimcore@2026.x-dev%201772c3b",
+      "purl": "pkg:composer/pimcore/pimcore@2026.x-dev%2056e56f9",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/pimcore/2026.9999999.9999999.9999999-dev/r1772c3b79d0f7fcc55eb63f8f823ca7d09e79b09.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/pimcore/2026.9999999.9999999.9999999-dev/r56e56f96352740013e18195ce05b9388de0429b9.zip",
           "type": "distribution",
-          "comment": "dist reference: 1772c3b79d0f7fcc55eb63f8f823ca7d09e79b09"
+          "comment": "dist reference: 56e56f96352740013e18195ce05b9388de0429b9"
         },
         {
-          "url": "https://api.github.com/repos/pimcore/ee-pimcore/zipball/1772c3b79d0f7fcc55eb63f8f823ca7d09e79b09",
+          "url": "https://api.github.com/repos/pimcore/ee-pimcore/zipball/56e56f96352740013e18195ce05b9388de0429b9",
           "type": "distribution",
-          "comment": "dist reference: 1772c3b79d0f7fcc55eb63f8f823ca7d09e79b09"
+          "comment": "dist reference: 56e56f96352740013e18195ce05b9388de0429b9"
         },
         {
           "url": "https://www.pimcore.com/",
@@ -7482,11 +7482,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "1772c3b79d0f7fcc55eb63f8f823ca7d09e79b09"
+          "value": "56e56f96352740013e18195ce05b9388de0429b9"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "1772c3b79d0f7fcc55eb63f8f823ca7d09e79b09"
+          "value": "56e56f96352740013e18195ce05b9388de0429b9"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7816,7 +7816,7 @@
       "bom-ref": "pimcore/studio-backend-bundle-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "studio-backend-bundle",
-      "version": "2026.x-dev 99641cb",
+      "version": "2026.x-dev 02cf1f5",
       "description": "Pimcore Studio Backend Bundle",
       "licenses": [
         {
@@ -7826,17 +7826,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/studio-backend-bundle@2026.x-dev%2099641cb",
+      "purl": "pkg:composer/pimcore/studio-backend-bundle@2026.x-dev%2002cf1f5",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/pimcore/studio-backend-bundle/zipball/99641cb5750d0003c78897c3732999fb21bcd99e",
+          "url": "https://api.github.com/repos/pimcore/studio-backend-bundle/zipball/02cf1f585e9d5b18b1e2ba9d32323e367d799c83",
           "type": "distribution",
-          "comment": "dist reference: 99641cb5750d0003c78897c3732999fb21bcd99e"
+          "comment": "dist reference: 02cf1f585e9d5b18b1e2ba9d32323e367d799c83"
         },
         {
           "url": "https://github.com/pimcore/studio-backend-bundle.git",
           "type": "vcs",
-          "comment": "source reference: 99641cb5750d0003c78897c3732999fb21bcd99e"
+          "comment": "source reference: 02cf1f585e9d5b18b1e2ba9d32323e367d799c83"
         },
         {
           "url": "https://github.com/pimcore/studio-backend-bundle/issues",
@@ -7852,11 +7852,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "99641cb5750d0003c78897c3732999fb21bcd99e"
+          "value": "02cf1f585e9d5b18b1e2ba9d32323e367d799c83"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "99641cb5750d0003c78897c3732999fb21bcd99e"
+          "value": "02cf1f585e9d5b18b1e2ba9d32323e367d799c83"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15102,7 +15102,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 3d2367c",
+      "version": "2026.x-dev 1150426",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15112,15 +15112,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%203d2367c",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%201150426",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "3d2367c7c4d7e2c4ab3db27b54512cf53ae983ef"
+          "value": "11504262d16a9d3319d47de2ba21b99fc949168a"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "3d2367c7c4d7e2c4ab3db27b54512cf53ae983ef"
+          "value": "11504262d16a9d3319d47de2ba21b99fc949168a"
         },
         {
           "name": "cdx:composer:package:type",
