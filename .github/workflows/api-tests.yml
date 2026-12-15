@@ -10,16 +10,16 @@ on:
         default: '2026.x'
         type: choice
         options:
-          - '2026.3'
+          - '2026.4'
           - '2026.x'
       platform_version:
         description: 'Platform version to install'
         default: '2026.x'
         type: choice
-        # '2026.3' is added here once v2026.3.0 is tagged; `^2026.3` cannot
+        # '2026.4' is added here once v2026.4.0 is tagged; `^2026.4` cannot
         # resolve before that, so it must not be selectable.
         options:
-          - '2026.3.x'
+          - '2026.4.x'
           - '2026.x'
 
 env:
@@ -42,11 +42,11 @@ jobs:
       fail-fast: false
       matrix:
         # ref = git branch checked out (test code); platform = version installed
-        # schedule legs: 2026.3 dev branch (2026.3.x-dev), 2026.x dev branch (2026.x-dev)
-        # The 2026.3 release leg ({"ref":"2026.3","platform":"2026.3"}) is added once
-        # v2026.3.0 is tagged — `^2026.3` cannot resolve before that, see
+        # schedule legs: 2026.4 dev branch (2026.4.x-dev), 2026.x dev branch (2026.x-dev)
+        # The 2026.4 release leg ({"ref":"2026.4","platform":"2026.4"}) is added once
+        # v2026.4.0 is tagged — `^2026.4` cannot resolve before that, see
         # "Testing a Platform Version Before Its Release" in doc/04_API_Testing/01_API_TESTS.md.
-        include: ${{ github.event_name == 'schedule' && fromJSON('[{"ref":"2026.3","platform":"2026.3.x"},{"ref":"2026.x","platform":"2026.x"}]') || fromJSON(format('[{{"ref":"{0}","platform":"{1}"}}]', inputs.branch, inputs.platform_version || inputs.branch)) }}
+        include: ${{ github.event_name == 'schedule' && fromJSON('[{"ref":"2026.4","platform":"2026.4.x"},{"ref":"2026.x","platform":"2026.x"}]') || fromJSON(format('[{{"ref":"{0}","platform":"{1}"}}]', inputs.branch, inputs.platform_version || inputs.branch)) }}
 
     steps:
       - name: Checkout
