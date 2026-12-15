@@ -18,6 +18,7 @@ jobs:
                     - { php-version: 8.4, branch: 2025.4 }
                     - { php-version: 8.3, branch: 2025.4 }
                     - { php-version: 8.4, branch: 2026.3 }
+                    - { php-version: 8.4, branch: 2026.4 }
                     - { php-version: 8.4, branch: 2026.x }
         with:
             php-version: ${{ matrix.php-version }}
