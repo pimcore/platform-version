@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:a495a829-601c-4e94-b47d-d82bbe3b3618",
+  "serialNumber": "urn:uuid:2436fe22-9749-4cf7-98f6-f0fb4cfbf208",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-15T00:04:46Z",
+    "timestamp": "2026-12-16T00:05:09Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.4.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.4.x-dev f482e92",
+      "version": "2026.4.x-dev 5e3c6d1",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%20f482e92",
+      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%205e3c6d1",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "f482e925fa264cc5266e0510f47988232051335b"
+          "value": "5e3c6d15ef5ee61952b5052bf31a31ff5cacc2ef"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "f482e925fa264cc5266e0510f47988232051335b"
+          "value": "5e3c6d15ef5ee61952b5052bf31a31ff5cacc2ef"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2126,11 +2126,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/guzzle-8.7.0.0",
+      "bom-ref": "guzzlehttp/guzzle-8.8.0.0",
       "author": "Graham Campbell, Michael Dowling, Jeremy Lindblom, George Mponos, Tobias Nyholm, M\u00E1rk S\u00E1gi-Kaz\u00E1r, Tobias Schultze",
       "group": "guzzlehttp",
       "name": "guzzle",
-      "version": "8.7.0",
+      "version": "8.8.0",
       "description": "Guzzle is a PHP HTTP client library",
       "licenses": [
         {
@@ -2140,17 +2140,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/guzzle@8.7.0",
+      "purl": "pkg:composer/guzzlehttp/guzzle@8.8.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/a3ffebc7223679af42c81b7047ae660e854540cc",
+          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/e36dbec8b6ba03509000a76fbc4752a6a06feb19",
           "type": "distribution",
-          "comment": "dist reference: a3ffebc7223679af42c81b7047ae660e854540cc"
+          "comment": "dist reference: e36dbec8b6ba03509000a76fbc4752a6a06feb19"
         },
         {
           "url": "https://github.com/guzzle/guzzle.git",
           "type": "vcs",
-          "comment": "source reference: a3ffebc7223679af42c81b7047ae660e854540cc"
+          "comment": "source reference: e36dbec8b6ba03509000a76fbc4752a6a06feb19"
         },
         {
           "url": "https://github.com/guzzle/guzzle/issues",
@@ -2158,7 +2158,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/guzzle/tree/8.7.0",
+          "url": "https://github.com/guzzle/guzzle/tree/8.8.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2166,11 +2166,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a3ffebc7223679af42c81b7047ae660e854540cc"
+          "value": "e36dbec8b6ba03509000a76fbc4752a6a06feb19"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a3ffebc7223679af42c81b7047ae660e854540cc"
+          "value": "e36dbec8b6ba03509000a76fbc4752a6a06feb19"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2234,11 +2234,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/psr7-3.6.1.0",
+      "bom-ref": "guzzlehttp/psr7-3.6.2.0",
       "author": "Graham Campbell, Michael Dowling, George Mponos, Tobias Nyholm, M\u00E1rk S\u00E1gi-Kaz\u00E1r, Tobias Schultze, M\u00E1rk S\u00E1gi-Kaz\u00E1r",
       "group": "guzzlehttp",
       "name": "psr7",
-      "version": "3.6.1",
+      "version": "3.6.2",
       "description": "PSR-7 message implementation that also provides common utility methods",
       "licenses": [
         {
@@ -2248,17 +2248,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/psr7@3.6.1",
+      "purl": "pkg:composer/guzzlehttp/psr7@3.6.2",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/psr7/zipball/6f23394b2526b93712bd77d2036243304c90beaa",
+          "url": "https://api.github.com/repos/guzzle/psr7/zipball/508025c8526a1b38b6a00e2323e574aeab168e48",
           "type": "distribution",
-          "comment": "dist reference: 6f23394b2526b93712bd77d2036243304c90beaa"
+          "comment": "dist reference: 508025c8526a1b38b6a00e2323e574aeab168e48"
         },
         {
           "url": "https://github.com/guzzle/psr7.git",
           "type": "vcs",
-          "comment": "source reference: 6f23394b2526b93712bd77d2036243304c90beaa"
+          "comment": "source reference: 508025c8526a1b38b6a00e2323e574aeab168e48"
         },
         {
           "url": "https://github.com/guzzle/psr7/issues",
@@ -2266,7 +2266,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/psr7/tree/3.6.1",
+          "url": "https://github.com/guzzle/psr7/tree/3.6.2",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2274,11 +2274,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "6f23394b2526b93712bd77d2036243304c90beaa"
+          "value": "508025c8526a1b38b6a00e2323e574aeab168e48"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "6f23394b2526b93712bd77d2036243304c90beaa"
+          "value": "508025c8526a1b38b6a00e2323e574aeab168e48"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4007,11 +4007,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "monolog/monolog-3.13.0.0",
+      "bom-ref": "monolog/monolog-3.14.0.0",
       "author": "Jordi Boggiano",
       "group": "monolog",
       "name": "monolog",
-      "version": "3.13.0",
+      "version": "3.14.0",
       "description": "Sends your logs to files, sockets, inboxes, databases and various web services",
       "licenses": [
         {
@@ -4021,17 +4021,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/monolog/monolog@3.13.0",
+      "purl": "pkg:composer/monolog/monolog@3.14.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/Seldaek/monolog/zipball/1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac",
+          "url": "https://api.github.com/repos/Seldaek/monolog/zipball/e371dd283fca4d46506428fef72ba85f49b60530",
           "type": "distribution",
-          "comment": "dist reference: 1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac"
+          "comment": "dist reference: e371dd283fca4d46506428fef72ba85f49b60530"
         },
         {
           "url": "https://github.com/Seldaek/monolog.git",
           "type": "vcs",
-          "comment": "source reference: 1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac"
+          "comment": "source reference: e371dd283fca4d46506428fef72ba85f49b60530"
         },
         {
           "url": "https://github.com/Seldaek/monolog",
@@ -4044,7 +4044,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/Seldaek/monolog/tree/3.13.0",
+          "url": "https://github.com/Seldaek/monolog/tree/3.14.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4052,11 +4052,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac"
+          "value": "e371dd283fca4d46506428fef72ba85f49b60530"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac"
+          "value": "e371dd283fca4d46506428fef72ba85f49b60530"
         },
         {
           "name": "cdx:composer:package:type",
@@ -6213,10 +6213,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/asset-metadata-class-definitions-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/asset-metadata-class-definitions-2026.4.0.0",
       "group": "pimcore",
       "name": "asset-metadata-class-definitions",
-      "version": "2026.4.x-dev a281269",
+      "version": "v2026.4.0",
       "description": "Adds Enterprise Metadata to Pimcore with data object like editor and additional data types for asset metadata.",
       "licenses": [
         {
@@ -6226,10 +6226,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/asset-metadata-class-definitions@2026.4.x-dev%20a281269",
+      "purl": "pkg:composer/pimcore/asset-metadata-class-definitions@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/asset-metadata-class-definitions/2026.4.9999999.9999999-dev/ra281269b4058afb272eb1ec2353da91e82cd013d.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/asset-metadata-class-definitions/2026.4.0.0/ra281269b4058afb272eb1ec2353da91e82cd013d.zip",
           "type": "distribution",
           "comment": "dist reference: a281269b4058afb272eb1ec2353da91e82cd013d"
         },
@@ -6239,7 +6239,7 @@
           "comment": "dist reference: a281269b4058afb272eb1ec2353da91e82cd013d"
         },
         {
-          "url": "https://github.com/pimcore/asset-metadata-class-definitions/tree/2026.4",
+          "url": "https://github.com/pimcore/asset-metadata-class-definitions/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6266,10 +6266,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/backend-power-tools-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/backend-power-tools-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "backend-power-tools-bundle",
-      "version": "2026.4.x-dev f1c8ee9",
+      "version": "v2026.4.0",
       "description": "Pimcore Backend Power Tools",
       "licenses": [
         {
@@ -6279,20 +6279,20 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/backend-power-tools-bundle@2026.4.x-dev%20f1c8ee9",
+      "purl": "pkg:composer/pimcore/backend-power-tools-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/backend-power-tools-bundle/2026.4.9999999.9999999-dev/rf1c8ee9dae448f1f8735a756eb302cd61c937349.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/backend-power-tools-bundle/2026.4.0.0/r6c51e4427f8cf505f2f86eeb79b36e32d7051c16.zip",
           "type": "distribution",
-          "comment": "dist reference: f1c8ee9dae448f1f8735a756eb302cd61c937349"
+          "comment": "dist reference: 6c51e4427f8cf505f2f86eeb79b36e32d7051c16"
         },
         {
-          "url": "https://api.github.com/repos/pimcore/backend-power-tools-bundle/zipball/f1c8ee9dae448f1f8735a756eb302cd61c937349",
+          "url": "https://api.github.com/repos/pimcore/backend-power-tools-bundle/zipball/6c51e4427f8cf505f2f86eeb79b36e32d7051c16",
           "type": "distribution",
-          "comment": "dist reference: f1c8ee9dae448f1f8735a756eb302cd61c937349"
+          "comment": "dist reference: 6c51e4427f8cf505f2f86eeb79b36e32d7051c16"
         },
         {
-          "url": "https://github.com/pimcore/backend-power-tools-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/backend-power-tools-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6305,11 +6305,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "f1c8ee9dae448f1f8735a756eb302cd61c937349"
+          "value": "6c51e4427f8cf505f2f86eeb79b36e32d7051c16"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "f1c8ee9dae448f1f8735a756eb302cd61c937349"
+          "value": "6c51e4427f8cf505f2f86eeb79b36e32d7051c16"
         },
         {
           "name": "cdx:composer:package:type",
@@ -6319,10 +6319,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/change-control-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/change-control-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "change-control-bundle",
-      "version": "2026.4.x-dev 16bf08e",
+      "version": "v2026.4.0",
       "description": "Pimcore Change Control \u2014 draft, review, and merge changes to your data, with a complete audit trail",
       "licenses": [
         {
@@ -6332,10 +6332,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/change-control-bundle@2026.4.x-dev%2016bf08e",
+      "purl": "pkg:composer/pimcore/change-control-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/change-control-bundle/2026.4.9999999.9999999-dev/r16bf08e95c1782fd010101b0f4212b74b58260bd.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/change-control-bundle/2026.4.0.0/r16bf08e95c1782fd010101b0f4212b74b58260bd.zip",
           "type": "distribution",
           "comment": "dist reference: 16bf08e95c1782fd010101b0f4212b74b58260bd"
         },
@@ -6345,7 +6345,7 @@
           "comment": "dist reference: 16bf08e95c1782fd010101b0f4212b74b58260bd"
         },
         {
-          "url": "https://github.com/pimcore/change-control-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/change-control-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6372,10 +6372,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/copilot-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/copilot-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "copilot-bundle",
-      "version": "2026.4.x-dev 131e9d6",
+      "version": "v2026.4.0",
       "description": "Pimcore Copilot Bundle",
       "licenses": [
         {
@@ -6385,10 +6385,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/copilot-bundle@2026.4.x-dev%20131e9d6",
+      "purl": "pkg:composer/pimcore/copilot-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/copilot-bundle/2026.4.9999999.9999999-dev/r131e9d656a691e3100925318cecf135cd7891306.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/copilot-bundle/2026.4.0.0/r131e9d656a691e3100925318cecf135cd7891306.zip",
           "type": "distribution",
           "comment": "dist reference: 131e9d656a691e3100925318cecf135cd7891306"
         },
@@ -6398,7 +6398,7 @@
           "comment": "dist reference: 131e9d656a691e3100925318cecf135cd7891306"
         },
         {
-          "url": "https://github.com/pimcore/copilot-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/copilot-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6425,10 +6425,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/customer-management-framework-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/customer-management-framework-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "customer-management-framework-bundle",
-      "version": "2026.4.x-dev e15da65",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -6437,10 +6437,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/customer-management-framework-bundle@2026.4.x-dev%20e15da65",
+      "purl": "pkg:composer/pimcore/customer-management-framework-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/customer-management-framework-bundle/2026.4.9999999.9999999-dev/re15da650c359b27482e0bad98706aa5e40ab769c.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/customer-management-framework-bundle/2026.4.0.0/re15da650c359b27482e0bad98706aa5e40ab769c.zip",
           "type": "distribution",
           "comment": "dist reference: e15da650c359b27482e0bad98706aa5e40ab769c"
         },
@@ -6450,7 +6450,7 @@
           "comment": "dist reference: e15da650c359b27482e0bad98706aa5e40ab769c"
         },
         {
-          "url": "https://github.com/pimcore/ee-customer-data-framework/tree/2026.4",
+          "url": "https://github.com/pimcore/ee-customer-data-framework/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6477,10 +6477,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/data-hub-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/data-hub-2026.4.0.0",
       "group": "pimcore",
       "name": "data-hub",
-      "version": "2026.4.x-dev 4eadb61",
+      "version": "v2026.4.0",
       "description": "Pimcore Datahub",
       "licenses": [
         {
@@ -6490,7 +6490,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/data-hub@2026.4.x-dev%204eadb61",
+      "purl": "pkg:composer/pimcore/data-hub@v2026.4.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/pimcore/data-hub/zipball/4eadb6178ecc76dafc3571db29b6b96b00bd3f37",
@@ -6508,7 +6508,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/data-hub/tree/2026.4",
+          "url": "https://github.com/pimcore/data-hub/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -6530,10 +6530,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/data-hub-file-export-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/data-hub-file-export-2026.4.0.0",
       "group": "pimcore",
       "name": "data-hub-file-export",
-      "version": "2026.4.x-dev d3d49cb",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -6542,10 +6542,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/data-hub-file-export@2026.4.x-dev%20d3d49cb",
+      "purl": "pkg:composer/pimcore/data-hub-file-export@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-hub-file-export/2026.4.9999999.9999999-dev/rd3d49cbd5c2272360132f90ea8bb07f8e63035d5.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-hub-file-export/2026.4.0.0/rd3d49cbd5c2272360132f90ea8bb07f8e63035d5.zip",
           "type": "distribution",
           "comment": "dist reference: d3d49cbd5c2272360132f90ea8bb07f8e63035d5"
         },
@@ -6555,7 +6555,7 @@
           "comment": "dist reference: d3d49cbd5c2272360132f90ea8bb07f8e63035d5"
         },
         {
-          "url": "https://github.com/pimcore/data-hub-file-export/tree/2026.4",
+          "url": "https://github.com/pimcore/data-hub-file-export/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6582,10 +6582,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/data-hub-productsup-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/data-hub-productsup-2026.4.0.0",
       "group": "pimcore",
       "name": "data-hub-productsup",
-      "version": "2026.4.x-dev 80286d5",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -6594,10 +6594,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/data-hub-productsup@2026.4.x-dev%2080286d5",
+      "purl": "pkg:composer/pimcore/data-hub-productsup@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-hub-productsup/2026.4.9999999.9999999-dev/r80286d54dbdb747651cc987a285c5f0d8de93b38.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-hub-productsup/2026.4.0.0/r80286d54dbdb747651cc987a285c5f0d8de93b38.zip",
           "type": "distribution",
           "comment": "dist reference: 80286d54dbdb747651cc987a285c5f0d8de93b38"
         },
@@ -6607,7 +6607,7 @@
           "comment": "dist reference: 80286d54dbdb747651cc987a285c5f0d8de93b38"
         },
         {
-          "url": "https://github.com/pimcore/data-hub-productsup/tree/2026.4",
+          "url": "https://github.com/pimcore/data-hub-productsup/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6634,10 +6634,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/data-hub-simple-rest-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/data-hub-simple-rest-2026.4.0.0",
       "group": "pimcore",
       "name": "data-hub-simple-rest",
-      "version": "2026.4.x-dev de26e52",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -6646,10 +6646,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/data-hub-simple-rest@2026.4.x-dev%20de26e52",
+      "purl": "pkg:composer/pimcore/data-hub-simple-rest@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-hub-simple-rest/2026.4.9999999.9999999-dev/rde26e525b9b802cf540898444536c2bcddb3f538.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-hub-simple-rest/2026.4.0.0/rde26e525b9b802cf540898444536c2bcddb3f538.zip",
           "type": "distribution",
           "comment": "dist reference: de26e525b9b802cf540898444536c2bcddb3f538"
         },
@@ -6659,7 +6659,7 @@
           "comment": "dist reference: de26e525b9b802cf540898444536c2bcddb3f538"
         },
         {
-          "url": "https://github.com/pimcore/data-hub-simple-rest/tree/2026.4",
+          "url": "https://github.com/pimcore/data-hub-simple-rest/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6686,10 +6686,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/data-hub-webhooks-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/data-hub-webhooks-2026.4.0.0",
       "group": "pimcore",
       "name": "data-hub-webhooks",
-      "version": "2026.4.x-dev 24be723",
+      "version": "v2026.4.0",
       "description": "Pimcore Data-Hub Webhooks",
       "licenses": [
         {
@@ -6699,10 +6699,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/data-hub-webhooks@2026.4.x-dev%2024be723",
+      "purl": "pkg:composer/pimcore/data-hub-webhooks@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-hub-webhooks/2026.4.9999999.9999999-dev/r24be723a30709fa9c5374b548aaeafc60222db41.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-hub-webhooks/2026.4.0.0/r24be723a30709fa9c5374b548aaeafc60222db41.zip",
           "type": "distribution",
           "comment": "dist reference: 24be723a30709fa9c5374b548aaeafc60222db41"
         },
@@ -6712,7 +6712,7 @@
           "comment": "dist reference: 24be723a30709fa9c5374b548aaeafc60222db41"
         },
         {
-          "url": "https://github.com/pimcore/data-hub-webhooks/tree/2026.4",
+          "url": "https://github.com/pimcore/data-hub-webhooks/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6739,10 +6739,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/data-importer-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/data-importer-2026.4.0.0",
       "group": "pimcore",
       "name": "data-importer",
-      "version": "2026.4.x-dev 38b4f24",
+      "version": "v2026.4.0",
       "description": "Adds a comprehensive import functionality to Pimcore Datahub",
       "licenses": [
         {
@@ -6752,7 +6752,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/data-importer@2026.4.x-dev%2038b4f24",
+      "purl": "pkg:composer/pimcore/data-importer@v2026.4.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/pimcore/data-importer/zipball/38b4f245c07b7dbaf58c8ac72eab7f4454acdb85",
@@ -6770,7 +6770,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/data-importer/tree/2026.4",
+          "url": "https://github.com/pimcore/data-importer/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -6792,10 +6792,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/data-quality-management-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/data-quality-management-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "data-quality-management-bundle",
-      "version": "2026.4.x-dev a3c2c46",
+      "version": "v2026.4.0",
       "description": "Pimcore Data Quality Management",
       "licenses": [
         {
@@ -6805,10 +6805,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/data-quality-management-bundle@2026.4.x-dev%20a3c2c46",
+      "purl": "pkg:composer/pimcore/data-quality-management-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-quality-management-bundle/2026.4.9999999.9999999-dev/ra3c2c46f00358bdad8117c6f16f2ac1d9b652cc1.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/data-quality-management-bundle/2026.4.0.0/ra3c2c46f00358bdad8117c6f16f2ac1d9b652cc1.zip",
           "type": "distribution",
           "comment": "dist reference: a3c2c46f00358bdad8117c6f16f2ac1d9b652cc1"
         },
@@ -6818,7 +6818,7 @@
           "comment": "dist reference: a3c2c46f00358bdad8117c6f16f2ac1d9b652cc1"
         },
         {
-          "url": "https://github.com/pimcore/data-quality-management-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/data-quality-management-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6845,10 +6845,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/diagnostics-mcp-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/diagnostics-mcp-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "diagnostics-mcp-bundle",
-      "version": "2026.4.x-dev c22029f",
+      "version": "v2026.4.0",
       "description": "Pimcore Diagnostics MCP \u2014 structured, secret-free technical and configuration diagnostics of a Pimcore instance for support teams and diagnostic tools",
       "licenses": [
         {
@@ -6858,10 +6858,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/diagnostics-mcp-bundle@2026.4.x-dev%20c22029f",
+      "purl": "pkg:composer/pimcore/diagnostics-mcp-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/diagnostics-mcp-bundle/2026.4.9999999.9999999-dev/rc22029ffbb5e3352b9845795ecb5e3542cfdce63.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/diagnostics-mcp-bundle/2026.4.0.0/rc22029ffbb5e3352b9845795ecb5e3542cfdce63.zip",
           "type": "distribution",
           "comment": "dist reference: c22029ffbb5e3352b9845795ecb5e3542cfdce63"
         },
@@ -6871,7 +6871,7 @@
           "comment": "dist reference: c22029ffbb5e3352b9845795ecb5e3542cfdce63"
         },
         {
-          "url": "https://github.com/pimcore/diagnostics-mcp-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/diagnostics-mcp-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6898,10 +6898,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/direct-edit-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/direct-edit-2026.4.0.0",
       "group": "pimcore",
       "name": "direct-edit",
-      "version": "2026.4.x-dev 0a6f379",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -6910,10 +6910,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/direct-edit@2026.4.x-dev%200a6f379",
+      "purl": "pkg:composer/pimcore/direct-edit@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/direct-edit/2026.4.9999999.9999999-dev/r0a6f379814f3f60038e5a9e657d44b8f46c7b060.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/direct-edit/2026.4.0.0/r0a6f379814f3f60038e5a9e657d44b8f46c7b060.zip",
           "type": "distribution",
           "comment": "dist reference: 0a6f379814f3f60038e5a9e657d44b8f46c7b060"
         },
@@ -6923,7 +6923,7 @@
           "comment": "dist reference: 0a6f379814f3f60038e5a9e657d44b8f46c7b060"
         },
         {
-          "url": "https://github.com/pimcore/direct-edit/tree/2026.4",
+          "url": "https://github.com/pimcore/direct-edit/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -6950,10 +6950,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/ecommerce-framework-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/ecommerce-framework-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "ecommerce-framework-bundle",
-      "version": "2026.4.x-dev 7c52faa",
+      "version": "v2026.4.0",
       "description": "Pimcore Ecommerce Bundle",
       "licenses": [
         {
@@ -6963,10 +6963,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/ecommerce-framework-bundle@2026.4.x-dev%207c52faa",
+      "purl": "pkg:composer/pimcore/ecommerce-framework-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/ecommerce-framework-bundle/2026.4.9999999.9999999-dev/r7c52faab3c768ff3e16000170a9c0410a2876796.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/ecommerce-framework-bundle/2026.4.0.0/r7c52faab3c768ff3e16000170a9c0410a2876796.zip",
           "type": "distribution",
           "comment": "dist reference: 7c52faab3c768ff3e16000170a9c0410a2876796"
         },
@@ -6976,7 +6976,7 @@
           "comment": "dist reference: 7c52faab3c768ff3e16000170a9c0410a2876796"
         },
         {
-          "url": "https://github.com/pimcore/ee-ecommerce-framework-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/ee-ecommerce-framework-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7003,10 +7003,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/elasticsearch-client-2026.9999999.9999999.9999999-dev",
+      "bom-ref": "pimcore/elasticsearch-client-2026.4.0.0",
       "group": "pimcore",
       "name": "elasticsearch-client",
-      "version": "2026.x-dev 97c12fd",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -7015,7 +7015,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/elasticsearch-client@2026.x-dev%2097c12fd",
+      "purl": "pkg:composer/pimcore/elasticsearch-client@v2026.4.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/pimcore/elasticsearch-client/zipball/97c12fd070edf4a400441953686df87c20cd6a81",
@@ -7033,7 +7033,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/elasticsearch-client/tree/2026.x",
+          "url": "https://github.com/pimcore/elasticsearch-client/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -7055,10 +7055,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/enterprise-subscription-tools-2026.3.6.0",
+      "bom-ref": "pimcore/enterprise-subscription-tools-2026.4.0.0",
       "group": "pimcore",
       "name": "enterprise-subscription-tools",
-      "version": "v2026.3.6",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -7067,20 +7067,20 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/enterprise-subscription-tools@v2026.3.6",
+      "purl": "pkg:composer/pimcore/enterprise-subscription-tools@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/enterprise-subscription-tools/2026.3.6.0/r7840384324a9cfd87df31cfb6baedf3cbdcee193.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/enterprise-subscription-tools/2026.4.0.0/r632ff3cd0d666f2de79247529b245abc118f9b13.zip",
           "type": "distribution",
-          "comment": "dist reference: 7840384324a9cfd87df31cfb6baedf3cbdcee193"
+          "comment": "dist reference: 632ff3cd0d666f2de79247529b245abc118f9b13"
         },
         {
-          "url": "https://api.github.com/repos/pimcore/enterprise-subscription-tools/zipball/7840384324a9cfd87df31cfb6baedf3cbdcee193",
+          "url": "https://api.github.com/repos/pimcore/enterprise-subscription-tools/zipball/632ff3cd0d666f2de79247529b245abc118f9b13",
           "type": "distribution",
-          "comment": "dist reference: 7840384324a9cfd87df31cfb6baedf3cbdcee193"
+          "comment": "dist reference: 632ff3cd0d666f2de79247529b245abc118f9b13"
         },
         {
-          "url": "https://github.com/pimcore/enterprise-subscription-tools/tree/v2026.3.6",
+          "url": "https://github.com/pimcore/enterprise-subscription-tools/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7093,11 +7093,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "7840384324a9cfd87df31cfb6baedf3cbdcee193"
+          "value": "632ff3cd0d666f2de79247529b245abc118f9b13"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "7840384324a9cfd87df31cfb6baedf3cbdcee193"
+          "value": "632ff3cd0d666f2de79247529b245abc118f9b13"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7107,10 +7107,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/frontend-permission-toolkit-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/frontend-permission-toolkit-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "frontend-permission-toolkit-bundle",
-      "version": "2026.4.x-dev 2ad412d",
+      "version": "v2026.4.0",
       "description": "Provides a way to configure permissions for frontend applications in data objects.",
       "licenses": [
         {
@@ -7120,7 +7120,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/frontend-permission-toolkit-bundle@2026.4.x-dev%202ad412d",
+      "purl": "pkg:composer/pimcore/frontend-permission-toolkit-bundle@v2026.4.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/pimcore/frontend-permission-toolkit/zipball/2ad412d6e8b29c6e0feead765fb846a2707b8dc6",
@@ -7138,7 +7138,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/frontend-permission-toolkit/tree/2026.4",
+          "url": "https://github.com/pimcore/frontend-permission-toolkit/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -7160,10 +7160,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/generic-data-index-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "generic-data-index-bundle",
-      "version": "2026.4.x-dev cf24ff2",
+      "version": "v2026.4.0",
       "description": "Pimcore Generic data index Bundle",
       "licenses": [
         {
@@ -7173,7 +7173,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/generic-data-index-bundle@2026.4.x-dev%20cf24ff2",
+      "purl": "pkg:composer/pimcore/generic-data-index-bundle@v2026.4.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/pimcore/generic-data-index-bundle/zipball/cf24ff20d122e8db199e1e86b07498c03d432b30",
@@ -7191,7 +7191,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/generic-data-index-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/generic-data-index-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -7213,10 +7213,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/headless-documents-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/headless-documents-2026.4.0.0",
       "group": "pimcore",
       "name": "headless-documents",
-      "version": "2026.4.x-dev 5c957fd",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -7225,10 +7225,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/headless-documents@2026.4.x-dev%205c957fd",
+      "purl": "pkg:composer/pimcore/headless-documents@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/headless-documents/2026.4.9999999.9999999-dev/r5c957fd34d83edc7eafd0f1448e058518a4c6188.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/headless-documents/2026.4.0.0/r5c957fd34d83edc7eafd0f1448e058518a4c6188.zip",
           "type": "distribution",
           "comment": "dist reference: 5c957fd34d83edc7eafd0f1448e058518a4c6188"
         },
@@ -7238,7 +7238,7 @@
           "comment": "dist reference: 5c957fd34d83edc7eafd0f1448e058518a4c6188"
         },
         {
-          "url": "https://github.com/pimcore/headless-documents/tree/2026.4",
+          "url": "https://github.com/pimcore/headless-documents/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7265,10 +7265,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/number-sequence-generator-2026.3.0.0",
+      "bom-ref": "pimcore/number-sequence-generator-2026.4.0.0",
       "group": "pimcore",
       "name": "number-sequence-generator",
-      "version": "v2026.3.0",
+      "version": "v2026.4.0",
       "description": "Pimcore Number Sequence Generator",
       "licenses": [
         {
@@ -7278,17 +7278,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/number-sequence-generator@v2026.3.0",
+      "purl": "pkg:composer/pimcore/number-sequence-generator@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/pimcore/number-sequence-generator/zipball/342bffeff0f05b4aaeb8d0609565f4d69a54794a",
+          "url": "https://api.github.com/repos/pimcore/number-sequence-generator/zipball/d04fc7f9519e69589d71d5a2f60a0561ca436f2b",
           "type": "distribution",
-          "comment": "dist reference: 342bffeff0f05b4aaeb8d0609565f4d69a54794a"
+          "comment": "dist reference: d04fc7f9519e69589d71d5a2f60a0561ca436f2b"
         },
         {
           "url": "https://github.com/pimcore/number-sequence-generator.git",
           "type": "vcs",
-          "comment": "source reference: 342bffeff0f05b4aaeb8d0609565f4d69a54794a"
+          "comment": "source reference: d04fc7f9519e69589d71d5a2f60a0561ca436f2b"
         },
         {
           "url": "https://github.com/pimcore/number-sequence-generator/issues",
@@ -7296,7 +7296,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/number-sequence-generator/tree/v2026.3.0",
+          "url": "https://github.com/pimcore/number-sequence-generator/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -7304,11 +7304,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "342bffeff0f05b4aaeb8d0609565f4d69a54794a"
+          "value": "d04fc7f9519e69589d71d5a2f60a0561ca436f2b"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "342bffeff0f05b4aaeb8d0609565f4d69a54794a"
+          "value": "d04fc7f9519e69589d71d5a2f60a0561ca436f2b"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7318,10 +7318,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/object-merger-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/object-merger-2026.4.0.0",
       "group": "pimcore",
       "name": "object-merger",
-      "version": "2026.4.x-dev c8b6bdb",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -7330,7 +7330,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/object-merger@2026.4.x-dev%20c8b6bdb",
+      "purl": "pkg:composer/pimcore/object-merger@v2026.4.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/pimcore/object-merger/zipball/c8b6bdb3d6ea0fc8b3f50f4bdaa347c5940464b2",
@@ -7348,7 +7348,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/object-merger/tree/2026.4",
+          "url": "https://github.com/pimcore/object-merger/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -7370,10 +7370,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/openid-connect-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/openid-connect-2026.4.0.0",
       "group": "pimcore",
       "name": "openid-connect",
-      "version": "2026.4.x-dev a8aa921",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -7382,10 +7382,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/openid-connect@2026.4.x-dev%20a8aa921",
+      "purl": "pkg:composer/pimcore/openid-connect@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/openid-connect/2026.4.9999999.9999999-dev/ra8aa921f5f39ca702721a5e71f7f3edc69f33441.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/openid-connect/2026.4.0.0/ra8aa921f5f39ca702721a5e71f7f3edc69f33441.zip",
           "type": "distribution",
           "comment": "dist reference: a8aa921f5f39ca702721a5e71f7f3edc69f33441"
         },
@@ -7395,7 +7395,7 @@
           "comment": "dist reference: a8aa921f5f39ca702721a5e71f7f3edc69f33441"
         },
         {
-          "url": "https://github.com/pimcore/openid-connect/tree/2026.4",
+          "url": "https://github.com/pimcore/openid-connect/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7422,10 +7422,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/opensearch-client-2026.9999999.9999999.9999999-dev",
+      "bom-ref": "pimcore/opensearch-client-2026.4.0.0",
       "group": "pimcore",
       "name": "opensearch-client",
-      "version": "2026.x-dev 4582ace",
+      "version": "v2026.4.0",
       "description": "Pimcore Opensearch Client",
       "licenses": [
         {
@@ -7435,7 +7435,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/opensearch-client@2026.x-dev%204582ace",
+      "purl": "pkg:composer/pimcore/opensearch-client@v2026.4.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/pimcore/opensearch-client/zipball/4582ace210865d22d1ff371ea47ba3a0a38d9071",
@@ -7453,7 +7453,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/opensearch-client/tree/2026.x",
+          "url": "https://github.com/pimcore/opensearch-client/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -7475,10 +7475,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/personalization-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/personalization-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "personalization-bundle",
-      "version": "2026.4.x-dev 50594f1",
+      "version": "v2026.4.0",
       "description": "Pimcore Personalization Bundle",
       "licenses": [
         {
@@ -7488,10 +7488,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/personalization-bundle@2026.4.x-dev%2050594f1",
+      "purl": "pkg:composer/pimcore/personalization-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/personalization-bundle/2026.4.9999999.9999999-dev/r50594f1ca8d9d66a5a96d6f93a99fdb8c35d9643.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/personalization-bundle/2026.4.0.0/r50594f1ca8d9d66a5a96d6f93a99fdb8c35d9643.zip",
           "type": "distribution",
           "comment": "dist reference: 50594f1ca8d9d66a5a96d6f93a99fdb8c35d9643"
         },
@@ -7501,7 +7501,7 @@
           "comment": "dist reference: 50594f1ca8d9d66a5a96d6f93a99fdb8c35d9643"
         },
         {
-          "url": "https://github.com/pimcore/ee-personalization-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/ee-personalization-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7528,11 +7528,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/pimcore-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/pimcore-2026.4.0.0",
       "author": "pimcore Team",
       "group": "pimcore",
       "name": "pimcore",
-      "version": "2026.4.x-dev 44b635c",
+      "version": "v2026.4.0",
       "description": "Content \u0026 Product Management Framework (CMS/PIM/E-Commerce)",
       "licenses": [
         {
@@ -7542,17 +7542,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/pimcore@2026.4.x-dev%2044b635c",
+      "purl": "pkg:composer/pimcore/pimcore@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/pimcore/2026.4.9999999.9999999-dev/r44b635c64f1fd8860607e7d20a38f9cf403b7e54.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/pimcore/2026.4.0.0/r7b94600f7ba18c74e5b9bad0387f39bf1bf2a2e0.zip",
           "type": "distribution",
-          "comment": "dist reference: 44b635c64f1fd8860607e7d20a38f9cf403b7e54"
+          "comment": "dist reference: 7b94600f7ba18c74e5b9bad0387f39bf1bf2a2e0"
         },
         {
-          "url": "https://api.github.com/repos/pimcore/ee-pimcore/zipball/44b635c64f1fd8860607e7d20a38f9cf403b7e54",
+          "url": "https://api.github.com/repos/pimcore/ee-pimcore/zipball/7b94600f7ba18c74e5b9bad0387f39bf1bf2a2e0",
           "type": "distribution",
-          "comment": "dist reference: 44b635c64f1fd8860607e7d20a38f9cf403b7e54"
+          "comment": "dist reference: 7b94600f7ba18c74e5b9bad0387f39bf1bf2a2e0"
         },
         {
           "url": "https://www.pimcore.com/",
@@ -7588,11 +7588,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "44b635c64f1fd8860607e7d20a38f9cf403b7e54"
+          "value": "7b94600f7ba18c74e5b9bad0387f39bf1bf2a2e0"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "44b635c64f1fd8860607e7d20a38f9cf403b7e54"
+          "value": "7b94600f7ba18c74e5b9bad0387f39bf1bf2a2e0"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7602,10 +7602,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/pimcore-agent-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/pimcore-agent-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "pimcore-agent-bundle",
-      "version": "2026.4.x-dev a795311",
+      "version": "v2026.4.0",
       "description": "AI agent framework for Pimcore \u2014 chat-based assistants with MCP tool integration, HITL proposals, and Studio UI configuration",
       "licenses": [
         {
@@ -7615,10 +7615,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/pimcore-agent-bundle@2026.4.x-dev%20a795311",
+      "purl": "pkg:composer/pimcore/pimcore-agent-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/pimcore-agent-bundle/2026.4.9999999.9999999-dev/ra795311a4f37f4276af02c1c83304d3577761d45.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/pimcore-agent-bundle/2026.4.0.0/ra795311a4f37f4276af02c1c83304d3577761d45.zip",
           "type": "distribution",
           "comment": "dist reference: a795311a4f37f4276af02c1c83304d3577761d45"
         },
@@ -7628,7 +7628,7 @@
           "comment": "dist reference: a795311a4f37f4276af02c1c83304d3577761d45"
         },
         {
-          "url": "https://github.com/pimcore/pimcore-agent-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/pimcore-agent-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7655,10 +7655,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/portal-engine-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/portal-engine-2026.4.0.0",
       "group": "pimcore",
       "name": "portal-engine",
-      "version": "2026.4.x-dev ac187f6",
+      "version": "v2026.4.0",
       "description": "Pimcore Portal Engine",
       "licenses": [
         {
@@ -7668,10 +7668,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/portal-engine@2026.4.x-dev%20ac187f6",
+      "purl": "pkg:composer/pimcore/portal-engine@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/portal-engine/2026.4.9999999.9999999-dev/rac187f6cf32b7307d703d127c8d20c8fedccfe3c.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/portal-engine/2026.4.0.0/rac187f6cf32b7307d703d127c8d20c8fedccfe3c.zip",
           "type": "distribution",
           "comment": "dist reference: ac187f6cf32b7307d703d127c8d20c8fedccfe3c"
         },
@@ -7681,7 +7681,7 @@
           "comment": "dist reference: ac187f6cf32b7307d703d127c8d20c8fedccfe3c"
         },
         {
-          "url": "https://github.com/pimcore/portal-engine/tree/2026.4",
+          "url": "https://github.com/pimcore/portal-engine/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7708,10 +7708,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/portal-ui-kit-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/portal-ui-kit-2026.4.0.0",
       "group": "pimcore",
       "name": "portal-ui-kit",
-      "version": "2026.4.x-dev ee9863a",
+      "version": "v2026.4.0",
       "description": "Portal UI Kit \u2014 the reusable Studio-stack host framework for building standalone Portal Engine (and other) frontends. Ships the @pimcore/portal-ui-kit facade package under frontend/. This package contains no PHP: it exists purely to distribute that frontend to consumers, the same way pimcore/studio-ui-bundle distributes its own assets/ tree.",
       "licenses": [
         {
@@ -7721,10 +7721,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/portal-ui-kit@2026.4.x-dev%20ee9863a",
+      "purl": "pkg:composer/pimcore/portal-ui-kit@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/portal-ui-kit/2026.4.9999999.9999999-dev/ree9863aee8ae8501ef7012f872fea820a95de3ae.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/portal-ui-kit/2026.4.0.0/ree9863aee8ae8501ef7012f872fea820a95de3ae.zip",
           "type": "distribution",
           "comment": "dist reference: ee9863aee8ae8501ef7012f872fea820a95de3ae"
         },
@@ -7734,7 +7734,7 @@
           "comment": "dist reference: ee9863aee8ae8501ef7012f872fea820a95de3ae"
         },
         {
-          "url": "https://github.com/pimcore/portal-ui-kit/tree/2026.4",
+          "url": "https://github.com/pimcore/portal-ui-kit/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7761,10 +7761,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/quill-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/quill-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "quill-bundle",
-      "version": "2026.4.x-dev 0ee5c2d",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -7773,7 +7773,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/quill-bundle@2026.4.x-dev%200ee5c2d",
+      "purl": "pkg:composer/pimcore/quill-bundle@v2026.4.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/pimcore/quill-bundle/zipball/0ee5c2d7db4d754676cad8cbc097a071a6007cd0",
@@ -7791,7 +7791,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/quill-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/quill-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -7813,10 +7813,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/search-query-parser-2026.3.0.0",
+      "bom-ref": "pimcore/search-query-parser-2026.4.0.0",
       "group": "pimcore",
       "name": "search-query-parser",
-      "version": "v2026.3.0",
+      "version": "v2026.4.0",
       "description": "Parses a simplified SQL-like query string into a syntax tree which can be used to build search queries",
       "licenses": [
         {
@@ -7826,17 +7826,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/search-query-parser@v2026.3.0",
+      "purl": "pkg:composer/pimcore/search-query-parser@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/pimcore/search-query-parser/zipball/988995f9a7a6a95ec2b5544f02a74dcc596dc6c9",
+          "url": "https://api.github.com/repos/pimcore/search-query-parser/zipball/9238633338272b9f0cbc1a135072b4f6c2ec2111",
           "type": "distribution",
-          "comment": "dist reference: 988995f9a7a6a95ec2b5544f02a74dcc596dc6c9"
+          "comment": "dist reference: 9238633338272b9f0cbc1a135072b4f6c2ec2111"
         },
         {
           "url": "https://github.com/pimcore/search-query-parser.git",
           "type": "vcs",
-          "comment": "source reference: 988995f9a7a6a95ec2b5544f02a74dcc596dc6c9"
+          "comment": "source reference: 9238633338272b9f0cbc1a135072b4f6c2ec2111"
         },
         {
           "url": "https://github.com/pimcore/search-query-parser/issues",
@@ -7844,7 +7844,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/search-query-parser/tree/v2026.3.0",
+          "url": "https://github.com/pimcore/search-query-parser/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -7852,11 +7852,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "988995f9a7a6a95ec2b5544f02a74dcc596dc6c9"
+          "value": "9238633338272b9f0cbc1a135072b4f6c2ec2111"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "988995f9a7a6a95ec2b5544f02a74dcc596dc6c9"
+          "value": "9238633338272b9f0cbc1a135072b4f6c2ec2111"
         },
         {
           "name": "cdx:composer:package:type",
@@ -7866,10 +7866,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/static-resolver-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "static-resolver-bundle",
-      "version": "2026.4.x-dev 0682ad5",
+      "version": "v2026.4.0",
       "description": "Pimcore Static Resolver Bundle",
       "licenses": [
         {
@@ -7879,7 +7879,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/static-resolver-bundle@2026.4.x-dev%200682ad5",
+      "purl": "pkg:composer/pimcore/static-resolver-bundle@v2026.4.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/pimcore/static-resolver-bundle/zipball/0682ad5fad643e10de2bdedef1a92e17eac9dbd8",
@@ -7897,7 +7897,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/static-resolver-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/static-resolver-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -7919,10 +7919,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/statistics-explorer-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/statistics-explorer-2026.4.0.0",
       "group": "pimcore",
       "name": "statistics-explorer",
-      "version": "2026.4.x-dev ff08937",
+      "version": "v2026.4.0",
       "description": "A simple statistics tool, that can be integrated into your application and allows users to dig into data and create statistic reports.",
       "licenses": [
         {
@@ -7932,10 +7932,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/statistics-explorer@2026.4.x-dev%20ff08937",
+      "purl": "pkg:composer/pimcore/statistics-explorer@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/statistics-explorer/2026.4.9999999.9999999-dev/rff089372b7a2e7e9f229596b9119d65b373eea63.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/statistics-explorer/2026.4.0.0/rff089372b7a2e7e9f229596b9119d65b373eea63.zip",
           "type": "distribution",
           "comment": "dist reference: ff089372b7a2e7e9f229596b9119d65b373eea63"
         },
@@ -7945,7 +7945,7 @@
           "comment": "dist reference: ff089372b7a2e7e9f229596b9119d65b373eea63"
         },
         {
-          "url": "https://github.com/pimcore/statistics-explorer/tree/2026.4",
+          "url": "https://github.com/pimcore/statistics-explorer/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -7972,10 +7972,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/studio-backend-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "studio-backend-bundle",
-      "version": "2026.4.x-dev 112bd55",
+      "version": "v2026.4.0",
       "description": "Pimcore Studio Backend Bundle",
       "licenses": [
         {
@@ -7985,17 +7985,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/studio-backend-bundle@2026.4.x-dev%20112bd55",
+      "purl": "pkg:composer/pimcore/studio-backend-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/pimcore/studio-backend-bundle/zipball/112bd559dce3529dcc28546d7580add11614eac9",
+          "url": "https://api.github.com/repos/pimcore/studio-backend-bundle/zipball/d3fe9a24befb31aa0e74def2c7d8f3f151d47b42",
           "type": "distribution",
-          "comment": "dist reference: 112bd559dce3529dcc28546d7580add11614eac9"
+          "comment": "dist reference: d3fe9a24befb31aa0e74def2c7d8f3f151d47b42"
         },
         {
           "url": "https://github.com/pimcore/studio-backend-bundle.git",
           "type": "vcs",
-          "comment": "source reference: 112bd559dce3529dcc28546d7580add11614eac9"
+          "comment": "source reference: d3fe9a24befb31aa0e74def2c7d8f3f151d47b42"
         },
         {
           "url": "https://github.com/pimcore/studio-backend-bundle/issues",
@@ -8003,7 +8003,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/studio-backend-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/studio-backend-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -8011,11 +8011,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "112bd559dce3529dcc28546d7580add11614eac9"
+          "value": "d3fe9a24befb31aa0e74def2c7d8f3f151d47b42"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "112bd559dce3529dcc28546d7580add11614eac9"
+          "value": "d3fe9a24befb31aa0e74def2c7d8f3f151d47b42"
         },
         {
           "name": "cdx:composer:package:type",
@@ -8025,10 +8025,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/studio-dashboards-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/studio-dashboards-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "studio-dashboards-bundle",
-      "version": "2026.4.x-dev 0b5718e",
+      "version": "v2026.4.0",
       "description": "Pimcore Studio Dashboards Bundle",
       "licenses": [
         {
@@ -8038,10 +8038,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/studio-dashboards-bundle@2026.4.x-dev%200b5718e",
+      "purl": "pkg:composer/pimcore/studio-dashboards-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/studio-dashboards-bundle/2026.4.9999999.9999999-dev/r0b5718eff440d1d800af8e53408b363c42ed3b59.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/studio-dashboards-bundle/2026.4.0.0/r0b5718eff440d1d800af8e53408b363c42ed3b59.zip",
           "type": "distribution",
           "comment": "dist reference: 0b5718eff440d1d800af8e53408b363c42ed3b59"
         },
@@ -8051,7 +8051,7 @@
           "comment": "dist reference: 0b5718eff440d1d800af8e53408b363c42ed3b59"
         },
         {
-          "url": "https://github.com/pimcore/studio-dashboards-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/studio-dashboards-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -8078,10 +8078,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/studio-ui-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "studio-ui-bundle",
-      "version": "2026.4.x-dev 24906e6",
+      "version": "v2026.4.0",
       "description": "Pimcore Studio Ui Bundle",
       "licenses": [
         {
@@ -8091,17 +8091,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/studio-ui-bundle@2026.4.x-dev%2024906e6",
+      "purl": "pkg:composer/pimcore/studio-ui-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/pimcore/studio-ui-bundle/zipball/24906e6e158ad9f81511b029502eec336c75e3e2",
+          "url": "https://api.github.com/repos/pimcore/studio-ui-bundle/zipball/f886803724f41dd3435d952cc36cffbab4f0e437",
           "type": "distribution",
-          "comment": "dist reference: 24906e6e158ad9f81511b029502eec336c75e3e2"
+          "comment": "dist reference: f886803724f41dd3435d952cc36cffbab4f0e437"
         },
         {
           "url": "https://github.com/pimcore/studio-ui-bundle.git",
           "type": "vcs",
-          "comment": "source reference: 24906e6e158ad9f81511b029502eec336c75e3e2"
+          "comment": "source reference: f886803724f41dd3435d952cc36cffbab4f0e437"
         },
         {
           "url": "https://github.com/pimcore/studio-ui-bundle/issues",
@@ -8109,7 +8109,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/pimcore/studio-ui-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/studio-ui-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -8117,11 +8117,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "24906e6e158ad9f81511b029502eec336c75e3e2"
+          "value": "f886803724f41dd3435d952cc36cffbab4f0e437"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "24906e6e158ad9f81511b029502eec336c75e3e2"
+          "value": "f886803724f41dd3435d952cc36cffbab4f0e437"
         },
         {
           "name": "cdx:composer:package:type",
@@ -8131,10 +8131,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/tinymce-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/tinymce-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "tinymce-bundle",
-      "version": "2026.4.x-dev aa4ad0b",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -8143,10 +8143,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/tinymce-bundle@2026.4.x-dev%20aa4ad0b",
+      "purl": "pkg:composer/pimcore/tinymce-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/tinymce-bundle/2026.4.9999999.9999999-dev/raa4ad0b66676cfa005cfd8c8b31183cfb7d4d57b.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/tinymce-bundle/2026.4.0.0/raa4ad0b66676cfa005cfd8c8b31183cfb7d4d57b.zip",
           "type": "distribution",
           "comment": "dist reference: aa4ad0b66676cfa005cfd8c8b31183cfb7d4d57b"
         },
@@ -8156,7 +8156,7 @@
           "comment": "dist reference: aa4ad0b66676cfa005cfd8c8b31183cfb7d4d57b"
         },
         {
-          "url": "https://github.com/pimcore/ee-tinymce-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/ee-tinymce-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -8183,10 +8183,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/translations-provider-interfaces-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/translations-provider-interfaces-2026.4.0.0",
       "group": "pimcore",
       "name": "translations-provider-interfaces",
-      "version": "2026.4.x-dev 134a9e6",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -8195,10 +8195,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/translations-provider-interfaces@2026.4.x-dev%20134a9e6",
+      "purl": "pkg:composer/pimcore/translations-provider-interfaces@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/translations-provider-interfaces/2026.4.9999999.9999999-dev/r134a9e68b4825bfa8417eb66b0da316c03975dc7.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/translations-provider-interfaces/2026.4.0.0/r134a9e68b4825bfa8417eb66b0da316c03975dc7.zip",
           "type": "distribution",
           "comment": "dist reference: 134a9e68b4825bfa8417eb66b0da316c03975dc7"
         },
@@ -8208,7 +8208,7 @@
           "comment": "dist reference: 134a9e68b4825bfa8417eb66b0da316c03975dc7"
         },
         {
-          "url": "https://github.com/pimcore/translations-provider-interfaces/tree/2026.4",
+          "url": "https://github.com/pimcore/translations-provider-interfaces/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -8235,10 +8235,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/web-to-print-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/web-to-print-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "web-to-print-bundle",
-      "version": "2026.4.x-dev 075eed0",
+      "version": "v2026.4.0",
       "description": "Pimcore WebToPrint Bundle",
       "licenses": [
         {
@@ -8248,10 +8248,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/web-to-print-bundle@2026.4.x-dev%20075eed0",
+      "purl": "pkg:composer/pimcore/web-to-print-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/web-to-print-bundle/2026.4.9999999.9999999-dev/r075eed07957d56c1a421145a278a0208e4a39726.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/web-to-print-bundle/2026.4.0.0/r075eed07957d56c1a421145a278a0208e4a39726.zip",
           "type": "distribution",
           "comment": "dist reference: 075eed07957d56c1a421145a278a0208e4a39726"
         },
@@ -8261,7 +8261,7 @@
           "comment": "dist reference: 075eed07957d56c1a421145a278a0208e4a39726"
         },
         {
-          "url": "https://github.com/pimcore/ee-web-to-print-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/ee-web-to-print-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -8288,10 +8288,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/workflow-automation-integration-bundle-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/workflow-automation-integration-bundle-2026.4.0.0",
       "group": "pimcore",
       "name": "workflow-automation-integration-bundle",
-      "version": "2026.4.x-dev d1e87db",
+      "version": "v2026.4.0",
       "description": "Pimcore Workflow Automation Integration Bundle",
       "licenses": [
         {
@@ -8301,10 +8301,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/workflow-automation-integration-bundle@2026.4.x-dev%20d1e87db",
+      "purl": "pkg:composer/pimcore/workflow-automation-integration-bundle@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/workflow-automation-integration-bundle/2026.4.9999999.9999999-dev/rd1e87db2bcc27e3109bfaf115b9a796223c3e30c.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/workflow-automation-integration-bundle/2026.4.0.0/rd1e87db2bcc27e3109bfaf115b9a796223c3e30c.zip",
           "type": "distribution",
           "comment": "dist reference: d1e87db2bcc27e3109bfaf115b9a796223c3e30c"
         },
@@ -8314,7 +8314,7 @@
           "comment": "dist reference: d1e87db2bcc27e3109bfaf115b9a796223c3e30c"
         },
         {
-          "url": "https://github.com/pimcore/workflow-automation-integration-bundle/tree/2026.4",
+          "url": "https://github.com/pimcore/workflow-automation-integration-bundle/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -8341,10 +8341,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pimcore/workflow-designer-2026.4.9999999.9999999-dev",
+      "bom-ref": "pimcore/workflow-designer-2026.4.0.0",
       "group": "pimcore",
       "name": "workflow-designer",
-      "version": "2026.4.x-dev c5b4f24",
+      "version": "v2026.4.0",
       "licenses": [
         {
           "license": {
@@ -8353,10 +8353,10 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/workflow-designer@2026.4.x-dev%20c5b4f24",
+      "purl": "pkg:composer/pimcore/workflow-designer@v2026.4.0",
       "externalReferences": [
         {
-          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/workflow-designer/2026.4.9999999.9999999-dev/rc5b4f241786ca2af227d5ba089485786cf2b4846.zip",
+          "url": "https://repo.pimcore.com/github-actions/dists/pimcore/workflow-designer/2026.4.0.0/rc5b4f241786ca2af227d5ba089485786cf2b4846.zip",
           "type": "distribution",
           "comment": "dist reference: c5b4f241786ca2af227d5ba089485786cf2b4846"
         },
@@ -8366,7 +8366,7 @@
           "comment": "dist reference: c5b4f241786ca2af227d5ba089485786cf2b4846"
         },
         {
-          "url": "https://github.com/pimcore/workflow-designer/tree/2026.4",
+          "url": "https://github.com/pimcore/workflow-designer/tree/v2026.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         },
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.4.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.4.x-dev f482e92",
+      "version": "2026.4.x-dev 5e3c6d1",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%20f482e92",
+      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%205e3c6d1",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "f482e925fa264cc5266e0510f47988232051335b"
+          "value": "5e3c6d15ef5ee61952b5052bf31a31ff5cacc2ef"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "f482e925fa264cc5266e0510f47988232051335b"
+          "value": "5e3c6d15ef5ee61952b5052bf31a31ff5cacc2ef"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558100,17 +558100,17 @@
     {
       "ref": "gotenberg/gotenberg-php-3.13.0.0",
       "dependsOn": [
-        "guzzlehttp/psr7-3.6.1.0",
+        "guzzlehttp/psr7-3.6.2.0",
         "php-http/discovery-1.21.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-message-2.0.0.0"
       ]
     },
     {
-      "ref": "guzzlehttp/guzzle-8.7.0.0",
+      "ref": "guzzlehttp/guzzle-8.8.0.0",
       "dependsOn": [
         "guzzlehttp/promises-3.2.0.0",
-        "guzzlehttp/psr7-3.6.1.0",
+        "guzzlehttp/psr7-3.6.2.0",
         "psr/http-client-1.0.3.0",
         "psr/http-factory-1.1.0.0",
         "symfony/polyfill-php80-1.43.0.0",
@@ -558121,7 +558121,7 @@
       "ref": "guzzlehttp/promises-3.2.0.0"
     },
     {
-      "ref": "guzzlehttp/psr7-3.6.1.0",
+      "ref": "guzzlehttp/psr7-3.6.2.0",
       "dependsOn": [
         "psr/http-factory-1.1.0.0",
         "psr/http-message-2.0.0.0",
@@ -558206,8 +558206,8 @@
     {
       "ref": "league/oauth2-client-2.10.0.0",
       "dependsOn": [
-        "guzzlehttp/guzzle-8.7.0.0",
-        "guzzlehttp/psr7-3.6.1.0"
+        "guzzlehttp/guzzle-8.8.0.0",
+        "guzzlehttp/psr7-3.6.2.0"
       ]
     },
     {
@@ -558296,7 +558296,7 @@
       "ref": "mjaschen/phpgeo-6.0.5.0"
     },
     {
-      "ref": "monolog/monolog-3.13.0.0",
+      "ref": "monolog/monolog-3.14.0.0",
       "dependsOn": [
         "psr/log-3.0.2.0"
       ]
@@ -558484,132 +558484,132 @@
       "ref": "phpstan/phpdoc-parser-2.6.1.0"
     },
     {
-      "ref": "pimcore/asset-metadata-class-definitions-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/asset-metadata-class-definitions-2026.4.0.0",
       "dependsOn": [
         "nesbot/carbon-3.15.2.0",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "zircote/swagger-php-7.15.0.0"
       ]
     },
     {
-      "ref": "pimcore/backend-power-tools-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/backend-power-tools-bundle-2026.4.0.0",
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "doctrine/orm-3.8.0.0",
         "nesbot/carbon-3.15.2.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/object-merger-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/object-merger-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/change-control-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/change-control-bundle-2026.4.0.0",
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "doctrine/orm-3.8.0.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/copilot-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/copilot-bundle-2026.4.0.0",
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/customer-management-framework-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/customer-management-framework-bundle-2026.4.0.0",
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "doctrine/migrations-3.10.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
         "drewm/mailchimp-api-2.5.4.0",
-        "guzzlehttp/guzzle-8.7.0.0",
+        "guzzlehttp/guzzle-8.8.0.0",
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "nesbot/carbon-3.15.2.0",
         "openspout/openspout-5.16.0.0",
         "pear/archive_tar-1.6.1.0",
-        "pimcore/number-sequence-generator-2026.3.0.0",
-        "pimcore/object-merger-2026.4.9999999.9999999-dev",
-        "pimcore/personalization-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/search-query-parser-2026.3.0.0",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/number-sequence-generator-2026.4.0.0",
+        "pimcore/object-merger-2026.4.0.0",
+        "pimcore/personalization-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/search-query-parser-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/asset-7.4.24.0",
         "symfony/stopwatch-7.4.25.0"
       ]
     },
     {
-      "ref": "pimcore/data-hub-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/data-hub-2026.4.0.0",
       "dependsOn": [
         "nesbot/carbon-3.15.2.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "webonyx/graphql-php-15.52.5.0"
       ]
     },
     {
-      "ref": "pimcore/data-hub-file-export-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/data-hub-file-export-2026.4.0.0",
       "dependsOn": [
         "dragonmantank/cron-expression-3.6.1.0",
         "league/flysystem-bundle-3.7.1.0",
         "league/flysystem-sftp-v3-3.36.0.0",
         "nesbot/carbon-3.15.2.0",
-        "pimcore/data-hub-2026.4.9999999.9999999-dev",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/data-hub-2026.4.0.0",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/data-hub-productsup-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/data-hub-productsup-2026.4.0.0",
       "dependsOn": [
         "nesbot/carbon-3.15.2.0",
-        "pimcore/data-hub-2026.4.9999999.9999999-dev",
-        "pimcore/data-hub-file-export-2026.4.9999999.9999999-dev",
-        "pimcore/ecommerce-framework-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/data-hub-2026.4.0.0",
+        "pimcore/data-hub-file-export-2026.4.0.0",
+        "pimcore/ecommerce-framework-bundle-2026.4.0.0",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "webmozarts/console-parallelization-2.3.1.0"
       ]
     },
     {
-      "ref": "pimcore/data-hub-simple-rest-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/data-hub-simple-rest-2026.4.0.0",
       "dependsOn": [
         "doctrine/annotations-2.0.2.0",
         "mcp/sdk-0.10.0.0",
         "nesbot/carbon-3.15.2.0",
-        "pimcore/data-hub-2026.4.9999999.9999999-dev",
-        "pimcore/elasticsearch-client-2026.9999999.9999999.9999999-dev",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/opensearch-client-2026.9999999.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/data-hub-2026.4.0.0",
+        "pimcore/elasticsearch-client-2026.4.0.0",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/opensearch-client-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/psr-http-message-bridge-7.4.26.0",
         "symfony/rate-limiter-7.4.26.0",
         "webmozarts/console-parallelization-2.3.1.0",
@@ -558617,20 +558617,20 @@
       ]
     },
     {
-      "ref": "pimcore/data-hub-webhooks-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/data-hub-webhooks-2026.4.0.0",
       "dependsOn": [
         "nesbot/carbon-3.15.2.0",
-        "pimcore/data-hub-2026.4.9999999.9999999-dev",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/data-hub-2026.4.0.0",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/http-client-7.4.26.0"
       ]
     },
     {
-      "ref": "pimcore/data-importer-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/data-importer-2026.4.0.0",
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
@@ -558639,170 +558639,170 @@
         "mtdowling/jmespath.php-2.11.0.0",
         "nesbot/carbon-3.15.2.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
-        "pimcore/data-hub-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/data-hub-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "psr/clock-1.0.0.0",
         "symfony/clock-7.4.21.0",
         "webmozarts/console-parallelization-2.3.1.0"
       ]
     },
     {
-      "ref": "pimcore/data-quality-management-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/data-quality-management-bundle-2026.4.0.0",
       "dependsOn": [
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/diagnostics-mcp-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/diagnostics-mcp-bundle-2026.4.0.0",
       "dependsOn": [
         "mcp/sdk-0.10.0.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
         "symfony/rate-limiter-7.4.26.0"
       ]
     },
     {
-      "ref": "pimcore/direct-edit-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/direct-edit-2026.4.0.0",
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "lcobucci/jwt-5.7.0.0",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/mercure-0.6.5.0",
         "symfony/orm-pack-2.7.0.0",
         "symfony/security-csrf-7.4.25.0"
       ]
     },
     {
-      "ref": "pimcore/ecommerce-framework-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/ecommerce-framework-bundle-2026.4.0.0",
       "dependsOn": [
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "nesbot/carbon-3.15.2.0",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/personalization-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/personalization-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/form-7.4.26.0",
         "symfony/webpack-encore-bundle-2.4.3.0"
       ]
     },
     {
-      "ref": "pimcore/elasticsearch-client-2026.9999999.9999999.9999999-dev",
+      "ref": "pimcore/elasticsearch-client-2026.4.0.0",
       "dependsOn": [
         "elasticsearch/elasticsearch-9.6.0.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
+        "pimcore/pimcore-2026.4.0.0",
         "psr/log-3.0.2.0"
       ]
     },
     {
-      "ref": "pimcore/enterprise-subscription-tools-2026.3.6.0",
+      "ref": "pimcore/enterprise-subscription-tools-2026.4.0.0",
       "dependsOn": [
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/frontend-permission-toolkit-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/frontend-permission-toolkit-bundle-2026.4.0.0",
       "dependsOn": [
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/generic-data-index-bundle-2026.4.0.0",
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "doctrine/orm-3.8.0.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-local-3.35.3.0",
         "nesbot/carbon-3.15.2.0",
-        "pimcore/elasticsearch-client-2026.9999999.9999999.9999999-dev",
-        "pimcore/opensearch-client-2026.9999999.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/elasticsearch-client-2026.4.0.0",
+        "pimcore/opensearch-client-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
         "symfony/lock-7.4.26.0",
         "symfony/process-7.4.26.0",
         "symfony/scheduler-7.4.26.0"
       ]
     },
     {
-      "ref": "pimcore/headless-documents-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/headless-documents-2026.4.0.0",
       "dependsOn": [
-        "pimcore/data-hub-2026.4.9999999.9999999-dev",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/data-hub-2026.4.0.0",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/number-sequence-generator-2026.3.0.0",
+      "ref": "pimcore/number-sequence-generator-2026.4.0.0",
       "dependsOn": [
-        "pimcore/pimcore-2026.4.9999999.9999999-dev"
+        "pimcore/pimcore-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/object-merger-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/object-merger-2026.4.0.0",
       "dependsOn": [
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/openid-connect-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/openid-connect-2026.4.0.0",
       "dependsOn": [
         "league/oauth2-client-2.10.0.0",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/clock-7.4.21.0",
         "web-token/jwt-library-4.3.1.0"
       ]
     },
     {
-      "ref": "pimcore/opensearch-client-2026.9999999.9999999.9999999-dev",
+      "ref": "pimcore/opensearch-client-2026.4.0.0",
       "dependsOn": [
         "opensearch-project/opensearch-php-2.7.1.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
+        "pimcore/pimcore-2026.4.0.0",
         "react/promise-3.3.0.0"
       ]
     },
     {
-      "ref": "pimcore/personalization-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/personalization-bundle-2026.4.0.0",
       "dependsOn": [
         "colinmollenhour/credis-1.17.1.0",
         "geoip2/geoip2-3.5.0.0",
         "lcobucci/jwt-5.7.0.0",
         "matomo/device-detector-6.5.2.0",
         "mjaschen/phpgeo-6.0.5.0",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/form-7.4.26.0",
         "symfony/stopwatch-7.4.25.0"
       ]
     },
     {
-      "ref": "pimcore/pimcore-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/pimcore-2026.4.0.0",
       "dependsOn": [
         "composer/ca-bundle-1.6.2.0",
         "defuse/php-encryption-2.4.0.0",
@@ -558815,14 +558815,14 @@
         "egulias/email-validator-4.0.5.0",
         "friendsofsymfony/jsrouting-bundle-3.6.1.0",
         "gotenberg/gotenberg-php-3.13.0.0",
-        "guzzlehttp/guzzle-8.7.0.0",
+        "guzzlehttp/guzzle-8.8.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "league/csv-9.31.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
         "league/html-to-markdown-5.2.4.0",
         "matthiasmullie/minify-1.3.76.0",
-        "monolog/monolog-3.13.0.0",
+        "monolog/monolog-3.14.0.0",
         "mpratt/embera-2.0.44.0",
         "myclabs/deep-copy-1.14.0.0",
         "neitanod/forceutf8-2.0.4.0",
@@ -558892,18 +558892,18 @@
       ]
     },
     {
-      "ref": "pimcore/pimcore-agent-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/pimcore-agent-bundle-2026.4.0.0",
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "doctrine/orm-3.8.0.0",
         "mcp/sdk-0.10.0.0",
         "opis/json-schema-2.6.3.0",
-        "pimcore/change-control-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/change-control-bundle-2026.4.0.0",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "sabberworm/php-css-parser-9.5.0.0",
         "symfony/config-7.4.26.0",
         "symfony/dependency-injection-7.4.26.0",
@@ -558921,22 +558921,22 @@
       ]
     },
     {
-      "ref": "pimcore/portal-engine-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/portal-engine-2026.4.0.0",
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "myclabs/php-enum-1.8.5.0",
         "nesbot/carbon-3.15.2.0",
-        "pimcore/asset-metadata-class-definitions-2026.4.9999999.9999999-dev",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/frontend-permission-toolkit-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/portal-ui-kit-2026.4.9999999.9999999-dev",
-        "pimcore/statistics-explorer-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/asset-metadata-class-definitions-2026.4.0.0",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/frontend-permission-toolkit-bundle-2026.4.0.0",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/portal-ui-kit-2026.4.0.0",
+        "pimcore/statistics-explorer-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/asset-7.4.24.0",
         "symfony/form-7.4.26.0",
         "symfony/intl-7.4.26.0",
@@ -558948,54 +558948,54 @@
       ]
     },
     {
-      "ref": "pimcore/portal-ui-kit-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/portal-ui-kit-2026.4.0.0",
       "dependsOn": [
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/quill-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/quill-bundle-2026.4.0.0",
       "dependsOn": [
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/search-query-parser-2026.3.0.0",
+      "ref": "pimcore/search-query-parser-2026.4.0.0",
       "dependsOn": [
         "nikic/phlexy-0.1.0.0"
       ]
     },
     {
-      "ref": "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/static-resolver-bundle-2026.4.0.0",
       "dependsOn": [
         "friendsofphp/proxy-manager-lts-1.0.19.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev"
+        "pimcore/pimcore-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/statistics-explorer-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/statistics-explorer-2026.4.0.0",
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "elasticsearch/elasticsearch-9.6.0.0",
         "opensearch-project/opensearch-php-2.7.1.0",
         "opis/json-schema-2.6.3.0",
-        "pimcore/elasticsearch-client-2026.9999999.9999999.9999999-dev",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/opensearch-client-2026.9999999.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/portal-ui-kit-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/elasticsearch-client-2026.4.0.0",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/opensearch-client-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/portal-ui-kit-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "ramsey/uuid-4.10.0.0",
         "ramsey/uuid-doctrine-2.1.0.0",
         "symfony/scheduler-7.4.26.0"
       ]
     },
     {
-      "ref": "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/studio-backend-bundle-2026.4.0.0",
       "dependsOn": [
         "lcobucci/jwt-5.7.0.0",
         "league/csv-9.31.1.0",
@@ -559005,9 +559005,9 @@
         "php-http/discovery-1.21.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
         "psr/http-factory-1.1.0.0",
         "symfony/http-client-7.4.26.0",
         "symfony/lock-7.4.26.0",
@@ -559020,74 +559020,74 @@
       ]
     },
     {
-      "ref": "pimcore/studio-dashboards-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/studio-dashboards-bundle-2026.4.0.0",
       "dependsOn": [
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/studio-ui-bundle-2026.4.0.0",
       "dependsOn": [
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/tinymce-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/tinymce-bundle-2026.4.0.0",
       "dependsOn": [
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "tinymce/tinymce-8.11.1.0"
       ]
     },
     {
-      "ref": "pimcore/translations-provider-interfaces-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/translations-provider-interfaces-2026.4.0.0",
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "mashape/unirest-php-3.0.4.0",
         "nesbot/carbon-3.15.2.0",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/http-client-7.4.26.0",
         "translations-com/globallink-connect-api-php-4.18.6.0"
       ]
     },
     {
-      "ref": "pimcore/web-to-print-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/web-to-print-bundle-2026.4.0.0",
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/http-client-7.4.26.0"
       ]
     },
     {
-      "ref": "pimcore/workflow-automation-integration-bundle-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/workflow-automation-integration-bundle-2026.4.0.0",
       "dependsOn": [
-        "pimcore/data-hub-2026.4.9999999.9999999-dev",
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev"
+        "pimcore/data-hub-2026.4.0.0",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0"
       ]
     },
     {
-      "ref": "pimcore/workflow-designer-2026.4.9999999.9999999-dev",
+      "ref": "pimcore/workflow-designer-2026.4.0.0",
       "dependsOn": [
-        "pimcore/enterprise-subscription-tools-2026.3.6.0",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
+        "pimcore/enterprise-subscription-tools-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/webpack-encore-bundle-2.4.3.0"
       ]
     },
@@ -559495,14 +559495,14 @@
     {
       "ref": "symfony/monolog-bridge-7.4.22.0",
       "dependsOn": [
-        "monolog/monolog-3.13.0.0",
+        "monolog/monolog-3.14.0.0",
         "symfony/http-kernel-7.4.26.0"
       ]
     },
     {
       "ref": "symfony/monolog-bundle-3.11.2.0",
       "dependsOn": [
-        "monolog/monolog-3.13.0.0",
+        "monolog/monolog-3.14.0.0",
         "symfony/config-7.4.26.0",
         "symfony/dependency-injection-7.4.26.0",
         "symfony/http-kernel-7.4.26.0",
@@ -559863,42 +559863,42 @@
     {
       "ref": "pimcore/platform-version-2026.4.9999999.9999999-dev",
       "dependsOn": [
-        "pimcore/asset-metadata-class-definitions-2026.4.9999999.9999999-dev",
-        "pimcore/backend-power-tools-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/change-control-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/copilot-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/customer-management-framework-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/data-hub-2026.4.9999999.9999999-dev",
-        "pimcore/data-hub-file-export-2026.4.9999999.9999999-dev",
-        "pimcore/data-hub-productsup-2026.4.9999999.9999999-dev",
-        "pimcore/data-hub-simple-rest-2026.4.9999999.9999999-dev",
-        "pimcore/data-hub-webhooks-2026.4.9999999.9999999-dev",
-        "pimcore/data-importer-2026.4.9999999.9999999-dev",
-        "pimcore/data-quality-management-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/diagnostics-mcp-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/direct-edit-2026.4.9999999.9999999-dev",
-        "pimcore/ecommerce-framework-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/frontend-permission-toolkit-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/generic-data-index-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/headless-documents-2026.4.9999999.9999999-dev",
-        "pimcore/object-merger-2026.4.9999999.9999999-dev",
-        "pimcore/openid-connect-2026.4.9999999.9999999-dev",
-        "pimcore/personalization-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-2026.4.9999999.9999999-dev",
-        "pimcore/pimcore-agent-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/portal-engine-2026.4.9999999.9999999-dev",
-        "pimcore/portal-ui-kit-2026.4.9999999.9999999-dev",
-        "pimcore/quill-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/static-resolver-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/statistics-explorer-2026.4.9999999.9999999-dev",
-        "pimcore/studio-backend-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-dashboards-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/studio-ui-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/tinymce-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/translations-provider-interfaces-2026.4.9999999.9999999-dev",
-        "pimcore/web-to-print-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/workflow-automation-integration-bundle-2026.4.9999999.9999999-dev",
-        "pimcore/workflow-designer-2026.4.9999999.9999999-dev",
+        "pimcore/asset-metadata-class-definitions-2026.4.0.0",
+        "pimcore/backend-power-tools-bundle-2026.4.0.0",
+        "pimcore/change-control-bundle-2026.4.0.0",
+        "pimcore/copilot-bundle-2026.4.0.0",
+        "pimcore/customer-management-framework-bundle-2026.4.0.0",
+        "pimcore/data-hub-2026.4.0.0",
+        "pimcore/data-hub-file-export-2026.4.0.0",
+        "pimcore/data-hub-productsup-2026.4.0.0",
+        "pimcore/data-hub-simple-rest-2026.4.0.0",
+        "pimcore/data-hub-webhooks-2026.4.0.0",
+        "pimcore/data-importer-2026.4.0.0",
+        "pimcore/data-quality-management-bundle-2026.4.0.0",
+        "pimcore/diagnostics-mcp-bundle-2026.4.0.0",
+        "pimcore/direct-edit-2026.4.0.0",
+        "pimcore/ecommerce-framework-bundle-2026.4.0.0",
+        "pimcore/frontend-permission-toolkit-bundle-2026.4.0.0",
+        "pimcore/generic-data-index-bundle-2026.4.0.0",
+        "pimcore/headless-documents-2026.4.0.0",
+        "pimcore/object-merger-2026.4.0.0",
+        "pimcore/openid-connect-2026.4.0.0",
+        "pimcore/personalization-bundle-2026.4.0.0",
+        "pimcore/pimcore-2026.4.0.0",
+        "pimcore/pimcore-agent-bundle-2026.4.0.0",
+        "pimcore/portal-engine-2026.4.0.0",
+        "pimcore/portal-ui-kit-2026.4.0.0",
+        "pimcore/quill-bundle-2026.4.0.0",
+        "pimcore/static-resolver-bundle-2026.4.0.0",
+        "pimcore/statistics-explorer-2026.4.0.0",
+        "pimcore/studio-backend-bundle-2026.4.0.0",
+        "pimcore/studio-dashboards-bundle-2026.4.0.0",
+        "pimcore/studio-ui-bundle-2026.4.0.0",
+        "pimcore/tinymce-bundle-2026.4.0.0",
+        "pimcore/translations-provider-interfaces-2026.4.0.0",
+        "pimcore/web-to-print-bundle-2026.4.0.0",
+        "pimcore/workflow-automation-integration-bundle-2026.4.0.0",
+        "pimcore/workflow-designer-2026.4.0.0",
         "cyclonedx/cyclonedx-php-composer-5.3.0.0"
       ]
     },
