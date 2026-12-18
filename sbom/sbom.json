@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:ab2f3c03-83d9-4ecf-a108-a82ba7f340eb",
+  "serialNumber": "urn:uuid:1e763524-2d35-4b93-8f0f-bd4dbfadef23",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-17T00:03:54Z",
+    "timestamp": "2026-12-18T00:04:05Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev fc35547",
+      "version": "2026.x-dev a21a6ae",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20fc35547",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20a21a6ae",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "fc355474dbcebf37d07f81126a012759d51d662e"
+          "value": "a21a6ae2fe0601d1b2319d34f6228ca8dface246"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "fc355474dbcebf37d07f81126a012759d51d662e"
+          "value": "a21a6ae2fe0601d1b2319d34f6228ca8dface246"
         },
         {
           "name": "cdx:composer:package:type",
@@ -1680,10 +1680,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "elasticsearch/elasticsearch-9.6.0.0",
+      "bom-ref": "elasticsearch/elasticsearch-9.6.1.0",
       "group": "elasticsearch",
       "name": "elasticsearch",
-      "version": "v9.6.0",
+      "version": "v9.6.1",
       "description": "PHP Client for Elasticsearch",
       "licenses": [
         {
@@ -1693,17 +1693,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/elasticsearch/elasticsearch@v9.6.0",
+      "purl": "pkg:composer/elasticsearch/elasticsearch@v9.6.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/elastic/elasticsearch-php/zipball/1bef626b419d0a9b287697ef4fbeb0f194283df7",
+          "url": "https://api.github.com/repos/elastic/elasticsearch-php/zipball/98c5781ddc9114bb7d3a3e91184791dd20bb4e69",
           "type": "distribution",
-          "comment": "dist reference: 1bef626b419d0a9b287697ef4fbeb0f194283df7"
+          "comment": "dist reference: 98c5781ddc9114bb7d3a3e91184791dd20bb4e69"
         },
         {
           "url": "https://github.com/elastic/elasticsearch-php.git",
           "type": "vcs",
-          "comment": "source reference: 1bef626b419d0a9b287697ef4fbeb0f194283df7"
+          "comment": "source reference: 98c5781ddc9114bb7d3a3e91184791dd20bb4e69"
         },
         {
           "url": "https://github.com/elastic/elasticsearch-php/issues",
@@ -1711,7 +1711,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/elastic/elasticsearch-php/tree/v9.6.0",
+          "url": "https://github.com/elastic/elasticsearch-php/tree/v9.6.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -1719,11 +1719,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "1bef626b419d0a9b287697ef4fbeb0f194283df7"
+          "value": "98c5781ddc9114bb7d3a3e91184791dd20bb4e69"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "1bef626b419d0a9b287697ef4fbeb0f194283df7"
+          "value": "98c5781ddc9114bb7d3a3e91184791dd20bb4e69"
         },
         {
           "name": "cdx:composer:package:type",
@@ -1949,11 +1949,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "friendsofsymfony/jsrouting-bundle-3.6.1.0",
+      "bom-ref": "friendsofsymfony/jsrouting-bundle-3.6.2.0",
       "author": "William Durand, FriendsOfSymfony Community",
       "group": "friendsofsymfony",
       "name": "jsrouting-bundle",
-      "version": "3.6.1",
+      "version": "3.6.2",
       "description": "A pretty nice way to expose your Symfony routing to client applications.",
       "licenses": [
         {
@@ -1963,17 +1963,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/friendsofsymfony/jsrouting-bundle@3.6.1",
+      "purl": "pkg:composer/friendsofsymfony/jsrouting-bundle@3.6.2",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/FriendsOfSymfony/FOSJsRoutingBundle/zipball/c8af953b1a305e9d8d201f489023dc4ba6be053d",
+          "url": "https://api.github.com/repos/FriendsOfSymfony/FOSJsRoutingBundle/zipball/b40eb0c74bb5806f13237d1221911be89c779b9b",
           "type": "distribution",
-          "comment": "dist reference: c8af953b1a305e9d8d201f489023dc4ba6be053d"
+          "comment": "dist reference: b40eb0c74bb5806f13237d1221911be89c779b9b"
         },
         {
           "url": "https://github.com/FriendsOfSymfony/FOSJsRoutingBundle.git",
           "type": "vcs",
-          "comment": "source reference: c8af953b1a305e9d8d201f489023dc4ba6be053d"
+          "comment": "source reference: b40eb0c74bb5806f13237d1221911be89c779b9b"
         },
         {
           "url": "http://friendsofsymfony.github.com",
@@ -1986,7 +1986,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/FriendsOfSymfony/FOSJsRoutingBundle/tree/3.6.1",
+          "url": "https://github.com/FriendsOfSymfony/FOSJsRoutingBundle/tree/3.6.2",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -1994,11 +1994,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "c8af953b1a305e9d8d201f489023dc4ba6be053d"
+          "value": "b40eb0c74bb5806f13237d1221911be89c779b9b"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "c8af953b1a305e9d8d201f489023dc4ba6be053d"
+          "value": "b40eb0c74bb5806f13237d1221911be89c779b9b"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2126,11 +2126,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/guzzle-8.8.0.0",
+      "bom-ref": "guzzlehttp/guzzle-8.8.1.0",
       "author": "Graham Campbell, Michael Dowling, Jeremy Lindblom, George Mponos, Tobias Nyholm, M\u00E1rk S\u00E1gi-Kaz\u00E1r, Tobias Schultze",
       "group": "guzzlehttp",
       "name": "guzzle",
-      "version": "8.8.0",
+      "version": "8.8.1",
       "description": "Guzzle is a PHP HTTP client library",
       "licenses": [
         {
@@ -2140,17 +2140,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/guzzle@8.8.0",
+      "purl": "pkg:composer/guzzlehttp/guzzle@8.8.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/e36dbec8b6ba03509000a76fbc4752a6a06feb19",
+          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
           "type": "distribution",
-          "comment": "dist reference: e36dbec8b6ba03509000a76fbc4752a6a06feb19"
+          "comment": "dist reference: fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
         },
         {
           "url": "https://github.com/guzzle/guzzle.git",
           "type": "vcs",
-          "comment": "source reference: e36dbec8b6ba03509000a76fbc4752a6a06feb19"
+          "comment": "source reference: fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
         },
         {
           "url": "https://github.com/guzzle/guzzle/issues",
@@ -2158,7 +2158,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/guzzle/tree/8.8.0",
+          "url": "https://github.com/guzzle/guzzle/tree/8.8.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2166,11 +2166,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "e36dbec8b6ba03509000a76fbc4752a6a06feb19"
+          "value": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "e36dbec8b6ba03509000a76fbc4752a6a06feb19"
+          "value": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2234,11 +2234,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/psr7-3.6.2.0",
+      "bom-ref": "guzzlehttp/psr7-3.7.0.0",
       "author": "Graham Campbell, Michael Dowling, George Mponos, Tobias Nyholm, M\u00E1rk S\u00E1gi-Kaz\u00E1r, Tobias Schultze, M\u00E1rk S\u00E1gi-Kaz\u00E1r",
       "group": "guzzlehttp",
       "name": "psr7",
-      "version": "3.6.2",
+      "version": "3.7.0",
       "description": "PSR-7 message implementation that also provides common utility methods",
       "licenses": [
         {
@@ -2248,17 +2248,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/psr7@3.6.2",
+      "purl": "pkg:composer/guzzlehttp/psr7@3.7.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/psr7/zipball/508025c8526a1b38b6a00e2323e574aeab168e48",
+          "url": "https://api.github.com/repos/guzzle/psr7/zipball/97cc897a292daba6e5d89d864d9012edb8d2d2f4",
           "type": "distribution",
-          "comment": "dist reference: 508025c8526a1b38b6a00e2323e574aeab168e48"
+          "comment": "dist reference: 97cc897a292daba6e5d89d864d9012edb8d2d2f4"
         },
         {
           "url": "https://github.com/guzzle/psr7.git",
           "type": "vcs",
-          "comment": "source reference: 508025c8526a1b38b6a00e2323e574aeab168e48"
+          "comment": "source reference: 97cc897a292daba6e5d89d864d9012edb8d2d2f4"
         },
         {
           "url": "https://github.com/guzzle/psr7/issues",
@@ -2266,7 +2266,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/psr7/tree/3.6.2",
+          "url": "https://github.com/guzzle/psr7/tree/3.7.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2274,11 +2274,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "508025c8526a1b38b6a00e2323e574aeab168e48"
+          "value": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "508025c8526a1b38b6a00e2323e574aeab168e48"
+          "value": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4409,11 +4409,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "nesbot/carbon-3.15.2.0",
+      "bom-ref": "nesbot/carbon-3.16.0.0",
       "author": "Brian Nesbitt, kylekatarnls",
       "group": "nesbot",
       "name": "carbon",
-      "version": "3.15.2",
+      "version": "3.16.0",
       "description": "An API extension for DateTime that supports 281 different languages.",
       "licenses": [
         {
@@ -4423,17 +4423,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/nesbot/carbon@3.15.2",
+      "purl": "pkg:composer/nesbot/carbon@3.16.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+          "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
           "type": "distribution",
-          "comment": "dist reference: 43b160763c066ffa86450b215fde6253e5c866b1"
+          "comment": "dist reference: 17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c"
         },
         {
           "url": "https://github.com/CarbonPHP/carbon.git",
           "type": "vcs",
-          "comment": "source reference: 43b160763c066ffa86450b215fde6253e5c866b1"
+          "comment": "source reference: 17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c"
         },
         {
           "url": "https://carbonphp.github.io/carbon/",
@@ -4459,11 +4459,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "43b160763c066ffa86450b215fde6253e5c866b1"
+          "value": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "43b160763c066ffa86450b215fde6253e5c866b1"
+          "value": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4753,11 +4753,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "open-telemetry/api-1.13.0.0",
+      "bom-ref": "open-telemetry/api-1.14.0.0",
       "author": "opentelemetry-php contributors",
       "group": "open-telemetry",
       "name": "api",
-      "version": "1.13.0",
+      "version": "1.14.0",
       "description": "API for OpenTelemetry PHP.",
       "licenses": [
         {
@@ -4767,17 +4767,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/open-telemetry/api@1.13.0",
+      "purl": "pkg:composer/open-telemetry/api@1.14.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/opentelemetry-php/api/zipball/2dace793114f43ce879c15cbbd34411add11272d",
+          "url": "https://api.github.com/repos/opentelemetry-php/api/zipball/e42f595438fee20ab1a8db97982d399093a5bd21",
           "type": "distribution",
-          "comment": "dist reference: 2dace793114f43ce879c15cbbd34411add11272d"
+          "comment": "dist reference: e42f595438fee20ab1a8db97982d399093a5bd21"
         },
         {
           "url": "https://github.com/opentelemetry-php/api.git",
           "type": "vcs",
-          "comment": "source reference: 2dace793114f43ce879c15cbbd34411add11272d"
+          "comment": "source reference: e42f595438fee20ab1a8db97982d399093a5bd21"
         },
         {
           "url": "https://app.slack.com/client/T08PSQ7BQ/C01NFPCV44V",
@@ -4803,11 +4803,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "2dace793114f43ce879c15cbbd34411add11272d"
+          "value": "e42f595438fee20ab1a8db97982d399093a5bd21"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "2dace793114f43ce879c15cbbd34411add11272d"
+          "value": "e42f595438fee20ab1a8db97982d399093a5bd21"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15146,10 +15146,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "webonyx/graphql-php-15.53.0.0",
+      "bom-ref": "webonyx/graphql-php-15.54.6.0",
       "group": "webonyx",
       "name": "graphql-php",
-      "version": "v15.53.0",
+      "version": "v15.54.6",
       "description": "A PHP port of GraphQL reference implementation",
       "licenses": [
         {
@@ -15159,17 +15159,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/webonyx/graphql-php@v15.53.0",
+      "purl": "pkg:composer/webonyx/graphql-php@v15.54.6",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/fa25d30c9509625ea62704456775d8efb3caf63d",
+          "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/870d7bc33ddcf11f1bd91d1a45a5548fa5f2b86b",
           "type": "distribution",
-          "comment": "dist reference: fa25d30c9509625ea62704456775d8efb3caf63d"
+          "comment": "dist reference: 870d7bc33ddcf11f1bd91d1a45a5548fa5f2b86b"
         },
         {
           "url": "https://github.com/webonyx/graphql-php.git",
           "type": "vcs",
-          "comment": "source reference: fa25d30c9509625ea62704456775d8efb3caf63d"
+          "comment": "source reference: 870d7bc33ddcf11f1bd91d1a45a5548fa5f2b86b"
         },
         {
           "url": "https://github.com/webonyx/graphql-php",
@@ -15182,7 +15182,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/webonyx/graphql-php/tree/v15.53.0",
+          "url": "https://github.com/webonyx/graphql-php/tree/v15.54.6",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -15190,11 +15190,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "fa25d30c9509625ea62704456775d8efb3caf63d"
+          "value": "870d7bc33ddcf11f1bd91d1a45a5548fa5f2b86b"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "fa25d30c9509625ea62704456775d8efb3caf63d"
+          "value": "870d7bc33ddcf11f1bd91d1a45a5548fa5f2b86b"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev fc35547",
+      "version": "2026.x-dev a21a6ae",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20fc35547",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20a21a6ae",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "fc355474dbcebf37d07f81126a012759d51d662e"
+          "value": "a21a6ae2fe0601d1b2319d34f6228ca8dface246"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "fc355474dbcebf37d07f81126a012759d51d662e"
+          "value": "a21a6ae2fe0601d1b2319d34f6228ca8dface246"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558043,7 +558043,7 @@
       "ref": "elastic/transport-9.0.1.0",
       "dependsOn": [
         "nyholm/psr7-1.8.3.0",
-        "open-telemetry/api-1.13.0.0",
+        "open-telemetry/api-1.14.0.0",
         "php-http/discovery-1.21.0.0",
         "php-http/httplug-2.4.1.0",
         "psr/http-client-1.0.3.0",
@@ -558053,7 +558053,7 @@
       ]
     },
     {
-      "ref": "elasticsearch/elasticsearch-9.6.0.0",
+      "ref": "elasticsearch/elasticsearch-9.6.1.0",
       "dependsOn": [
         "elastic/transport-9.0.1.0",
         "psr/http-client-1.0.3.0",
@@ -558082,7 +558082,7 @@
       ]
     },
     {
-      "ref": "friendsofsymfony/jsrouting-bundle-3.6.1.0",
+      "ref": "friendsofsymfony/jsrouting-bundle-3.6.2.0",
       "dependsOn": [
         "symfony/console-7.4.27.0",
         "symfony/framework-bundle-7.4.27.0",
@@ -558100,17 +558100,17 @@
     {
       "ref": "gotenberg/gotenberg-php-3.14.0.0",
       "dependsOn": [
-        "guzzlehttp/psr7-3.6.2.0",
+        "guzzlehttp/psr7-3.7.0.0",
         "php-http/discovery-1.21.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-message-2.0.0.0"
       ]
     },
     {
-      "ref": "guzzlehttp/guzzle-8.8.0.0",
+      "ref": "guzzlehttp/guzzle-8.8.1.0",
       "dependsOn": [
         "guzzlehttp/promises-3.2.0.0",
-        "guzzlehttp/psr7-3.6.2.0",
+        "guzzlehttp/psr7-3.7.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-factory-1.1.0.0",
         "symfony/polyfill-php80-1.43.0.0",
@@ -558121,7 +558121,7 @@
       "ref": "guzzlehttp/promises-3.2.0.0"
     },
     {
-      "ref": "guzzlehttp/psr7-3.6.2.0",
+      "ref": "guzzlehttp/psr7-3.7.0.0",
       "dependsOn": [
         "psr/http-factory-1.1.0.0",
         "psr/http-message-2.0.0.0",
@@ -558206,8 +558206,8 @@
     {
       "ref": "league/oauth2-client-2.10.0.0",
       "dependsOn": [
-        "guzzlehttp/guzzle-8.8.0.0",
-        "guzzlehttp/psr7-3.6.2.0"
+        "guzzlehttp/guzzle-8.8.1.0",
+        "guzzlehttp/psr7-3.7.0.0"
       ]
     },
     {
@@ -558323,7 +558323,7 @@
       "ref": "neitanod/forceutf8-2.0.4.0"
     },
     {
-      "ref": "nesbot/carbon-3.15.2.0",
+      "ref": "nesbot/carbon-3.16.0.0",
       "dependsOn": [
         "carbonphp/carbon-doctrine-types-3.2.1.0",
         "psr/clock-1.0.0.0",
@@ -558353,7 +558353,7 @@
       "ref": "onnov/detect-encoding-2.0.0.0"
     },
     {
-      "ref": "open-telemetry/api-1.13.0.0",
+      "ref": "open-telemetry/api-1.14.0.0",
       "dependsOn": [
         "open-telemetry/context-1.7.0.0",
         "psr/log-3.0.2.0"
@@ -558486,7 +558486,7 @@
     {
       "ref": "pimcore/asset-metadata-class-definitions-2026.4.0.0",
       "dependsOn": [
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558500,7 +558500,7 @@
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "doctrine/orm-3.8.0.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
@@ -558542,10 +558542,10 @@
         "doctrine/migrations-3.10.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
         "drewm/mailchimp-api-2.5.4.0",
-        "guzzlehttp/guzzle-8.8.0.0",
+        "guzzlehttp/guzzle-8.8.1.0",
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "openspout/openspout-5.16.0.0",
         "pear/archive_tar-1.6.1.0",
         "pimcore/number-sequence-generator-2026.4.0.0",
@@ -558562,11 +558562,11 @@
     {
       "ref": "pimcore/data-hub-2026.4.0.0",
       "dependsOn": [
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/pimcore-2026.4.0.0",
         "pimcore/studio-backend-bundle-2026.4.0.0",
         "pimcore/studio-ui-bundle-2026.4.0.0",
-        "webonyx/graphql-php-15.53.0.0"
+        "webonyx/graphql-php-15.54.6.0"
       ]
     },
     {
@@ -558575,7 +558575,7 @@
         "dragonmantank/cron-expression-3.6.1.0",
         "league/flysystem-bundle-3.7.1.0",
         "league/flysystem-sftp-v3-3.36.0.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558586,7 +558586,7 @@
     {
       "ref": "pimcore/data-hub-productsup-2026.4.0.0",
       "dependsOn": [
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/data-hub-file-export-2026.4.0.0",
         "pimcore/ecommerce-framework-bundle-2026.4.0.0",
@@ -558602,7 +558602,7 @@
       "dependsOn": [
         "doctrine/annotations-2.0.2.0",
         "mcp/sdk-0.10.0.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/elasticsearch-client-2026.4.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
@@ -558619,7 +558619,7 @@
     {
       "ref": "pimcore/data-hub-webhooks-2026.4.0.0",
       "dependsOn": [
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558637,7 +558637,7 @@
         "halaxa/json-machine-1.2.7.0",
         "league/flysystem-sftp-v3-3.36.0.0",
         "mtdowling/jmespath.php-2.11.0.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558688,7 +558688,7 @@
       "dependsOn": [
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
         "pimcore/personalization-bundle-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558701,7 +558701,7 @@
     {
       "ref": "pimcore/elasticsearch-client-2026.4.0.0",
       "dependsOn": [
-        "elasticsearch/elasticsearch-9.6.0.0",
+        "elasticsearch/elasticsearch-9.6.1.0",
         "pimcore/pimcore-2026.4.0.0",
         "psr/log-3.0.2.0"
       ]
@@ -558730,7 +558730,7 @@
         "doctrine/orm-3.8.0.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-local-3.35.3.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/elasticsearch-client-2026.4.0.0",
         "pimcore/opensearch-client-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558813,9 +558813,9 @@
         "doctrine/orm-3.8.0.0",
         "doctrine/persistence-4.2.1.0",
         "egulias/email-validator-4.0.5.0",
-        "friendsofsymfony/jsrouting-bundle-3.6.1.0",
+        "friendsofsymfony/jsrouting-bundle-3.6.2.0",
         "gotenberg/gotenberg-php-3.14.0.0",
-        "guzzlehttp/guzzle-8.8.0.0",
+        "guzzlehttp/guzzle-8.8.1.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "league/csv-9.31.1.0",
         "league/flysystem-3.36.0.0",
@@ -558826,7 +558826,7 @@
         "mpratt/embera-2.0.44.0",
         "myclabs/deep-copy-1.14.0.0",
         "neitanod/forceutf8-2.0.4.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "onnov/detect-encoding-2.0.0.0",
         "pear/net_url2-2.2.3.0",
         "php-http/discovery-1.21.0.0",
@@ -558927,7 +558927,7 @@
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.12.0.0",
         "myclabs/php-enum-1.8.5.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/asset-metadata-class-definitions-2026.4.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/frontend-permission-toolkit-bundle-2026.4.0.0",
@@ -558978,7 +558978,7 @@
       "ref": "pimcore/statistics-explorer-2026.4.0.0",
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
-        "elasticsearch/elasticsearch-9.6.0.0",
+        "elasticsearch/elasticsearch-9.6.1.0",
         "opensearch-project/opensearch-php-2.7.1.0",
         "opis/json-schema-2.6.3.0",
         "pimcore/elasticsearch-client-2026.4.0.0",
@@ -559001,7 +559001,7 @@
         "league/csv-9.31.1.0",
         "league/oauth2-server-9.5.0.0",
         "mcp/sdk-0.10.0.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "php-http/discovery-1.21.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
@@ -559051,7 +559051,7 @@
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "mashape/unirest-php-3.0.4.0",
-        "nesbot/carbon-3.15.2.0",
+        "nesbot/carbon-3.16.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
         "pimcore/studio-backend-bundle-2026.4.0.0",
@@ -559843,7 +559843,7 @@
       ]
     },
     {
-      "ref": "webonyx/graphql-php-15.53.0.0"
+      "ref": "webonyx/graphql-php-15.54.6.0"
     },
     {
       "ref": "willdurand/jsonp-callback-validator-2.0.0.0"
