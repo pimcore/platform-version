@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:1e763524-2d35-4b93-8f0f-bd4dbfadef23",
+  "serialNumber": "urn:uuid:81f6c672-3fa0-4f29-a3b5-1cd67a4dbbc6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-18T00:04:05Z",
+    "timestamp": "2026-12-19T00:03:51Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev a21a6ae",
+      "version": "2026.x-dev ac7ed37",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20a21a6ae",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20ac7ed37",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a21a6ae2fe0601d1b2319d34f6228ca8dface246"
+          "value": "ac7ed37302b01b9efc1d92ba45d4891a72e023a0"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a21a6ae2fe0601d1b2319d34f6228ca8dface246"
+          "value": "ac7ed37302b01b9efc1d92ba45d4891a72e023a0"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2921,11 +2921,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/html-to-markdown-5.2.5.0",
+      "bom-ref": "league/html-to-markdown-5.2.6.0",
       "author": "Colin O\u0027Dell, Nick Cernis",
       "group": "league",
       "name": "html-to-markdown",
-      "version": "5.2.5",
+      "version": "5.2.6",
       "description": "An HTML-to-markdown conversion helper for PHP",
       "licenses": [
         {
@@ -2935,17 +2935,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/html-to-markdown@5.2.5",
+      "purl": "pkg:composer/league/html-to-markdown@5.2.6",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/28f003794669dd58997a480e569422f499342b0e",
+          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/ef2568ed00e5d15e1bb9608a78d9d4290675f2cc",
           "type": "distribution",
-          "comment": "dist reference: 28f003794669dd58997a480e569422f499342b0e"
+          "comment": "dist reference: ef2568ed00e5d15e1bb9608a78d9d4290675f2cc"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown.git",
           "type": "vcs",
-          "comment": "source reference: 28f003794669dd58997a480e569422f499342b0e"
+          "comment": "source reference: ef2568ed00e5d15e1bb9608a78d9d4290675f2cc"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown",
@@ -2958,7 +2958,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.5",
+          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.6",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2966,11 +2966,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "28f003794669dd58997a480e569422f499342b0e"
+          "value": "ef2568ed00e5d15e1bb9608a78d9d4290675f2cc"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "28f003794669dd58997a480e569422f499342b0e"
+          "value": "ef2568ed00e5d15e1bb9608a78d9d4290675f2cc"
         },
         {
           "name": "cdx:composer:package:type",
@@ -3579,11 +3579,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "matomo/device-detector-6.5.2.0",
+      "bom-ref": "matomo/device-detector-6.6.0.0",
       "author": "The Matomo Team",
       "group": "matomo",
       "name": "device-detector",
-      "version": "6.5.2",
+      "version": "6.6.0",
       "description": "The Universal Device Detection library, that parses User Agents and detects devices (desktop, tablet, mobile, tv, cars, console, etc.), clients (browsers, media players, mobile apps, feed readers, libraries, etc), operating systems, devices, brands and models.",
       "licenses": [
         {
@@ -3593,17 +3593,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/matomo/device-detector@6.5.2",
+      "purl": "pkg:composer/matomo/device-detector@6.6.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/matomo-org/device-detector/zipball/e83ce7a97f05d8ee3e1eee7ea77a73b3bdfebd9a",
+          "url": "https://api.github.com/repos/matomo-org/device-detector/zipball/7c5be3324df38e135d6be7aa3b3eea3fb4fb52be",
           "type": "distribution",
-          "comment": "dist reference: e83ce7a97f05d8ee3e1eee7ea77a73b3bdfebd9a"
+          "comment": "dist reference: 7c5be3324df38e135d6be7aa3b3eea3fb4fb52be"
         },
         {
           "url": "https://github.com/matomo-org/device-detector.git",
           "type": "vcs",
-          "comment": "source reference: e83ce7a97f05d8ee3e1eee7ea77a73b3bdfebd9a"
+          "comment": "source reference: 7c5be3324df38e135d6be7aa3b3eea3fb4fb52be"
         },
         {
           "url": "https://matomo.org",
@@ -3634,11 +3634,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "e83ce7a97f05d8ee3e1eee7ea77a73b3bdfebd9a"
+          "value": "7c5be3324df38e135d6be7aa3b3eea3fb4fb52be"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "e83ce7a97f05d8ee3e1eee7ea77a73b3bdfebd9a"
+          "value": "7c5be3324df38e135d6be7aa3b3eea3fb4fb52be"
         },
         {
           "name": "cdx:composer:package:type",
@@ -11889,11 +11889,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "symfony/monolog-bundle-3.11.2.0",
+      "bom-ref": "symfony/monolog-bundle-3.11.3.0",
       "author": "Fabien Potencier, Symfony Community",
       "group": "symfony",
       "name": "monolog-bundle",
-      "version": "v3.11.2",
+      "version": "v3.11.3",
       "description": "Symfony MonologBundle",
       "licenses": [
         {
@@ -11903,17 +11903,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/symfony/monolog-bundle@v3.11.2",
+      "purl": "pkg:composer/symfony/monolog-bundle@v3.11.3",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/symfony/monolog-bundle/zipball/d87468010570b2ec766152184918ee8d267c7411",
+          "url": "https://api.github.com/repos/symfony/monolog-bundle/zipball/851b3b22b4b0dd7392dd0353133f32e9072d4ccf",
           "type": "distribution",
-          "comment": "dist reference: d87468010570b2ec766152184918ee8d267c7411"
+          "comment": "dist reference: 851b3b22b4b0dd7392dd0353133f32e9072d4ccf"
         },
         {
           "url": "https://github.com/symfony/monolog-bundle.git",
           "type": "vcs",
-          "comment": "source reference: d87468010570b2ec766152184918ee8d267c7411"
+          "comment": "source reference: 851b3b22b4b0dd7392dd0353133f32e9072d4ccf"
         },
         {
           "url": "https://symfony.com",
@@ -11926,7 +11926,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/symfony/monolog-bundle/tree/v3.11.2",
+          "url": "https://github.com/symfony/monolog-bundle/tree/v3.11.3",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -11934,11 +11934,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "d87468010570b2ec766152184918ee8d267c7411"
+          "value": "851b3b22b4b0dd7392dd0353133f32e9072d4ccf"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "d87468010570b2ec766152184918ee8d267c7411"
+          "value": "851b3b22b4b0dd7392dd0353133f32e9072d4ccf"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev a21a6ae",
+      "version": "2026.x-dev ac7ed37",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20a21a6ae",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20ac7ed37",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a21a6ae2fe0601d1b2319d34f6228ca8dface246"
+          "value": "ac7ed37302b01b9efc1d92ba45d4891a72e023a0"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a21a6ae2fe0601d1b2319d34f6228ca8dface246"
+          "value": "ac7ed37302b01b9efc1d92ba45d4891a72e023a0"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558198,7 +558198,7 @@
       ]
     },
     {
-      "ref": "league/html-to-markdown-5.2.5.0"
+      "ref": "league/html-to-markdown-5.2.6.0"
     },
     {
       "ref": "league/mime-type-detection-1.17.0.0"
@@ -558251,7 +558251,7 @@
       "ref": "masterminds/html5-2.13.0.0"
     },
     {
-      "ref": "matomo/device-detector-6.5.2.0",
+      "ref": "matomo/device-detector-6.6.0.0",
       "dependsOn": [
         "mustangostang/spyc-0.6.3.0"
       ]
@@ -558791,7 +558791,7 @@
         "colinmollenhour/credis-1.17.1.0",
         "geoip2/geoip2-3.5.0.0",
         "lcobucci/jwt-5.7.0.0",
-        "matomo/device-detector-6.5.2.0",
+        "matomo/device-detector-6.6.0.0",
         "mjaschen/phpgeo-6.0.5.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558820,7 +558820,7 @@
         "league/csv-9.31.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
-        "league/html-to-markdown-5.2.5.0",
+        "league/html-to-markdown-5.2.6.0",
         "matthiasmullie/minify-1.3.76.0",
         "monolog/monolog-3.14.0.0",
         "mpratt/embera-2.0.44.0",
@@ -558859,7 +558859,7 @@
         "symfony/mailer-7.4.27.0",
         "symfony/messenger-7.4.27.0",
         "symfony/mime-7.4.27.0",
-        "symfony/monolog-bundle-3.11.2.0",
+        "symfony/monolog-bundle-3.11.3.0",
         "symfony/options-resolver-7.4.22.0",
         "symfony/password-hasher-7.4.25.0",
         "symfony/process-7.4.27.0",
@@ -559500,7 +559500,7 @@
       ]
     },
     {
-      "ref": "symfony/monolog-bundle-3.11.2.0",
+      "ref": "symfony/monolog-bundle-3.11.3.0",
       "dependsOn": [
         "monolog/monolog-3.14.0.0",
         "symfony/config-7.4.27.0",
