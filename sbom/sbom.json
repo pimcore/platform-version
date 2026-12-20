@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:cbb47540-d00a-45d6-9e7a-bc7c0927e3a5",
+  "serialNumber": "urn:uuid:52a81b23-0356-407a-a510-dac7005fcccc",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-19T00:03:47Z",
+    "timestamp": "2026-12-20T00:04:57Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 831446f",
+      "version": "2026.3.x-dev 29e5325",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20831446f",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2029e5325",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "831446faf392d5a18a4e0423b922a43e7fba907e"
+          "value": "29e5325994476265ced5b3c6f6ee9956ecb7a335"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "831446faf392d5a18a4e0423b922a43e7fba907e"
+          "value": "29e5325994476265ced5b3c6f6ee9956ecb7a335"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14319,11 +14319,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "twig/extra-bundle-3.31.0.0",
+      "bom-ref": "twig/extra-bundle-3.32.0.0",
       "author": "Fabien Potencier",
       "group": "twig",
       "name": "extra-bundle",
-      "version": "v3.31.0",
+      "version": "v3.32.0",
       "description": "A Symfony bundle for extra Twig extensions",
       "licenses": [
         {
@@ -14333,17 +14333,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/twig/extra-bundle@v3.31.0",
+      "purl": "pkg:composer/twig/extra-bundle@v3.32.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/twigphp/twig-extra-bundle/zipball/c97881570a39593c7aa78bdd6b5e9838fb081fbf",
+          "url": "https://api.github.com/repos/twigphp/twig-extra-bundle/zipball/6e062c19896ef8f4976e0bce5e3fc052ca7d7590",
           "type": "distribution",
-          "comment": "dist reference: c97881570a39593c7aa78bdd6b5e9838fb081fbf"
+          "comment": "dist reference: 6e062c19896ef8f4976e0bce5e3fc052ca7d7590"
         },
         {
           "url": "https://github.com/twigphp/twig-extra-bundle.git",
           "type": "vcs",
-          "comment": "source reference: c97881570a39593c7aa78bdd6b5e9838fb081fbf"
+          "comment": "source reference: 6e062c19896ef8f4976e0bce5e3fc052ca7d7590"
         },
         {
           "url": "https://twig.symfony.com",
@@ -14351,7 +14351,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/twigphp/twig-extra-bundle/tree/v3.31.0",
+          "url": "https://github.com/twigphp/twig-extra-bundle/tree/v3.32.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14359,11 +14359,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "c97881570a39593c7aa78bdd6b5e9838fb081fbf"
+          "value": "6e062c19896ef8f4976e0bce5e3fc052ca7d7590"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "c97881570a39593c7aa78bdd6b5e9838fb081fbf"
+          "value": "6e062c19896ef8f4976e0bce5e3fc052ca7d7590"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14373,11 +14373,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "twig/intl-extra-3.31.0.0",
+      "bom-ref": "twig/intl-extra-3.32.0.0",
       "author": "Fabien Potencier",
       "group": "twig",
       "name": "intl-extra",
-      "version": "v3.31.0",
+      "version": "v3.32.0",
       "description": "A Twig extension for Intl",
       "licenses": [
         {
@@ -14387,17 +14387,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/twig/intl-extra@v3.31.0",
+      "purl": "pkg:composer/twig/intl-extra@v3.32.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/twigphp/intl-extra/zipball/dd065c6d2ae1b63c5b88ebd2c23b98e1cd6a201a",
+          "url": "https://api.github.com/repos/twigphp/intl-extra/zipball/a89c97f89676265df74a1a2ed83acac942a8af24",
           "type": "distribution",
-          "comment": "dist reference: dd065c6d2ae1b63c5b88ebd2c23b98e1cd6a201a"
+          "comment": "dist reference: a89c97f89676265df74a1a2ed83acac942a8af24"
         },
         {
           "url": "https://github.com/twigphp/intl-extra.git",
           "type": "vcs",
-          "comment": "source reference: dd065c6d2ae1b63c5b88ebd2c23b98e1cd6a201a"
+          "comment": "source reference: a89c97f89676265df74a1a2ed83acac942a8af24"
         },
         {
           "url": "https://twig.symfony.com",
@@ -14405,7 +14405,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/twigphp/intl-extra/tree/v3.31.0",
+          "url": "https://github.com/twigphp/intl-extra/tree/v3.32.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14413,11 +14413,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "dd065c6d2ae1b63c5b88ebd2c23b98e1cd6a201a"
+          "value": "a89c97f89676265df74a1a2ed83acac942a8af24"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "dd065c6d2ae1b63c5b88ebd2c23b98e1cd6a201a"
+          "value": "a89c97f89676265df74a1a2ed83acac942a8af24"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14481,11 +14481,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "twig/twig-3.31.1.0",
+      "bom-ref": "twig/twig-3.32.0.0",
       "author": "Fabien Potencier, Twig Team, Armin Ronacher",
       "group": "twig",
       "name": "twig",
-      "version": "v3.31.1",
+      "version": "v3.32.0",
       "description": "Twig, the flexible, fast, and secure template language for PHP",
       "licenses": [
         {
@@ -14495,17 +14495,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/twig/twig@v3.31.1",
+      "purl": "pkg:composer/twig/twig@v3.32.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/twigphp/Twig/zipball/6f6ec372231b53d1d564567a78beb8844cafa132",
+          "url": "https://api.github.com/repos/twigphp/Twig/zipball/2b7fbfe19db684d368a8543aa6c36cca915a1c65",
           "type": "distribution",
-          "comment": "dist reference: 6f6ec372231b53d1d564567a78beb8844cafa132"
+          "comment": "dist reference: 2b7fbfe19db684d368a8543aa6c36cca915a1c65"
         },
         {
           "url": "https://github.com/twigphp/Twig.git",
           "type": "vcs",
-          "comment": "source reference: 6f6ec372231b53d1d564567a78beb8844cafa132"
+          "comment": "source reference: 2b7fbfe19db684d368a8543aa6c36cca915a1c65"
         },
         {
           "url": "https://twig.symfony.com",
@@ -14518,7 +14518,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/twigphp/Twig/tree/v3.31.1",
+          "url": "https://github.com/twigphp/Twig/tree/v3.32.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14526,11 +14526,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "6f6ec372231b53d1d564567a78beb8844cafa132"
+          "value": "2b7fbfe19db684d368a8543aa6c36cca915a1c65"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "6f6ec372231b53d1d564567a78beb8844cafa132"
+          "value": "2b7fbfe19db684d368a8543aa6c36cca915a1c65"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15038,7 +15038,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 831446f",
+      "version": "2026.3.x-dev 29e5325",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15048,15 +15048,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20831446f",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2029e5325",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "831446faf392d5a18a4e0423b922a43e7fba907e"
+          "value": "29e5325994476265ced5b3c6f6ee9956ecb7a335"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "831446faf392d5a18a4e0423b922a43e7fba907e"
+          "value": "29e5325994476265ced5b3c6f6ee9956ecb7a335"
         },
         {
           "name": "cdx:composer:package:type",
@@ -556335,9 +556335,9 @@
         "symfony/workflow-7.4.26.0",
         "symfony/yaml-7.4.27.0",
         "tijsverkoyen/css-to-inline-styles-2.4.0.0",
-        "twig/extra-bundle-3.31.0.0",
+        "twig/extra-bundle-3.32.0.0",
         "twig/string-extra-3.24.0.0",
-        "twig/twig-3.31.1.0",
+        "twig/twig-3.32.0.0",
         "umpirsky/country-list-2.0.6.0"
       ]
     },
@@ -556429,7 +556429,7 @@
         "symfony/mercure-0.6.5.0",
         "symfony/mercure-bundle-0.3.9.0",
         "symfony/psr-http-message-bridge-7.4.27.0",
-        "twig/intl-extra-3.31.0.0",
+        "twig/intl-extra-3.32.0.0",
         "twig/string-extra-3.24.0.0",
         "zircote/swagger-php-5.5.2.0"
       ]
@@ -557084,7 +557084,7 @@
     {
       "ref": "symfony/twig-bridge-7.4.26.0",
       "dependsOn": [
-        "twig/twig-3.31.1.0"
+        "twig/twig-3.32.0.0"
       ]
     },
     {
@@ -557095,7 +557095,7 @@
         "symfony/http-foundation-7.4.27.0",
         "symfony/http-kernel-7.4.27.0",
         "symfony/twig-bridge-7.4.26.0",
-        "twig/twig-3.31.1.0"
+        "twig/twig-3.32.0.0"
       ]
     },
     {
@@ -557141,7 +557141,7 @@
         "symfony/http-kernel-7.4.27.0",
         "symfony/routing-7.4.27.0",
         "symfony/twig-bundle-7.4.26.0",
-        "twig/twig-3.31.1.0"
+        "twig/twig-3.32.0.0"
       ]
     },
     {
@@ -557178,29 +557178,29 @@
       "ref": "translations-com/globallink-connect-api-php-4.18.6.0"
     },
     {
-      "ref": "twig/extra-bundle-3.31.0.0",
+      "ref": "twig/extra-bundle-3.32.0.0",
       "dependsOn": [
         "symfony/framework-bundle-7.4.27.0",
         "symfony/twig-bundle-7.4.26.0",
-        "twig/twig-3.31.1.0"
+        "twig/twig-3.32.0.0"
       ]
     },
     {
-      "ref": "twig/intl-extra-3.31.0.0",
+      "ref": "twig/intl-extra-3.32.0.0",
       "dependsOn": [
         "symfony/intl-7.4.27.0",
-        "twig/twig-3.31.1.0"
+        "twig/twig-3.32.0.0"
       ]
     },
     {
       "ref": "twig/string-extra-3.24.0.0",
       "dependsOn": [
         "symfony/string-7.4.27.0",
-        "twig/twig-3.31.1.0"
+        "twig/twig-3.32.0.0"
       ]
     },
     {
-      "ref": "twig/twig-3.31.1.0",
+      "ref": "twig/twig-3.32.0.0",
       "dependsOn": [
         "symfony/polyfill-ctype-1.37.0.0",
         "symfony/polyfill-mbstring-1.44.1.0"
