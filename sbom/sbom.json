@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:52a81b23-0356-407a-a510-dac7005fcccc",
+  "serialNumber": "urn:uuid:4856ab36-7282-48ba-ba7d-1c202736c053",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-20T00:04:57Z",
+    "timestamp": "2026-12-21T00:04:44Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 29e5325",
+      "version": "2026.3.x-dev 961783c",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2029e5325",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20961783c",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "29e5325994476265ced5b3c6f6ee9956ecb7a335"
+          "value": "961783ceb7d214e0facf4437591faaf7db5978ec"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "29e5325994476265ced5b3c6f6ee9956ecb7a335"
+          "value": "961783ceb7d214e0facf4437591faaf7db5978ec"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9574,11 +9574,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "scheb/2fa-bundle-8.10.0.0",
+      "bom-ref": "scheb/2fa-bundle-8.11.0.0",
       "author": "Christian Scheb",
       "group": "scheb",
       "name": "2fa-bundle",
-      "version": "v8.10.0",
+      "version": "v8.11.0",
       "description": "A generic interface to implement two-factor authentication in Symfony applications",
       "licenses": [
         {
@@ -9588,17 +9588,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/scheb/2fa-bundle@v8.10.0",
+      "purl": "pkg:composer/scheb/2fa-bundle@v8.11.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/79700c65f1b6170de8016a7f746a879cc242457e",
+          "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/ebccdad3056c1aee05bbc2435fcc9ca0e4c719e7",
           "type": "distribution",
-          "comment": "dist reference: 79700c65f1b6170de8016a7f746a879cc242457e"
+          "comment": "dist reference: ebccdad3056c1aee05bbc2435fcc9ca0e4c719e7"
         },
         {
           "url": "https://github.com/scheb/2fa-bundle.git",
           "type": "vcs",
-          "comment": "source reference: 79700c65f1b6170de8016a7f746a879cc242457e"
+          "comment": "source reference: ebccdad3056c1aee05bbc2435fcc9ca0e4c719e7"
         },
         {
           "url": "https://github.com/scheb/2fa",
@@ -9606,7 +9606,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/scheb/2fa-bundle/tree/v8.10.0",
+          "url": "https://github.com/scheb/2fa-bundle/tree/v8.11.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -9614,11 +9614,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "79700c65f1b6170de8016a7f746a879cc242457e"
+          "value": "ebccdad3056c1aee05bbc2435fcc9ca0e4c719e7"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "79700c65f1b6170de8016a7f746a879cc242457e"
+          "value": "ebccdad3056c1aee05bbc2435fcc9ca0e4c719e7"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9628,11 +9628,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "scheb/2fa-google-authenticator-8.10.0.0",
+      "bom-ref": "scheb/2fa-google-authenticator-8.11.0.0",
       "author": "Christian Scheb",
       "group": "scheb",
       "name": "2fa-google-authenticator",
-      "version": "v8.10.0",
+      "version": "v8.11.0",
       "description": "Extends scheb/2fa-bundle with two-factor authentication using Google Authenticator",
       "licenses": [
         {
@@ -9642,7 +9642,7 @@
           }
         }
       ],
-      "purl": "pkg:composer/scheb/2fa-google-authenticator@v8.10.0",
+      "purl": "pkg:composer/scheb/2fa-google-authenticator@v8.11.0",
       "externalReferences": [
         {
           "url": "https://api.github.com/repos/scheb/2fa-google-authenticator/zipball/4b87d30321626807f4c10267b9197d2bda51d79b",
@@ -9660,7 +9660,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/scheb/2fa-google-authenticator/tree/v8.10.0",
+          "url": "https://github.com/scheb/2fa-google-authenticator/tree/v8.11.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -15038,7 +15038,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 29e5325",
+      "version": "2026.3.x-dev 961783c",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15048,15 +15048,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%2029e5325",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20961783c",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "29e5325994476265ced5b3c6f6ee9956ecb7a335"
+          "value": "961783ceb7d214e0facf4437591faaf7db5978ec"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "29e5325994476265ced5b3c6f6ee9956ecb7a335"
+          "value": "961783ceb7d214e0facf4437591faaf7db5978ec"
         },
         {
           "name": "cdx:composer:package:type",
@@ -556283,8 +556283,8 @@
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "presta/sitemap-bundle-4.3.1.0",
         "sabre/dav-4.7.1.0",
-        "scheb/2fa-bundle-8.10.0.0",
-        "scheb/2fa-google-authenticator-8.10.0.0",
+        "scheb/2fa-bundle-8.11.0.0",
+        "scheb/2fa-google-authenticator-8.11.0.0",
         "spatie/image-optimizer-1.10.1.0",
         "symfony-cmf/routing-bundle-3.2.0.0",
         "symfony/cache-7.4.27.0",
@@ -556622,7 +556622,7 @@
       ]
     },
     {
-      "ref": "scheb/2fa-bundle-8.10.0.0",
+      "ref": "scheb/2fa-bundle-8.11.0.0",
       "dependsOn": [
         "symfony/config-7.4.27.0",
         "symfony/dependency-injection-7.4.27.0",
@@ -556636,9 +556636,9 @@
       ]
     },
     {
-      "ref": "scheb/2fa-google-authenticator-8.10.0.0",
+      "ref": "scheb/2fa-google-authenticator-8.11.0.0",
       "dependsOn": [
-        "scheb/2fa-bundle-8.10.0.0",
+        "scheb/2fa-bundle-8.11.0.0",
         "spomky-labs/otphp-11.6.0.0"
       ]
     },
