@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:f6c2bd42-2245-4172-9725-5cb210a81af1",
+  "serialNumber": "urn:uuid:8764f608-7e07-4cc9-bc49-bdd6cb450467",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-22T00:04:36Z",
+    "timestamp": "2026-12-23T00:05:14Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 58ea126",
+      "version": "2026.x-dev a3da72c",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%2058ea126",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20a3da72c",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "58ea1269806f601910c4ebe85667e95942baf3b9"
+          "value": "a3da72ccc201964172891e281a84b1af2760bc76"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "58ea1269806f601910c4ebe85667e95942baf3b9"
+          "value": "a3da72ccc201964172891e281a84b1af2760bc76"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2401,11 +2401,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "knplabs/knp-paginator-bundle-6.12.0.0",
+      "bom-ref": "knplabs/knp-paginator-bundle-6.13.0.0",
       "author": "KnpLabs Team, Symfony Community",
       "group": "knplabs",
       "name": "knp-paginator-bundle",
-      "version": "v6.12.0",
+      "version": "v6.13.0",
       "description": "Paginator bundle for Symfony to automate pagination and simplify sorting and other features",
       "licenses": [
         {
@@ -2415,17 +2415,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/knplabs/knp-paginator-bundle@v6.12.0",
+      "purl": "pkg:composer/knplabs/knp-paginator-bundle@v6.13.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/KnpLabs/KnpPaginatorBundle/zipball/f77900cbdd63113b59936d4fadbf2bece6c87739",
+          "url": "https://api.github.com/repos/KnpLabs/KnpPaginatorBundle/zipball/47b9c5d9e208b3b99a8ec9bab648b547397994b3",
           "type": "distribution",
-          "comment": "dist reference: f77900cbdd63113b59936d4fadbf2bece6c87739"
+          "comment": "dist reference: 47b9c5d9e208b3b99a8ec9bab648b547397994b3"
         },
         {
           "url": "https://github.com/KnpLabs/KnpPaginatorBundle.git",
           "type": "vcs",
-          "comment": "source reference: f77900cbdd63113b59936d4fadbf2bece6c87739"
+          "comment": "source reference: 47b9c5d9e208b3b99a8ec9bab648b547397994b3"
         },
         {
           "url": "https://github.com/KnpLabs/KnpPaginatorBundle",
@@ -2438,7 +2438,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/KnpLabs/KnpPaginatorBundle/tree/v6.12.0",
+          "url": "https://github.com/KnpLabs/KnpPaginatorBundle/tree/v6.13.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2446,11 +2446,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "f77900cbdd63113b59936d4fadbf2bece6c87739"
+          "value": "47b9c5d9e208b3b99a8ec9bab648b547397994b3"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "f77900cbdd63113b59936d4fadbf2bece6c87739"
+          "value": "47b9c5d9e208b3b99a8ec9bab648b547397994b3"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2921,11 +2921,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/html-to-markdown-5.2.6.0",
+      "bom-ref": "league/html-to-markdown-5.2.7.0",
       "author": "Colin O\u0027Dell, Nick Cernis",
       "group": "league",
       "name": "html-to-markdown",
-      "version": "5.2.6",
+      "version": "5.2.7",
       "description": "An HTML-to-markdown conversion helper for PHP",
       "licenses": [
         {
@@ -2935,17 +2935,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/html-to-markdown@5.2.6",
+      "purl": "pkg:composer/league/html-to-markdown@5.2.7",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/ef2568ed00e5d15e1bb9608a78d9d4290675f2cc",
+          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/447070ed7dbd13349f13288a859ac634b4304f4e",
           "type": "distribution",
-          "comment": "dist reference: ef2568ed00e5d15e1bb9608a78d9d4290675f2cc"
+          "comment": "dist reference: 447070ed7dbd13349f13288a859ac634b4304f4e"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown.git",
           "type": "vcs",
-          "comment": "source reference: ef2568ed00e5d15e1bb9608a78d9d4290675f2cc"
+          "comment": "source reference: 447070ed7dbd13349f13288a859ac634b4304f4e"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown",
@@ -2958,7 +2958,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.6",
+          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.7",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2966,11 +2966,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "ef2568ed00e5d15e1bb9608a78d9d4290675f2cc"
+          "value": "447070ed7dbd13349f13288a859ac634b4304f4e"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "ef2568ed00e5d15e1bb9608a78d9d4290675f2cc"
+          "value": "447070ed7dbd13349f13288a859ac634b4304f4e"
         },
         {
           "name": "cdx:composer:package:type",
@@ -5639,11 +5639,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "php-http/discovery-1.21.0.0",
+      "bom-ref": "php-http/discovery-1.22.0.0",
       "author": "M\u00E1rk S\u00E1gi-Kaz\u00E1r",
       "group": "php-http",
       "name": "discovery",
-      "version": "1.21.0",
+      "version": "1.22.0",
       "description": "Finds and installs PSR-7, PSR-17, PSR-18 and HTTPlug implementations",
       "licenses": [
         {
@@ -5653,17 +5653,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/php-http/discovery@1.21.0",
+      "purl": "pkg:composer/php-http/discovery@1.22.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/php-http/discovery/zipball/ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
+          "url": "https://api.github.com/repos/php-http/discovery/zipball/8fdd81fe05de32d28b33391771124a6080f6b8ce",
           "type": "distribution",
-          "comment": "dist reference: ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
+          "comment": "dist reference: 8fdd81fe05de32d28b33391771124a6080f6b8ce"
         },
         {
           "url": "https://github.com/php-http/discovery.git",
           "type": "vcs",
-          "comment": "source reference: ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
+          "comment": "source reference: 8fdd81fe05de32d28b33391771124a6080f6b8ce"
         },
         {
           "url": "http://php-http.org",
@@ -5676,7 +5676,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/php-http/discovery/tree/1.21.0",
+          "url": "https://github.com/php-http/discovery/tree/1.22.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -5684,11 +5684,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
+          "value": "8fdd81fe05de32d28b33391771124a6080f6b8ce"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
+          "value": "8fdd81fe05de32d28b33391771124a6080f6b8ce"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15258,11 +15258,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "zircote/swagger-php-7.15.0.0",
+      "bom-ref": "zircote/swagger-php-7.16.0.0",
       "author": "Robert Allen, Bob Fanger, Martin Rademacher",
       "group": "zircote",
       "name": "swagger-php",
-      "version": "7.15.0",
+      "version": "7.16.0",
       "description": "Generate interactive documentation for your RESTful API using PHP attributes (preferred) or PHPDoc annotations",
       "licenses": [
         {
@@ -15272,17 +15272,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/zircote/swagger-php@7.15.0",
+      "purl": "pkg:composer/zircote/swagger-php@7.16.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/zircote/swagger-php/zipball/5b992ac2d50e32bb103b8e695b45d4fac67c020c",
+          "url": "https://api.github.com/repos/zircote/swagger-php/zipball/2534dcb00edfae0dbcc73292f23e7a942b971d39",
           "type": "distribution",
-          "comment": "dist reference: 5b992ac2d50e32bb103b8e695b45d4fac67c020c"
+          "comment": "dist reference: 2534dcb00edfae0dbcc73292f23e7a942b971d39"
         },
         {
           "url": "https://github.com/zircote/swagger-php.git",
           "type": "vcs",
-          "comment": "source reference: 5b992ac2d50e32bb103b8e695b45d4fac67c020c"
+          "comment": "source reference: 2534dcb00edfae0dbcc73292f23e7a942b971d39"
         },
         {
           "url": "https://github.com/zircote/swagger-php",
@@ -15295,7 +15295,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/zircote/swagger-php/tree/7.15.0",
+          "url": "https://github.com/zircote/swagger-php/tree/7.16.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -15303,11 +15303,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "5b992ac2d50e32bb103b8e695b45d4fac67c020c"
+          "value": "2534dcb00edfae0dbcc73292f23e7a942b971d39"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "5b992ac2d50e32bb103b8e695b45d4fac67c020c"
+          "value": "2534dcb00edfae0dbcc73292f23e7a942b971d39"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 58ea126",
+      "version": "2026.x-dev a3da72c",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%2058ea126",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20a3da72c",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "58ea1269806f601910c4ebe85667e95942baf3b9"
+          "value": "a3da72ccc201964172891e281a84b1af2760bc76"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "58ea1269806f601910c4ebe85667e95942baf3b9"
+          "value": "a3da72ccc201964172891e281a84b1af2760bc76"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558044,7 +558044,7 @@
       "dependsOn": [
         "nyholm/psr7-1.8.3.0",
         "open-telemetry/api-1.14.0.0",
-        "php-http/discovery-1.21.0.0",
+        "php-http/discovery-1.22.0.0",
         "php-http/httplug-2.4.1.0",
         "psr/http-client-1.0.3.0",
         "psr/http-factory-1.1.0.0",
@@ -558101,7 +558101,7 @@
       "ref": "gotenberg/gotenberg-php-3.14.0.0",
       "dependsOn": [
         "guzzlehttp/psr7-3.7.0.0",
-        "php-http/discovery-1.21.0.0",
+        "php-http/discovery-1.22.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-message-2.0.0.0"
       ]
@@ -558136,7 +558136,7 @@
       "ref": "knplabs/knp-components-5.3.0.0"
     },
     {
-      "ref": "knplabs/knp-paginator-bundle-6.12.0.0",
+      "ref": "knplabs/knp-paginator-bundle-6.13.0.0",
       "dependsOn": [
         "knplabs/knp-components-5.3.0.0",
         "symfony/config-7.4.27.0",
@@ -558198,7 +558198,7 @@
       ]
     },
     {
-      "ref": "league/html-to-markdown-5.2.6.0"
+      "ref": "league/html-to-markdown-5.2.7.0"
     },
     {
       "ref": "league/mime-type-detection-1.17.0.0"
@@ -558278,7 +558278,7 @@
       "ref": "mcp/sdk-0.10.0.0",
       "dependsOn": [
         "opis/json-schema-2.6.3.0",
-        "php-http/discovery-1.21.0.0",
+        "php-http/discovery-1.22.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "psr/clock-1.0.0.0",
         "psr/container-2.0.2.0",
@@ -558366,7 +558366,7 @@
       "ref": "opensearch-project/opensearch-php-2.7.1.0",
       "dependsOn": [
         "ezimuel/ringphp-1.4.1.0",
-        "php-http/discovery-1.21.0.0",
+        "php-http/discovery-1.22.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-factory-1.1.0.0",
         "psr/http-message-2.0.0.0",
@@ -558425,7 +558425,7 @@
       "ref": "pear/pear_exception-1.0.2.0"
     },
     {
-      "ref": "php-http/discovery-1.21.0.0"
+      "ref": "php-http/discovery-1.22.0.0"
     },
     {
       "ref": "php-http/httplug-2.4.1.0",
@@ -558492,7 +558492,7 @@
         "pimcore/pimcore-2026.4.0.0",
         "pimcore/studio-backend-bundle-2026.4.0.0",
         "pimcore/studio-ui-bundle-2026.4.0.0",
-        "zircote/swagger-php-7.15.0.0"
+        "zircote/swagger-php-7.16.0.0"
       ]
     },
     {
@@ -558544,7 +558544,7 @@
         "drewm/mailchimp-api-2.5.4.0",
         "guzzlehttp/guzzle-8.8.1.0",
         "knplabs/knp-components-5.3.0.0",
-        "knplabs/knp-paginator-bundle-6.12.0.0",
+        "knplabs/knp-paginator-bundle-6.13.0.0",
         "nesbot/carbon-3.16.1.0",
         "openspout/openspout-5.16.0.0",
         "pear/archive_tar-1.6.1.0",
@@ -558613,7 +558613,7 @@
         "symfony/psr-http-message-bridge-7.4.27.0",
         "symfony/rate-limiter-7.4.26.0",
         "webmozarts/console-parallelization-2.3.1.0",
-        "zircote/swagger-php-7.15.0.0"
+        "zircote/swagger-php-7.16.0.0"
       ]
     },
     {
@@ -558687,7 +558687,7 @@
       "ref": "pimcore/ecommerce-framework-bundle-2026.4.0.0",
       "dependsOn": [
         "knplabs/knp-components-5.3.0.0",
-        "knplabs/knp-paginator-bundle-6.12.0.0",
+        "knplabs/knp-paginator-bundle-6.13.0.0",
         "nesbot/carbon-3.16.1.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
         "pimcore/personalization-bundle-2026.4.0.0",
@@ -558816,11 +558816,11 @@
         "friendsofsymfony/jsrouting-bundle-3.6.2.0",
         "gotenberg/gotenberg-php-3.14.0.0",
         "guzzlehttp/guzzle-8.8.1.0",
-        "knplabs/knp-paginator-bundle-6.12.0.0",
+        "knplabs/knp-paginator-bundle-6.13.0.0",
         "league/csv-9.31.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
-        "league/html-to-markdown-5.2.6.0",
+        "league/html-to-markdown-5.2.7.0",
         "matthiasmullie/minify-1.3.76.0",
         "monolog/monolog-3.14.0.0",
         "mpratt/embera-2.0.44.0",
@@ -558829,7 +558829,7 @@
         "nesbot/carbon-3.16.1.0",
         "onnov/detect-encoding-2.0.0.0",
         "pear/net_url2-2.2.3.0",
-        "php-http/discovery-1.21.0.0",
+        "php-http/discovery-1.22.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "presta/sitemap-bundle-4.3.1.0",
         "sabre/dav-4.7.1.0",
@@ -558917,7 +558917,7 @@
         "symfony/routing-7.4.27.0",
         "symfony/serializer-7.4.27.0",
         "symfony/yaml-7.4.27.0",
-        "zircote/swagger-php-7.15.0.0"
+        "zircote/swagger-php-7.16.0.0"
       ]
     },
     {
@@ -558925,7 +558925,7 @@
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "knplabs/knp-components-5.3.0.0",
-        "knplabs/knp-paginator-bundle-6.12.0.0",
+        "knplabs/knp-paginator-bundle-6.13.0.0",
         "myclabs/php-enum-1.8.5.0",
         "nesbot/carbon-3.16.1.0",
         "pimcore/asset-metadata-class-definitions-2026.4.0.0",
@@ -559002,7 +559002,7 @@
         "league/oauth2-server-9.5.0.0",
         "mcp/sdk-0.10.0.0",
         "nesbot/carbon-3.16.1.0",
-        "php-http/discovery-1.21.0.0",
+        "php-http/discovery-1.22.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
@@ -559016,7 +559016,7 @@
         "symfony/psr-http-message-bridge-7.4.27.0",
         "twig/intl-extra-3.32.0.0",
         "twig/string-extra-3.24.0.0",
-        "zircote/swagger-php-7.15.0.0"
+        "zircote/swagger-php-7.16.0.0"
       ]
     },
     {
@@ -559849,7 +559849,7 @@
       "ref": "willdurand/jsonp-callback-validator-2.0.0.0"
     },
     {
-      "ref": "zircote/swagger-php-7.15.0.0",
+      "ref": "zircote/swagger-php-7.16.0.0",
       "dependsOn": [
         "nikic/php-parser-5.10.0.0",
         "phpstan/phpdoc-parser-2.6.1.0",
