@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:8764f608-7e07-4cc9-bc49-bdd6cb450467",
+  "serialNumber": "urn:uuid:cbba5abc-6ae1-40e0-bafe-832cdadf3078",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-23T00:05:14Z",
+    "timestamp": "2026-12-24T00:04:21Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev a3da72c",
+      "version": "2026.x-dev 5c36b5c",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20a3da72c",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%205c36b5c",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a3da72ccc201964172891e281a84b1af2760bc76"
+          "value": "5c36b5c10ba2eb8bfcb462b1985c97b57edcbc11"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a3da72ccc201964172891e281a84b1af2760bc76"
+          "value": "5c36b5c10ba2eb8bfcb462b1985c97b57edcbc11"
         },
         {
           "name": "cdx:composer:package:type",
@@ -3938,11 +3938,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "mjaschen/phpgeo-6.0.5.0",
+      "bom-ref": "mjaschen/phpgeo-6.0.6.0",
       "author": "Marcus Jaschen",
       "group": "mjaschen",
       "name": "phpgeo",
-      "version": "6.0.5",
+      "version": "6.0.6",
       "description": "Simple Yet Powerful Geo Library",
       "licenses": [
         {
@@ -3952,17 +3952,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/mjaschen/phpgeo@6.0.5",
+      "purl": "pkg:composer/mjaschen/phpgeo@6.0.6",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/mjaschen/phpgeo/zipball/2ad586fdcecc33ab879268fc691f1802d8c1cb05",
+          "url": "https://api.github.com/repos/mjaschen/phpgeo/zipball/b34ea8be3375456185e80f344519f10ef876fc89",
           "type": "distribution",
-          "comment": "dist reference: 2ad586fdcecc33ab879268fc691f1802d8c1cb05"
+          "comment": "dist reference: b34ea8be3375456185e80f344519f10ef876fc89"
         },
         {
           "url": "https://github.com/mjaschen/phpgeo.git",
           "type": "vcs",
-          "comment": "source reference: 2ad586fdcecc33ab879268fc691f1802d8c1cb05"
+          "comment": "source reference: b34ea8be3375456185e80f344519f10ef876fc89"
         },
         {
           "url": "https://phpgeo.marcusjaschen.de/",
@@ -3985,7 +3985,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/mjaschen/phpgeo/tree/6.0.5",
+          "url": "https://github.com/mjaschen/phpgeo/tree/6.0.6",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -3993,11 +3993,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "2ad586fdcecc33ab879268fc691f1802d8c1cb05"
+          "value": "b34ea8be3375456185e80f344519f10ef876fc89"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "2ad586fdcecc33ab879268fc691f1802d8c1cb05"
+          "value": "b34ea8be3375456185e80f344519f10ef876fc89"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4941,11 +4941,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "openspout/openspout-5.16.0.0",
+      "bom-ref": "openspout/openspout-5.16.2.0",
       "author": "Adrien Loison",
       "group": "openspout",
       "name": "openspout",
-      "version": "v5.16.0",
+      "version": "v5.16.2",
       "description": "PHP Library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way",
       "licenses": [
         {
@@ -4955,17 +4955,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/openspout/openspout@v5.16.0",
+      "purl": "pkg:composer/openspout/openspout@v5.16.2",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/openspout/openspout/zipball/5320eff55d0b6c7153f6df261510a0a341541132",
+          "url": "https://api.github.com/repos/openspout/openspout/zipball/bbda0e3b10d717aa4851e1a4a8402bae9b36e546",
           "type": "distribution",
-          "comment": "dist reference: 5320eff55d0b6c7153f6df261510a0a341541132"
+          "comment": "dist reference: bbda0e3b10d717aa4851e1a4a8402bae9b36e546"
         },
         {
           "url": "https://github.com/openspout/openspout.git",
           "type": "vcs",
-          "comment": "source reference: 5320eff55d0b6c7153f6df261510a0a341541132"
+          "comment": "source reference: bbda0e3b10d717aa4851e1a4a8402bae9b36e546"
         },
         {
           "url": "https://github.com/openspout/openspout",
@@ -4978,7 +4978,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/openspout/openspout/tree/v5.16.0",
+          "url": "https://github.com/openspout/openspout/tree/v5.16.2",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4986,11 +4986,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "5320eff55d0b6c7153f6df261510a0a341541132"
+          "value": "bbda0e3b10d717aa4851e1a4a8402bae9b36e546"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "5320eff55d0b6c7153f6df261510a0a341541132"
+          "value": "bbda0e3b10d717aa4851e1a4a8402bae9b36e546"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9482,11 +9482,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "sabre/event-5.1.9.0",
+      "bom-ref": "sabre/event-5.1.10.0",
       "author": "Evert Pot",
       "group": "sabre",
       "name": "event",
-      "version": "5.1.9",
+      "version": "5.1.10",
       "description": "sabre/event is a library for lightweight event-based programming",
       "licenses": [
         {
@@ -9496,17 +9496,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/sabre/event@5.1.9",
+      "purl": "pkg:composer/sabre/event@5.1.10",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/sabre-io/event/zipball/743f1d04811fd5b89f67878d002f6a273ccb089f",
+          "url": "https://api.github.com/repos/sabre-io/event/zipball/f1f4fc9078af3d2e465cec2a0289fec4d341fc84",
           "type": "distribution",
-          "comment": "dist reference: 743f1d04811fd5b89f67878d002f6a273ccb089f"
+          "comment": "dist reference: f1f4fc9078af3d2e465cec2a0289fec4d341fc84"
         },
         {
           "url": "https://github.com/sabre-io/event.git",
           "type": "vcs",
-          "comment": "source reference: 743f1d04811fd5b89f67878d002f6a273ccb089f"
+          "comment": "source reference: f1f4fc9078af3d2e465cec2a0289fec4d341fc84"
         },
         {
           "url": "http://sabre.io/event/",
@@ -9532,11 +9532,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "743f1d04811fd5b89f67878d002f6a273ccb089f"
+          "value": "f1f4fc9078af3d2e465cec2a0289fec4d341fc84"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "743f1d04811fd5b89f67878d002f6a273ccb089f"
+          "value": "f1f4fc9078af3d2e465cec2a0289fec4d341fc84"
         },
         {
           "name": "cdx:composer:package:type",
@@ -10028,11 +10028,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "spomky-labs/pki-framework-1.6.4.0",
+      "bom-ref": "spomky-labs/pki-framework-1.6.5.0",
       "author": "Joni Eskelinen, Florent Morselli",
       "group": "spomky-labs",
       "name": "pki-framework",
-      "version": "1.6.4",
+      "version": "1.6.5",
       "description": "A PHP framework for managing Public Key Infrastructures. It comprises X.509 public key certificates, attribute certificates, certification requests and certification path validation.",
       "licenses": [
         {
@@ -10042,17 +10042,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/spomky-labs/pki-framework@1.6.4",
+      "purl": "pkg:composer/spomky-labs/pki-framework@1.6.5",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/Spomky-Labs/pki-framework/zipball/7768557b0dfce77f4be5fa45085fedf195b3b589",
+          "url": "https://api.github.com/repos/Spomky-Labs/pki-framework/zipball/4f6f5a392a0175e7a2dd90c040325b669bbcfd1f",
           "type": "distribution",
-          "comment": "dist reference: 7768557b0dfce77f4be5fa45085fedf195b3b589"
+          "comment": "dist reference: 4f6f5a392a0175e7a2dd90c040325b669bbcfd1f"
         },
         {
           "url": "https://github.com/Spomky-Labs/pki-framework.git",
           "type": "vcs",
-          "comment": "source reference: 7768557b0dfce77f4be5fa45085fedf195b3b589"
+          "comment": "source reference: 4f6f5a392a0175e7a2dd90c040325b669bbcfd1f"
         },
         {
           "url": "https://github.com/spomky-labs/pki-framework",
@@ -10065,7 +10065,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/Spomky-Labs/pki-framework/tree/1.6.4",
+          "url": "https://github.com/Spomky-Labs/pki-framework/tree/1.6.5",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -10073,11 +10073,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "7768557b0dfce77f4be5fa45085fedf195b3b589"
+          "value": "4f6f5a392a0175e7a2dd90c040325b669bbcfd1f"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "7768557b0dfce77f4be5fa45085fedf195b3b589"
+          "value": "4f6f5a392a0175e7a2dd90c040325b669bbcfd1f"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev a3da72c",
+      "version": "2026.x-dev 5c36b5c",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20a3da72c",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%205c36b5c",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a3da72ccc201964172891e281a84b1af2760bc76"
+          "value": "5c36b5c10ba2eb8bfcb462b1985c97b57edcbc11"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a3da72ccc201964172891e281a84b1af2760bc76"
+          "value": "5c36b5c10ba2eb8bfcb462b1985c97b57edcbc11"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558293,7 +558293,7 @@
       ]
     },
     {
-      "ref": "mjaschen/phpgeo-6.0.5.0"
+      "ref": "mjaschen/phpgeo-6.0.6.0"
     },
     {
       "ref": "monolog/monolog-3.14.0.0",
@@ -558375,7 +558375,7 @@
       ]
     },
     {
-      "ref": "openspout/openspout-5.16.0.0"
+      "ref": "openspout/openspout-5.16.2.0"
     },
     {
       "ref": "opis/json-schema-2.6.3.0",
@@ -558546,7 +558546,7 @@
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
         "nesbot/carbon-3.16.1.0",
-        "openspout/openspout-5.16.0.0",
+        "openspout/openspout-5.16.2.0",
         "pear/archive_tar-1.6.1.0",
         "pimcore/number-sequence-generator-2026.4.0.0",
         "pimcore/object-merger-2026.4.0.0",
@@ -558792,7 +558792,7 @@
         "geoip2/geoip2-3.5.0.0",
         "lcobucci/jwt-5.7.0.0",
         "matomo/device-detector-6.6.0.0",
-        "mjaschen/phpgeo-6.0.5.0",
+        "mjaschen/phpgeo-6.0.6.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
         "pimcore/studio-backend-bundle-2026.4.0.0",
@@ -559181,7 +559181,7 @@
       "ref": "sabre/dav-4.7.1.0",
       "dependsOn": [
         "psr/log-3.0.2.0",
-        "sabre/event-5.1.9.0",
+        "sabre/event-5.1.10.0",
         "sabre/http-5.1.13.0",
         "sabre/uri-2.3.4.0",
         "sabre/vobject-4.6.1.0",
@@ -559189,12 +559189,12 @@
       ]
     },
     {
-      "ref": "sabre/event-5.1.9.0"
+      "ref": "sabre/event-5.1.10.0"
     },
     {
       "ref": "sabre/http-5.1.13.0",
       "dependsOn": [
-        "sabre/event-5.1.9.0",
+        "sabre/event-5.1.10.0",
         "sabre/uri-2.3.4.0"
       ]
     },
@@ -559249,9 +559249,10 @@
       ]
     },
     {
-      "ref": "spomky-labs/pki-framework-1.6.4.0",
+      "ref": "spomky-labs/pki-framework-1.6.5.0",
       "dependsOn": [
-        "brick/math-1.0.0.0"
+        "brick/math-1.0.0.0",
+        "symfony/polyfill-intl-normalizer-1.43.0.0"
       ]
     },
     {
@@ -559809,7 +559810,7 @@
       "dependsOn": [
         "brick/math-1.0.0.0",
         "psr/clock-1.0.0.0",
-        "spomky-labs/pki-framework-1.6.4.0",
+        "spomky-labs/pki-framework-1.6.5.0",
         "web-token/jwt-rsa15-4.3.1.0",
         "web-token/jwt-unsecured-4.3.1.0"
       ]
