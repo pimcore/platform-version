@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:7648d315-9e2a-4201-b451-5cc478d7faab",
+  "serialNumber": "urn:uuid:b1e000b0-7020-4fb6-bc1d-bfacc6997ef7",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-24T00:04:21Z",
+    "timestamp": "2026-12-25T00:04:46Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.4.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.4.x-dev 3650e44",
+      "version": "2026.4.x-dev 9e51640",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%203650e44",
+      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%209e51640",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "3650e442d12547f7de62cc96e5d1b36b457f43fd"
+          "value": "9e51640d6eadae57b3cd9e81cec3491c06634607"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "3650e442d12547f7de62cc96e5d1b36b457f43fd"
+          "value": "9e51640d6eadae57b3cd9e81cec3491c06634607"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2288,11 +2288,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "halaxa/json-machine-1.2.7.0",
+      "bom-ref": "halaxa/json-machine-1.2.8.0",
       "author": "Filip Halaxa",
       "group": "halaxa",
       "name": "json-machine",
-      "version": "1.2.7",
+      "version": "1.2.8",
       "description": "Efficient, easy-to-use and fast JSON pull parser",
       "licenses": [
         {
@@ -2302,17 +2302,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/halaxa/json-machine@1.2.7",
+      "purl": "pkg:composer/halaxa/json-machine@1.2.8",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/halaxa/json-machine/zipball/2c53c1f1a028989afb43c5f413c9fedfe564eae4",
+          "url": "https://api.github.com/repos/halaxa/json-machine/zipball/4cf5b50dfbf21e7a9503add7ef593a139c366fd0",
           "type": "distribution",
-          "comment": "dist reference: 2c53c1f1a028989afb43c5f413c9fedfe564eae4"
+          "comment": "dist reference: 4cf5b50dfbf21e7a9503add7ef593a139c366fd0"
         },
         {
           "url": "https://github.com/halaxa/json-machine.git",
           "type": "vcs",
-          "comment": "source reference: 2c53c1f1a028989afb43c5f413c9fedfe564eae4"
+          "comment": "source reference: 4cf5b50dfbf21e7a9503add7ef593a139c366fd0"
         },
         {
           "url": "https://github.com/halaxa/json-machine/issues",
@@ -2320,7 +2320,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/halaxa/json-machine/tree/1.2.7",
+          "url": "https://github.com/halaxa/json-machine/tree/1.2.8",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2328,11 +2328,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "2c53c1f1a028989afb43c5f413c9fedfe564eae4"
+          "value": "4cf5b50dfbf21e7a9503add7ef593a139c366fd0"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "2c53c1f1a028989afb43c5f413c9fedfe564eae4"
+          "value": "4cf5b50dfbf21e7a9503add7ef593a139c366fd0"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4941,11 +4941,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "openspout/openspout-5.16.2.0",
+      "bom-ref": "openspout/openspout-5.17.0.0",
       "author": "Adrien Loison",
       "group": "openspout",
       "name": "openspout",
-      "version": "v5.16.2",
+      "version": "v5.17.0",
       "description": "PHP Library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way",
       "licenses": [
         {
@@ -4955,17 +4955,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/openspout/openspout@v5.16.2",
+      "purl": "pkg:composer/openspout/openspout@v5.17.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/openspout/openspout/zipball/bbda0e3b10d717aa4851e1a4a8402bae9b36e546",
+          "url": "https://api.github.com/repos/openspout/openspout/zipball/c25e8e02357e4eb3e7e9d5546e89cd72d7915b75",
           "type": "distribution",
-          "comment": "dist reference: bbda0e3b10d717aa4851e1a4a8402bae9b36e546"
+          "comment": "dist reference: c25e8e02357e4eb3e7e9d5546e89cd72d7915b75"
         },
         {
           "url": "https://github.com/openspout/openspout.git",
           "type": "vcs",
-          "comment": "source reference: bbda0e3b10d717aa4851e1a4a8402bae9b36e546"
+          "comment": "source reference: c25e8e02357e4eb3e7e9d5546e89cd72d7915b75"
         },
         {
           "url": "https://github.com/openspout/openspout",
@@ -4978,7 +4978,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/openspout/openspout/tree/v5.16.2",
+          "url": "https://github.com/openspout/openspout/tree/v5.17.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4986,11 +4986,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "bbda0e3b10d717aa4851e1a4a8402bae9b36e546"
+          "value": "c25e8e02357e4eb3e7e9d5546e89cd72d7915b75"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "bbda0e3b10d717aa4851e1a4a8402bae9b36e546"
+          "value": "c25e8e02357e4eb3e7e9d5546e89cd72d7915b75"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9610,11 +9610,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "sabre/uri-2.3.4.0",
+      "bom-ref": "sabre/uri-2.3.6.0",
       "author": "Evert Pot",
       "group": "sabre",
       "name": "uri",
-      "version": "2.3.4",
+      "version": "2.3.6",
       "description": "Functions for making sense out of URIs.",
       "licenses": [
         {
@@ -9624,17 +9624,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/sabre/uri@2.3.4",
+      "purl": "pkg:composer/sabre/uri@2.3.6",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/sabre-io/uri/zipball/b76524c22de90d80ca73143680a8e77b1266c291",
+          "url": "https://api.github.com/repos/sabre-io/uri/zipball/8d99fdebc651ea562d58344a57c14e0657cca0f5",
           "type": "distribution",
-          "comment": "dist reference: b76524c22de90d80ca73143680a8e77b1266c291"
+          "comment": "dist reference: 8d99fdebc651ea562d58344a57c14e0657cca0f5"
         },
         {
           "url": "https://github.com/sabre-io/uri.git",
           "type": "vcs",
-          "comment": "source reference: b76524c22de90d80ca73143680a8e77b1266c291"
+          "comment": "source reference: 8d99fdebc651ea562d58344a57c14e0657cca0f5"
         },
         {
           "url": "http://sabre.io/uri/",
@@ -9660,11 +9660,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "b76524c22de90d80ca73143680a8e77b1266c291"
+          "value": "8d99fdebc651ea562d58344a57c14e0657cca0f5"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "b76524c22de90d80ca73143680a8e77b1266c291"
+          "value": "8d99fdebc651ea562d58344a57c14e0657cca0f5"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9969,11 +9969,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "spomky-labs/otphp-11.6.0.0",
+      "bom-ref": "spomky-labs/otphp-11.6.1.0",
       "author": "Florent Morselli, All contributors",
       "group": "spomky-labs",
       "name": "otphp",
-      "version": "11.6.0",
+      "version": "11.6.1",
       "description": "A PHP library for generating one time passwords according to RFC 4226 (HOTP Algorithm) and the RFC 6238 (TOTP Algorithm) and compatible with Google Authenticator",
       "licenses": [
         {
@@ -9983,17 +9983,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/spomky-labs/otphp@11.6.0",
+      "purl": "pkg:composer/spomky-labs/otphp@11.6.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/Spomky-Labs/otphp/zipball/890d7d0110131899f1bf1c14663b9095d9c032e7",
+          "url": "https://api.github.com/repos/Spomky-Labs/otphp/zipball/a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9",
           "type": "distribution",
-          "comment": "dist reference: 890d7d0110131899f1bf1c14663b9095d9c032e7"
+          "comment": "dist reference: a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9"
         },
         {
           "url": "https://github.com/Spomky-Labs/otphp.git",
           "type": "vcs",
-          "comment": "source reference: 890d7d0110131899f1bf1c14663b9095d9c032e7"
+          "comment": "source reference: a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9"
         },
         {
           "url": "https://github.com/Spomky-Labs/otphp",
@@ -10006,7 +10006,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/Spomky-Labs/otphp/tree/11.6.0",
+          "url": "https://github.com/Spomky-Labs/otphp/tree/11.6.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -10014,11 +10014,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "890d7d0110131899f1bf1c14663b9095d9c032e7"
+          "value": "a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "890d7d0110131899f1bf1c14663b9095d9c032e7"
+          "value": "a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9"
         },
         {
           "name": "cdx:composer:package:type",
@@ -10028,11 +10028,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "spomky-labs/pki-framework-1.6.5.0",
+      "bom-ref": "spomky-labs/pki-framework-1.7.0.0",
       "author": "Joni Eskelinen, Florent Morselli",
       "group": "spomky-labs",
       "name": "pki-framework",
-      "version": "1.6.5",
+      "version": "1.7.0",
       "description": "A PHP framework for managing Public Key Infrastructures. It comprises X.509 public key certificates, attribute certificates, certification requests and certification path validation.",
       "licenses": [
         {
@@ -10042,17 +10042,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/spomky-labs/pki-framework@1.6.5",
+      "purl": "pkg:composer/spomky-labs/pki-framework@1.7.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/Spomky-Labs/pki-framework/zipball/4f6f5a392a0175e7a2dd90c040325b669bbcfd1f",
+          "url": "https://api.github.com/repos/Spomky-Labs/pki-framework/zipball/1b1f82dcc32c7d88257d73262899748160bbf135",
           "type": "distribution",
-          "comment": "dist reference: 4f6f5a392a0175e7a2dd90c040325b669bbcfd1f"
+          "comment": "dist reference: 1b1f82dcc32c7d88257d73262899748160bbf135"
         },
         {
           "url": "https://github.com/Spomky-Labs/pki-framework.git",
           "type": "vcs",
-          "comment": "source reference: 4f6f5a392a0175e7a2dd90c040325b669bbcfd1f"
+          "comment": "source reference: 1b1f82dcc32c7d88257d73262899748160bbf135"
         },
         {
           "url": "https://github.com/spomky-labs/pki-framework",
@@ -10065,7 +10065,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/Spomky-Labs/pki-framework/tree/1.6.5",
+          "url": "https://github.com/Spomky-Labs/pki-framework/tree/1.7.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -10073,11 +10073,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "4f6f5a392a0175e7a2dd90c040325b669bbcfd1f"
+          "value": "1b1f82dcc32c7d88257d73262899748160bbf135"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "4f6f5a392a0175e7a2dd90c040325b669bbcfd1f"
+          "value": "1b1f82dcc32c7d88257d73262899748160bbf135"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14876,11 +14876,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "web-token/jwt-library-4.3.1.0",
+      "bom-ref": "web-token/jwt-library-4.4.0.0",
       "author": "Florent Morselli, All contributors",
       "group": "web-token",
       "name": "jwt-library",
-      "version": "4.3.1",
+      "version": "4.4.0",
       "description": "JWT library",
       "licenses": [
         {
@@ -14890,17 +14890,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/web-token/jwt-library@4.3.1",
+      "purl": "pkg:composer/web-token/jwt-library@4.4.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/web-token/jwt-library/zipball/f04599474d46d782106b9656f3d4a89aa8868794",
+          "url": "https://api.github.com/repos/web-token/jwt-library/zipball/72aa2ebbd6ff7e53d411346e7a27dfcd53e4ccf4",
           "type": "distribution",
-          "comment": "dist reference: f04599474d46d782106b9656f3d4a89aa8868794"
+          "comment": "dist reference: 72aa2ebbd6ff7e53d411346e7a27dfcd53e4ccf4"
         },
         {
           "url": "https://github.com/web-token/jwt-library.git",
           "type": "vcs",
-          "comment": "source reference: f04599474d46d782106b9656f3d4a89aa8868794"
+          "comment": "source reference: 72aa2ebbd6ff7e53d411346e7a27dfcd53e4ccf4"
         },
         {
           "url": "https://github.com/web-token",
@@ -14908,7 +14908,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/web-token/jwt-library/tree/4.3.1",
+          "url": "https://github.com/web-token/jwt-library/tree/4.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14916,11 +14916,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "f04599474d46d782106b9656f3d4a89aa8868794"
+          "value": "72aa2ebbd6ff7e53d411346e7a27dfcd53e4ccf4"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "f04599474d46d782106b9656f3d4a89aa8868794"
+          "value": "72aa2ebbd6ff7e53d411346e7a27dfcd53e4ccf4"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14930,11 +14930,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "web-token/jwt-rsa15-4.3.1.0",
+      "bom-ref": "web-token/jwt-rsa15-4.4.0.0",
       "author": "Florent Morselli, All contributors",
       "group": "web-token",
       "name": "jwt-rsa15",
-      "version": "4.3.1",
+      "version": "4.4.0",
       "description": "The RSA1_5 key encryption algorithm for the JWT Framework.",
       "licenses": [
         {
@@ -14944,17 +14944,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/web-token/jwt-rsa15@4.3.1",
+      "purl": "pkg:composer/web-token/jwt-rsa15@4.4.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/web-token/jwt-rsa15/zipball/a5b6ab912f9d9d775a09612e504a9d97c98bb644",
+          "url": "https://api.github.com/repos/web-token/jwt-rsa15/zipball/bce451b280715f502d46f0882b5311b964015c19",
           "type": "distribution",
-          "comment": "dist reference: a5b6ab912f9d9d775a09612e504a9d97c98bb644"
+          "comment": "dist reference: bce451b280715f502d46f0882b5311b964015c19"
         },
         {
           "url": "https://github.com/web-token/jwt-rsa15.git",
           "type": "vcs",
-          "comment": "source reference: a5b6ab912f9d9d775a09612e504a9d97c98bb644"
+          "comment": "source reference: bce451b280715f502d46f0882b5311b964015c19"
         },
         {
           "url": "https://github.com/web-token",
@@ -14962,7 +14962,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/web-token/jwt-rsa15/tree/4.3.1",
+          "url": "https://github.com/web-token/jwt-rsa15/tree/4.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -14970,11 +14970,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a5b6ab912f9d9d775a09612e504a9d97c98bb644"
+          "value": "bce451b280715f502d46f0882b5311b964015c19"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a5b6ab912f9d9d775a09612e504a9d97c98bb644"
+          "value": "bce451b280715f502d46f0882b5311b964015c19"
         },
         {
           "name": "cdx:composer:package:type",
@@ -14984,11 +14984,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "web-token/jwt-unsecured-4.3.1.0",
+      "bom-ref": "web-token/jwt-unsecured-4.4.0.0",
       "author": "Florent Morselli, All contributors",
       "group": "web-token",
       "name": "jwt-unsecured",
-      "version": "4.3.1",
+      "version": "4.4.0",
       "description": "Unsecured JWS (the \u0022none\u0022 algorithm) for the JWT Framework.",
       "licenses": [
         {
@@ -14998,17 +14998,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/web-token/jwt-unsecured@4.3.1",
+      "purl": "pkg:composer/web-token/jwt-unsecured@4.4.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/web-token/jwt-unsecured/zipball/0e092afc284993f80d57f7645385c212bb04f929",
+          "url": "https://api.github.com/repos/web-token/jwt-unsecured/zipball/d0e63e289da9b654275d93bcf9292c0c8e5971b3",
           "type": "distribution",
-          "comment": "dist reference: 0e092afc284993f80d57f7645385c212bb04f929"
+          "comment": "dist reference: d0e63e289da9b654275d93bcf9292c0c8e5971b3"
         },
         {
           "url": "https://github.com/web-token/jwt-unsecured.git",
           "type": "vcs",
-          "comment": "source reference: 0e092afc284993f80d57f7645385c212bb04f929"
+          "comment": "source reference: d0e63e289da9b654275d93bcf9292c0c8e5971b3"
         },
         {
           "url": "https://github.com/web-token",
@@ -15016,7 +15016,7 @@
           "comment": "as detected from Composer manifest \u0027homepage\u0027"
         },
         {
-          "url": "https://github.com/web-token/jwt-unsecured/tree/4.3.1",
+          "url": "https://github.com/web-token/jwt-unsecured/tree/4.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -15024,11 +15024,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "0e092afc284993f80d57f7645385c212bb04f929"
+          "value": "d0e63e289da9b654275d93bcf9292c0c8e5971b3"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "0e092afc284993f80d57f7645385c212bb04f929"
+          "value": "d0e63e289da9b654275d93bcf9292c0c8e5971b3"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.4.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.4.x-dev 3650e44",
+      "version": "2026.4.x-dev 9e51640",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%203650e44",
+      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%209e51640",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "3650e442d12547f7de62cc96e5d1b36b457f43fd"
+          "value": "9e51640d6eadae57b3cd9e81cec3491c06634607"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "3650e442d12547f7de62cc96e5d1b36b457f43fd"
+          "value": "9e51640d6eadae57b3cd9e81cec3491c06634607"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558130,7 +558130,7 @@
       ]
     },
     {
-      "ref": "halaxa/json-machine-1.2.7.0"
+      "ref": "halaxa/json-machine-1.2.8.0"
     },
     {
       "ref": "knplabs/knp-components-5.3.0.0"
@@ -558375,7 +558375,7 @@
       ]
     },
     {
-      "ref": "openspout/openspout-5.16.2.0"
+      "ref": "openspout/openspout-5.17.0.0"
     },
     {
       "ref": "opis/json-schema-2.6.3.0",
@@ -558546,7 +558546,7 @@
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
         "nesbot/carbon-3.16.1.0",
-        "openspout/openspout-5.16.2.0",
+        "openspout/openspout-5.17.0.0",
         "pear/archive_tar-1.6.1.0",
         "pimcore/number-sequence-generator-2026.4.0.0",
         "pimcore/object-merger-2026.4.0.0",
@@ -558634,7 +558634,7 @@
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
-        "halaxa/json-machine-1.2.7.0",
+        "halaxa/json-machine-1.2.8.0",
         "league/flysystem-sftp-v3-3.36.0.0",
         "mtdowling/jmespath.php-2.11.0.0",
         "nesbot/carbon-3.16.1.0",
@@ -558774,7 +558774,7 @@
         "pimcore/studio-backend-bundle-2026.4.0.0",
         "pimcore/studio-ui-bundle-2026.4.0.0",
         "symfony/clock-7.4.21.0",
-        "web-token/jwt-library-4.3.1.0"
+        "web-token/jwt-library-4.4.0.0"
       ]
     },
     {
@@ -559183,7 +559183,7 @@
         "psr/log-3.0.2.0",
         "sabre/event-5.1.10.0",
         "sabre/http-5.1.13.0",
-        "sabre/uri-2.3.4.0",
+        "sabre/uri-2.3.6.0",
         "sabre/vobject-4.6.1.0",
         "sabre/xml-2.2.11.0"
       ]
@@ -559195,11 +559195,11 @@
       "ref": "sabre/http-5.1.13.0",
       "dependsOn": [
         "sabre/event-5.1.10.0",
-        "sabre/uri-2.3.4.0"
+        "sabre/uri-2.3.6.0"
       ]
     },
     {
-      "ref": "sabre/uri-2.3.4.0"
+      "ref": "sabre/uri-2.3.6.0"
     },
     {
       "ref": "sabre/vobject-4.6.1.0",
@@ -559210,7 +559210,7 @@
     {
       "ref": "sabre/xml-2.2.11.0",
       "dependsOn": [
-        "sabre/uri-2.3.4.0"
+        "sabre/uri-2.3.6.0"
       ]
     },
     {
@@ -559231,7 +559231,7 @@
       "ref": "scheb/2fa-google-authenticator-8.11.0.0",
       "dependsOn": [
         "scheb/2fa-bundle-8.11.0.0",
-        "spomky-labs/otphp-11.6.0.0"
+        "spomky-labs/otphp-11.6.1.0"
       ]
     },
     {
@@ -559242,14 +559242,14 @@
       ]
     },
     {
-      "ref": "spomky-labs/otphp-11.6.0.0",
+      "ref": "spomky-labs/otphp-11.6.1.0",
       "dependsOn": [
         "paragonie/constant_time_encoding-3.1.5.0",
         "psr/clock-1.0.0.0"
       ]
     },
     {
-      "ref": "spomky-labs/pki-framework-1.6.5.0",
+      "ref": "spomky-labs/pki-framework-1.7.0.0",
       "dependsOn": [
         "brick/math-1.0.0.0",
         "symfony/polyfill-intl-normalizer-1.43.0.0"
@@ -559806,25 +559806,25 @@
       "ref": "umpirsky/country-list-2.0.6.0"
     },
     {
-      "ref": "web-token/jwt-library-4.3.1.0",
+      "ref": "web-token/jwt-library-4.4.0.0",
       "dependsOn": [
         "brick/math-1.0.0.0",
         "psr/clock-1.0.0.0",
-        "spomky-labs/pki-framework-1.6.5.0",
-        "web-token/jwt-rsa15-4.3.1.0",
-        "web-token/jwt-unsecured-4.3.1.0"
+        "spomky-labs/pki-framework-1.7.0.0",
+        "web-token/jwt-rsa15-4.4.0.0",
+        "web-token/jwt-unsecured-4.4.0.0"
       ]
     },
     {
-      "ref": "web-token/jwt-rsa15-4.3.1.0",
+      "ref": "web-token/jwt-rsa15-4.4.0.0",
       "dependsOn": [
-        "web-token/jwt-library-4.3.1.0"
+        "web-token/jwt-library-4.4.0.0"
       ]
     },
     {
-      "ref": "web-token/jwt-unsecured-4.3.1.0",
+      "ref": "web-token/jwt-unsecured-4.4.0.0",
       "dependsOn": [
-        "web-token/jwt-library-4.3.1.0"
+        "web-token/jwt-library-4.4.0.0"
       ]
     },
     {
