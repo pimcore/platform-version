@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:8ca38ab2-4e52-4061-98fd-62c115dfcdd6",
+  "serialNumber": "urn:uuid:1e2fceba-6ee3-49d6-80b0-69feaccf7fbb",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-25T00:05:04Z",
+    "timestamp": "2026-12-26T00:04:06Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 202286d",
+      "version": "2026.x-dev e680a77",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20202286d",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20e680a77",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "202286d7838a5e4fd53c50d0d693b41e04883e4e"
+          "value": "e680a77bef835b3819ddf42e93f05962a33d13ab"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "202286d7838a5e4fd53c50d0d693b41e04883e4e"
+          "value": "e680a77bef835b3819ddf42e93f05962a33d13ab"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2180,11 +2180,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/promises-3.2.0.0",
+      "bom-ref": "guzzlehttp/promises-3.2.1.0",
       "author": "Graham Campbell, Michael Dowling, Tobias Nyholm, Tobias Schultze",
       "group": "guzzlehttp",
       "name": "promises",
-      "version": "3.2.0",
+      "version": "3.2.1",
       "description": "Guzzle promises library",
       "licenses": [
         {
@@ -2194,17 +2194,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/promises@3.2.0",
+      "purl": "pkg:composer/guzzlehttp/promises@3.2.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/promises/zipball/a201cc78db93065f891278f86eaeaa1c97c5a158",
+          "url": "https://api.github.com/repos/guzzle/promises/zipball/fbbdca5f4c31a35fa8e065b39fcffb08cbb583af",
           "type": "distribution",
-          "comment": "dist reference: a201cc78db93065f891278f86eaeaa1c97c5a158"
+          "comment": "dist reference: fbbdca5f4c31a35fa8e065b39fcffb08cbb583af"
         },
         {
           "url": "https://github.com/guzzle/promises.git",
           "type": "vcs",
-          "comment": "source reference: a201cc78db93065f891278f86eaeaa1c97c5a158"
+          "comment": "source reference: fbbdca5f4c31a35fa8e065b39fcffb08cbb583af"
         },
         {
           "url": "https://github.com/guzzle/promises/issues",
@@ -2212,7 +2212,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/promises/tree/3.2.0",
+          "url": "https://github.com/guzzle/promises/tree/3.2.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2220,11 +2220,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a201cc78db93065f891278f86eaeaa1c97c5a158"
+          "value": "fbbdca5f4c31a35fa8e065b39fcffb08cbb583af"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a201cc78db93065f891278f86eaeaa1c97c5a158"
+          "value": "fbbdca5f4c31a35fa8e065b39fcffb08cbb583af"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2234,11 +2234,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/psr7-3.7.0.0",
+      "bom-ref": "guzzlehttp/psr7-3.8.0.0",
       "author": "Graham Campbell, Michael Dowling, George Mponos, Tobias Nyholm, M\u00E1rk S\u00E1gi-Kaz\u00E1r, Tobias Schultze, M\u00E1rk S\u00E1gi-Kaz\u00E1r",
       "group": "guzzlehttp",
       "name": "psr7",
-      "version": "3.7.0",
+      "version": "3.8.0",
       "description": "PSR-7 message implementation that also provides common utility methods",
       "licenses": [
         {
@@ -2248,17 +2248,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/psr7@3.7.0",
+      "purl": "pkg:composer/guzzlehttp/psr7@3.8.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/psr7/zipball/97cc897a292daba6e5d89d864d9012edb8d2d2f4",
+          "url": "https://api.github.com/repos/guzzle/psr7/zipball/82a3b59c8ce7768139eb23cc8cf12749466f7252",
           "type": "distribution",
-          "comment": "dist reference: 97cc897a292daba6e5d89d864d9012edb8d2d2f4"
+          "comment": "dist reference: 82a3b59c8ce7768139eb23cc8cf12749466f7252"
         },
         {
           "url": "https://github.com/guzzle/psr7.git",
           "type": "vcs",
-          "comment": "source reference: 97cc897a292daba6e5d89d864d9012edb8d2d2f4"
+          "comment": "source reference: 82a3b59c8ce7768139eb23cc8cf12749466f7252"
         },
         {
           "url": "https://github.com/guzzle/psr7/issues",
@@ -2266,7 +2266,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/psr7/tree/3.7.0",
+          "url": "https://github.com/guzzle/psr7/tree/3.8.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2274,11 +2274,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
+          "value": "82a3b59c8ce7768139eb23cc8cf12749466f7252"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
+          "value": "82a3b59c8ce7768139eb23cc8cf12749466f7252"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4941,11 +4941,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "openspout/openspout-5.17.0.0",
+      "bom-ref": "openspout/openspout-5.18.1.0",
       "author": "Adrien Loison",
       "group": "openspout",
       "name": "openspout",
-      "version": "v5.17.0",
+      "version": "v5.18.1",
       "description": "PHP Library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way",
       "licenses": [
         {
@@ -4955,17 +4955,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/openspout/openspout@v5.17.0",
+      "purl": "pkg:composer/openspout/openspout@v5.18.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/openspout/openspout/zipball/c25e8e02357e4eb3e7e9d5546e89cd72d7915b75",
+          "url": "https://api.github.com/repos/openspout/openspout/zipball/d087bf673da3ecf916287b6d0823ad6758958354",
           "type": "distribution",
-          "comment": "dist reference: c25e8e02357e4eb3e7e9d5546e89cd72d7915b75"
+          "comment": "dist reference: d087bf673da3ecf916287b6d0823ad6758958354"
         },
         {
           "url": "https://github.com/openspout/openspout.git",
           "type": "vcs",
-          "comment": "source reference: c25e8e02357e4eb3e7e9d5546e89cd72d7915b75"
+          "comment": "source reference: d087bf673da3ecf916287b6d0823ad6758958354"
         },
         {
           "url": "https://github.com/openspout/openspout",
@@ -4978,7 +4978,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/openspout/openspout/tree/v5.17.0",
+          "url": "https://github.com/openspout/openspout/tree/v5.18.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4986,11 +4986,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "c25e8e02357e4eb3e7e9d5546e89cd72d7915b75"
+          "value": "d087bf673da3ecf916287b6d0823ad6758958354"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "c25e8e02357e4eb3e7e9d5546e89cd72d7915b75"
+          "value": "d087bf673da3ecf916287b6d0823ad6758958354"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev 202286d",
+      "version": "2026.x-dev e680a77",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20202286d",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20e680a77",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "202286d7838a5e4fd53c50d0d693b41e04883e4e"
+          "value": "e680a77bef835b3819ddf42e93f05962a33d13ab"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "202286d7838a5e4fd53c50d0d693b41e04883e4e"
+          "value": "e680a77bef835b3819ddf42e93f05962a33d13ab"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558100,7 +558100,7 @@
     {
       "ref": "gotenberg/gotenberg-php-3.14.0.0",
       "dependsOn": [
-        "guzzlehttp/psr7-3.7.0.0",
+        "guzzlehttp/psr7-3.8.0.0",
         "php-http/discovery-1.22.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-message-2.0.0.0"
@@ -558109,8 +558109,8 @@
     {
       "ref": "guzzlehttp/guzzle-8.8.1.0",
       "dependsOn": [
-        "guzzlehttp/promises-3.2.0.0",
-        "guzzlehttp/psr7-3.7.0.0",
+        "guzzlehttp/promises-3.2.1.0",
+        "guzzlehttp/psr7-3.8.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-factory-1.1.0.0",
         "symfony/polyfill-php80-1.43.0.0",
@@ -558118,10 +558118,10 @@
       ]
     },
     {
-      "ref": "guzzlehttp/promises-3.2.0.0"
+      "ref": "guzzlehttp/promises-3.2.1.0"
     },
     {
-      "ref": "guzzlehttp/psr7-3.7.0.0",
+      "ref": "guzzlehttp/psr7-3.8.0.0",
       "dependsOn": [
         "psr/http-factory-1.1.0.0",
         "psr/http-message-2.0.0.0",
@@ -558207,7 +558207,7 @@
       "ref": "league/oauth2-client-2.10.0.0",
       "dependsOn": [
         "guzzlehttp/guzzle-8.8.1.0",
-        "guzzlehttp/psr7-3.7.0.0"
+        "guzzlehttp/psr7-3.8.0.0"
       ]
     },
     {
@@ -558375,7 +558375,7 @@
       ]
     },
     {
-      "ref": "openspout/openspout-5.17.0.0"
+      "ref": "openspout/openspout-5.18.1.0"
     },
     {
       "ref": "opis/json-schema-2.6.3.0",
@@ -558546,7 +558546,7 @@
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
         "nesbot/carbon-3.16.1.0",
-        "openspout/openspout-5.17.0.0",
+        "openspout/openspout-5.18.1.0",
         "pear/archive_tar-1.6.1.0",
         "pimcore/number-sequence-generator-2026.4.0.0",
         "pimcore/object-merger-2026.4.0.0",
