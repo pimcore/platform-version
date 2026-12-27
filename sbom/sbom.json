@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:1e2fceba-6ee3-49d6-80b0-69feaccf7fbb",
+  "serialNumber": "urn:uuid:2480c3cb-54e4-47fb-871b-432e99bd8422",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-26T00:04:06Z",
+    "timestamp": "2026-12-27T00:05:49Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev e680a77",
+      "version": "2026.x-dev 43ede32",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20e680a77",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%2043ede32",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "e680a77bef835b3819ddf42e93f05962a33d13ab"
+          "value": "43ede32d14996d3ff2ebeeea3d386ea06974ea87"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "e680a77bef835b3819ddf42e93f05962a33d13ab"
+          "value": "43ede32d14996d3ff2ebeeea3d386ea06974ea87"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2067,11 +2067,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "gotenberg/gotenberg-php-3.14.0.0",
+      "bom-ref": "gotenberg/gotenberg-php-3.15.0.0",
       "author": "Julien Neuhart",
       "group": "gotenberg",
       "name": "gotenberg-php",
-      "version": "v3.14.0",
+      "version": "v3.15.0",
       "description": "A PHP client for interacting with Gotenberg, a developer-friendly API for converting numerous document formats into PDF files, and more!",
       "licenses": [
         {
@@ -2081,17 +2081,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/gotenberg/gotenberg-php@v3.14.0",
+      "purl": "pkg:composer/gotenberg/gotenberg-php@v3.15.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/gotenberg/gotenberg-php/zipball/219caec65f7398ddf89de33951d66746c6996bdc",
+          "url": "https://api.github.com/repos/gotenberg/gotenberg-php/zipball/705b4bd36cb0b1cebd978b950e166f7f54f68314",
           "type": "distribution",
-          "comment": "dist reference: 219caec65f7398ddf89de33951d66746c6996bdc"
+          "comment": "dist reference: 705b4bd36cb0b1cebd978b950e166f7f54f68314"
         },
         {
           "url": "https://github.com/gotenberg/gotenberg-php.git",
           "type": "vcs",
-          "comment": "source reference: 219caec65f7398ddf89de33951d66746c6996bdc"
+          "comment": "source reference: 705b4bd36cb0b1cebd978b950e166f7f54f68314"
         },
         {
           "url": "https://github.com/gotenberg/gotenberg-php",
@@ -2104,7 +2104,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/gotenberg/gotenberg-php/tree/v3.14.0",
+          "url": "https://github.com/gotenberg/gotenberg-php/tree/v3.15.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2112,11 +2112,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "219caec65f7398ddf89de33951d66746c6996bdc"
+          "value": "705b4bd36cb0b1cebd978b950e166f7f54f68314"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "219caec65f7398ddf89de33951d66746c6996bdc"
+          "value": "705b4bd36cb0b1cebd978b950e166f7f54f68314"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2126,11 +2126,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/guzzle-8.8.1.0",
+      "bom-ref": "guzzlehttp/guzzle-8.9.1.0",
       "author": "Graham Campbell, Michael Dowling, Jeremy Lindblom, George Mponos, Tobias Nyholm, M\u00E1rk S\u00E1gi-Kaz\u00E1r, Tobias Schultze",
       "group": "guzzlehttp",
       "name": "guzzle",
-      "version": "8.8.1",
+      "version": "8.9.1",
       "description": "Guzzle is a PHP HTTP client library",
       "licenses": [
         {
@@ -2140,17 +2140,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/guzzle@8.8.1",
+      "purl": "pkg:composer/guzzlehttp/guzzle@8.9.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
+          "url": "https://api.github.com/repos/guzzle/guzzle/zipball/69dc6662a952afe802faaf64798b6c3da5697fda",
           "type": "distribution",
-          "comment": "dist reference: fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
+          "comment": "dist reference: 69dc6662a952afe802faaf64798b6c3da5697fda"
         },
         {
           "url": "https://github.com/guzzle/guzzle.git",
           "type": "vcs",
-          "comment": "source reference: fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
+          "comment": "source reference: 69dc6662a952afe802faaf64798b6c3da5697fda"
         },
         {
           "url": "https://github.com/guzzle/guzzle/issues",
@@ -2158,7 +2158,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/guzzle/tree/8.8.1",
+          "url": "https://github.com/guzzle/guzzle/tree/8.9.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2166,11 +2166,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
+          "value": "69dc6662a952afe802faaf64798b6c3da5697fda"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
+          "value": "69dc6662a952afe802faaf64798b6c3da5697fda"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2180,11 +2180,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "guzzlehttp/promises-3.2.1.0",
+      "bom-ref": "guzzlehttp/promises-3.3.0.0",
       "author": "Graham Campbell, Michael Dowling, Tobias Nyholm, Tobias Schultze",
       "group": "guzzlehttp",
       "name": "promises",
-      "version": "3.2.1",
+      "version": "3.3.0",
       "description": "Guzzle promises library",
       "licenses": [
         {
@@ -2194,17 +2194,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/guzzlehttp/promises@3.2.1",
+      "purl": "pkg:composer/guzzlehttp/promises@3.3.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/guzzle/promises/zipball/fbbdca5f4c31a35fa8e065b39fcffb08cbb583af",
+          "url": "https://api.github.com/repos/guzzle/promises/zipball/04fb16461c6bc5222e5285fd226bf723d8df09fe",
           "type": "distribution",
-          "comment": "dist reference: fbbdca5f4c31a35fa8e065b39fcffb08cbb583af"
+          "comment": "dist reference: 04fb16461c6bc5222e5285fd226bf723d8df09fe"
         },
         {
           "url": "https://github.com/guzzle/promises.git",
           "type": "vcs",
-          "comment": "source reference: fbbdca5f4c31a35fa8e065b39fcffb08cbb583af"
+          "comment": "source reference: 04fb16461c6bc5222e5285fd226bf723d8df09fe"
         },
         {
           "url": "https://github.com/guzzle/promises/issues",
@@ -2212,7 +2212,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/guzzle/promises/tree/3.2.1",
+          "url": "https://github.com/guzzle/promises/tree/3.3.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2220,11 +2220,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "fbbdca5f4c31a35fa8e065b39fcffb08cbb583af"
+          "value": "04fb16461c6bc5222e5285fd226bf723d8df09fe"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "fbbdca5f4c31a35fa8e065b39fcffb08cbb583af"
+          "value": "04fb16461c6bc5222e5285fd226bf723d8df09fe"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2288,11 +2288,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "halaxa/json-machine-1.2.8.0",
+      "bom-ref": "halaxa/json-machine-1.2.9.0",
       "author": "Filip Halaxa",
       "group": "halaxa",
       "name": "json-machine",
-      "version": "1.2.8",
+      "version": "1.2.9",
       "description": "Efficient, easy-to-use and fast JSON pull parser",
       "licenses": [
         {
@@ -2302,17 +2302,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/halaxa/json-machine@1.2.8",
+      "purl": "pkg:composer/halaxa/json-machine@1.2.9",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/halaxa/json-machine/zipball/4cf5b50dfbf21e7a9503add7ef593a139c366fd0",
+          "url": "https://api.github.com/repos/halaxa/json-machine/zipball/4aea2ca21d2f1cdb10101e2ba70491f44e7e8728",
           "type": "distribution",
-          "comment": "dist reference: 4cf5b50dfbf21e7a9503add7ef593a139c366fd0"
+          "comment": "dist reference: 4aea2ca21d2f1cdb10101e2ba70491f44e7e8728"
         },
         {
           "url": "https://github.com/halaxa/json-machine.git",
           "type": "vcs",
-          "comment": "source reference: 4cf5b50dfbf21e7a9503add7ef593a139c366fd0"
+          "comment": "source reference: 4aea2ca21d2f1cdb10101e2ba70491f44e7e8728"
         },
         {
           "url": "https://github.com/halaxa/json-machine/issues",
@@ -2320,7 +2320,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/halaxa/json-machine/tree/1.2.8",
+          "url": "https://github.com/halaxa/json-machine/tree/1.2.9",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2328,11 +2328,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "4cf5b50dfbf21e7a9503add7ef593a139c366fd0"
+          "value": "4aea2ca21d2f1cdb10101e2ba70491f44e7e8728"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "4cf5b50dfbf21e7a9503add7ef593a139c366fd0"
+          "value": "4aea2ca21d2f1cdb10101e2ba70491f44e7e8728"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4409,11 +4409,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "nesbot/carbon-3.16.1.0",
+      "bom-ref": "nesbot/carbon-3.17.0.0",
       "author": "Brian Nesbitt, kylekatarnls",
       "group": "nesbot",
       "name": "carbon",
-      "version": "3.16.1",
+      "version": "3.17.0",
       "description": "An API extension for DateTime that supports 281 different languages.",
       "licenses": [
         {
@@ -4423,17 +4423,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/nesbot/carbon@3.16.1",
+      "purl": "pkg:composer/nesbot/carbon@3.17.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/c4507bf22f272f3d632e77322a5e17a86f1de766",
+          "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/05dde16e4a413e72ac500454b4890fb5e4c27057",
           "type": "distribution",
-          "comment": "dist reference: c4507bf22f272f3d632e77322a5e17a86f1de766"
+          "comment": "dist reference: 05dde16e4a413e72ac500454b4890fb5e4c27057"
         },
         {
           "url": "https://github.com/CarbonPHP/carbon.git",
           "type": "vcs",
-          "comment": "source reference: c4507bf22f272f3d632e77322a5e17a86f1de766"
+          "comment": "source reference: 05dde16e4a413e72ac500454b4890fb5e4c27057"
         },
         {
           "url": "https://carbonphp.github.io/carbon/",
@@ -4459,11 +4459,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "c4507bf22f272f3d632e77322a5e17a86f1de766"
+          "value": "05dde16e4a413e72ac500454b4890fb5e4c27057"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "c4507bf22f272f3d632e77322a5e17a86f1de766"
+          "value": "05dde16e4a413e72ac500454b4890fb5e4c27057"
         },
         {
           "name": "cdx:composer:package:type",
@@ -5929,11 +5929,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "phpdocumentor/type-resolver-2.1.0.0",
+      "bom-ref": "phpdocumentor/type-resolver-2.1.1.0",
       "author": "Mike van Riel",
       "group": "phpdocumentor",
       "name": "type-resolver",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "A PSR-5 based resolver of Class names, Types and Structural Element Names",
       "licenses": [
         {
@@ -5943,17 +5943,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/phpdocumentor/type-resolver@2.1.0",
+      "purl": "pkg:composer/phpdocumentor/type-resolver@2.1.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/dbe2133bb23e2e33a6834f4ed417f24a1b167769",
+          "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
           "type": "distribution",
-          "comment": "dist reference: dbe2133bb23e2e33a6834f4ed417f24a1b167769"
+          "comment": "dist reference: 9c80abdc54a571f4d7ab5edd7a9e54115a2568f6"
         },
         {
           "url": "https://github.com/phpDocumentor/TypeResolver.git",
           "type": "vcs",
-          "comment": "source reference: dbe2133bb23e2e33a6834f4ed417f24a1b167769"
+          "comment": "source reference: 9c80abdc54a571f4d7ab5edd7a9e54115a2568f6"
         },
         {
           "url": "https://github.com/phpDocumentor/TypeResolver/issues",
@@ -5961,7 +5961,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.0",
+          "url": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -5969,11 +5969,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "dbe2133bb23e2e33a6834f4ed417f24a1b167769"
+          "value": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "dbe2133bb23e2e33a6834f4ed417f24a1b167769"
+          "value": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.9999999.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.x-dev e680a77",
+      "version": "2026.x-dev 43ede32",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%20e680a77",
+      "purl": "pkg:composer/pimcore/platform-version@2026.x-dev%2043ede32",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "e680a77bef835b3819ddf42e93f05962a33d13ab"
+          "value": "43ede32d14996d3ff2ebeeea3d386ea06974ea87"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "e680a77bef835b3819ddf42e93f05962a33d13ab"
+          "value": "43ede32d14996d3ff2ebeeea3d386ea06974ea87"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558098,7 +558098,7 @@
       ]
     },
     {
-      "ref": "gotenberg/gotenberg-php-3.14.0.0",
+      "ref": "gotenberg/gotenberg-php-3.15.0.0",
       "dependsOn": [
         "guzzlehttp/psr7-3.8.0.0",
         "php-http/discovery-1.22.0.0",
@@ -558107,9 +558107,9 @@
       ]
     },
     {
-      "ref": "guzzlehttp/guzzle-8.8.1.0",
+      "ref": "guzzlehttp/guzzle-8.9.1.0",
       "dependsOn": [
-        "guzzlehttp/promises-3.2.1.0",
+        "guzzlehttp/promises-3.3.0.0",
         "guzzlehttp/psr7-3.8.0.0",
         "psr/http-client-1.0.3.0",
         "psr/http-factory-1.1.0.0",
@@ -558118,7 +558118,7 @@
       ]
     },
     {
-      "ref": "guzzlehttp/promises-3.2.1.0"
+      "ref": "guzzlehttp/promises-3.3.0.0"
     },
     {
       "ref": "guzzlehttp/psr7-3.8.0.0",
@@ -558130,7 +558130,7 @@
       ]
     },
     {
-      "ref": "halaxa/json-machine-1.2.8.0"
+      "ref": "halaxa/json-machine-1.2.9.0"
     },
     {
       "ref": "knplabs/knp-components-5.3.0.0"
@@ -558206,7 +558206,7 @@
     {
       "ref": "league/oauth2-client-2.10.0.0",
       "dependsOn": [
-        "guzzlehttp/guzzle-8.8.1.0",
+        "guzzlehttp/guzzle-8.9.1.0",
         "guzzlehttp/psr7-3.8.0.0"
       ]
     },
@@ -558323,7 +558323,7 @@
       "ref": "neitanod/forceutf8-2.0.4.0"
     },
     {
-      "ref": "nesbot/carbon-3.16.1.0",
+      "ref": "nesbot/carbon-3.17.0.0",
       "dependsOn": [
         "carbonphp/carbon-doctrine-types-3.2.1.0",
         "psr/clock-1.0.0.0",
@@ -558446,13 +558446,13 @@
       "dependsOn": [
         "doctrine/deprecations-1.2.0.0",
         "phpdocumentor/reflection-common-2.2.1.0",
-        "phpdocumentor/type-resolver-2.1.0.0",
+        "phpdocumentor/type-resolver-2.1.1.0",
         "phpstan/phpdoc-parser-2.6.1.0",
         "webmozart/assert-2.6.0.0"
       ]
     },
     {
-      "ref": "phpdocumentor/type-resolver-2.1.0.0",
+      "ref": "phpdocumentor/type-resolver-2.1.1.0",
       "dependsOn": [
         "doctrine/deprecations-1.2.0.0",
         "phpdocumentor/reflection-common-2.2.1.0",
@@ -558486,7 +558486,7 @@
     {
       "ref": "pimcore/asset-metadata-class-definitions-2026.4.0.0",
       "dependsOn": [
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558500,7 +558500,7 @@
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "doctrine/orm-3.8.0.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
@@ -558542,10 +558542,10 @@
         "doctrine/migrations-3.10.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
         "drewm/mailchimp-api-2.5.4.0",
-        "guzzlehttp/guzzle-8.8.1.0",
+        "guzzlehttp/guzzle-8.9.1.0",
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "openspout/openspout-5.18.1.0",
         "pear/archive_tar-1.6.1.0",
         "pimcore/number-sequence-generator-2026.4.0.0",
@@ -558562,7 +558562,7 @@
     {
       "ref": "pimcore/data-hub-2026.4.0.0",
       "dependsOn": [
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/pimcore-2026.4.0.0",
         "pimcore/studio-backend-bundle-2026.4.0.0",
         "pimcore/studio-ui-bundle-2026.4.0.0",
@@ -558575,7 +558575,7 @@
         "dragonmantank/cron-expression-3.6.1.0",
         "league/flysystem-bundle-3.7.1.0",
         "league/flysystem-sftp-v3-3.36.0.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558586,7 +558586,7 @@
     {
       "ref": "pimcore/data-hub-productsup-2026.4.0.0",
       "dependsOn": [
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/data-hub-file-export-2026.4.0.0",
         "pimcore/ecommerce-framework-bundle-2026.4.0.0",
@@ -558602,7 +558602,7 @@
       "dependsOn": [
         "doctrine/annotations-2.0.2.0",
         "mcp/sdk-0.10.0.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/elasticsearch-client-2026.4.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
@@ -558619,7 +558619,7 @@
     {
       "ref": "pimcore/data-hub-webhooks-2026.4.0.0",
       "dependsOn": [
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558634,10 +558634,10 @@
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
-        "halaxa/json-machine-1.2.8.0",
+        "halaxa/json-machine-1.2.9.0",
         "league/flysystem-sftp-v3-3.36.0.0",
         "mtdowling/jmespath.php-2.11.0.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558688,7 +558688,7 @@
       "dependsOn": [
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
         "pimcore/personalization-bundle-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558730,7 +558730,7 @@
         "doctrine/orm-3.8.0.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-local-3.35.3.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/elasticsearch-client-2026.4.0.0",
         "pimcore/opensearch-client-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
@@ -558814,8 +558814,8 @@
         "doctrine/persistence-4.2.1.0",
         "egulias/email-validator-4.0.5.0",
         "friendsofsymfony/jsrouting-bundle-3.6.2.0",
-        "gotenberg/gotenberg-php-3.14.0.0",
-        "guzzlehttp/guzzle-8.8.1.0",
+        "gotenberg/gotenberg-php-3.15.0.0",
+        "guzzlehttp/guzzle-8.9.1.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
         "league/csv-9.31.1.0",
         "league/flysystem-3.36.0.0",
@@ -558826,7 +558826,7 @@
         "mpratt/embera-2.0.44.0",
         "myclabs/deep-copy-1.14.0.0",
         "neitanod/forceutf8-2.0.4.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "onnov/detect-encoding-2.0.0.0",
         "pear/net_url2-2.2.3.0",
         "php-http/discovery-1.22.0.0",
@@ -558927,7 +558927,7 @@
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
         "myclabs/php-enum-1.8.5.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/asset-metadata-class-definitions-2026.4.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/frontend-permission-toolkit-bundle-2026.4.0.0",
@@ -559001,7 +559001,7 @@
         "league/csv-9.31.1.0",
         "league/oauth2-server-9.5.0.0",
         "mcp/sdk-0.10.0.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "php-http/discovery-1.22.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
         "phpoffice/phpspreadsheet-5.13.0.0",
@@ -559051,7 +559051,7 @@
       "dependsOn": [
         "doctrine/orm-3.8.0.0",
         "mashape/unirest-php-3.0.4.0",
-        "nesbot/carbon-3.16.1.0",
+        "nesbot/carbon-3.17.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
         "pimcore/studio-backend-bundle-2026.4.0.0",
