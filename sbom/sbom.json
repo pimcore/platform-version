@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:a91c5674-4788-4f91-bbf9-4d564c1a5841",
+  "serialNumber": "urn:uuid:5d0464f6-ed8f-4dbf-92ae-91c9cf6076b0",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T00:05:20Z",
+    "timestamp": "2026-12-28T00:04:42Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 6423f60",
+      "version": "2026.3.x-dev 454f54e",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%206423f60",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20454f54e",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "6423f60e5868c54c4a4092e2f1be525868c4a403"
+          "value": "454f54e0c86df8ee3c545851360b6565e2311eeb"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "6423f60e5868c54c4a4092e2f1be525868c4a403"
+          "value": "454f54e0c86df8ee3c545851360b6565e2311eeb"
         },
         {
           "name": "cdx:composer:package:type",
@@ -5978,11 +5978,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "phpoffice/phpspreadsheet-5.13.0.0",
+      "bom-ref": "phpoffice/phpspreadsheet-5.14.0.0",
       "author": "Maarten Balliauw, Mark Baker, Franck Lefevre, Erik Tilt, Adrien Crivelli, Owen Leibman",
       "group": "phpoffice",
       "name": "phpspreadsheet",
-      "version": "5.13.0",
+      "version": "5.14.0",
       "description": "PHPSpreadsheet - Read, Create and Write Spreadsheet documents in PHP - Spreadsheet engine",
       "licenses": [
         {
@@ -5992,17 +5992,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/phpoffice/phpspreadsheet@5.13.0",
+      "purl": "pkg:composer/phpoffice/phpspreadsheet@5.14.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/5b1987f100a008392e774da82413fb08c9ff13dd",
+          "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/b1228021e744ac7c9815651642e6906ff4cf95cd",
           "type": "distribution",
-          "comment": "dist reference: 5b1987f100a008392e774da82413fb08c9ff13dd"
+          "comment": "dist reference: b1228021e744ac7c9815651642e6906ff4cf95cd"
         },
         {
           "url": "https://github.com/PHPOffice/PhpSpreadsheet.git",
           "type": "vcs",
-          "comment": "source reference: 5b1987f100a008392e774da82413fb08c9ff13dd"
+          "comment": "source reference: b1228021e744ac7c9815651642e6906ff4cf95cd"
         },
         {
           "url": "https://github.com/PHPOffice/PhpSpreadsheet",
@@ -6015,7 +6015,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/PHPOffice/PhpSpreadsheet/tree/5.13.0",
+          "url": "https://github.com/PHPOffice/PhpSpreadsheet/tree/5.14.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -6023,11 +6023,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "5b1987f100a008392e774da82413fb08c9ff13dd"
+          "value": "b1228021e744ac7c9815651642e6906ff4cf95cd"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "5b1987f100a008392e774da82413fb08c9ff13dd"
+          "value": "b1228021e744ac7c9815651642e6906ff4cf95cd"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15038,7 +15038,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 6423f60",
+      "version": "2026.3.x-dev 454f54e",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15048,15 +15048,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%206423f60",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20454f54e",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "6423f60e5868c54c4a4092e2f1be525868c4a403"
+          "value": "454f54e0c86df8ee3c545851360b6565e2311eeb"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "6423f60e5868c54c4a4092e2f1be525868c4a403"
+          "value": "454f54e0c86df8ee3c545851360b6565e2311eeb"
         },
         {
           "name": "cdx:composer:package:type",
@@ -555932,7 +555932,7 @@
       ]
     },
     {
-      "ref": "phpoffice/phpspreadsheet-5.13.0.0",
+      "ref": "phpoffice/phpspreadsheet-5.14.0.0",
       "dependsOn": [
         "composer/pcre-3.4.0.0",
         "maennchen/zipstream-php-3.2.2.0",
@@ -555973,7 +555973,7 @@
         "doctrine/dbal-4.6.0.0",
         "doctrine/orm-3.8.0.0",
         "nesbot/carbon-3.17.0.0",
-        "phpoffice/phpspreadsheet-5.13.0.0",
+        "phpoffice/phpspreadsheet-5.14.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/generic-data-index-bundle-2026.3.9.0",
         "pimcore/object-merger-2026.3.6.0",
@@ -556099,7 +556099,7 @@
         "league/flysystem-sftp-v3-3.36.0.0",
         "mtdowling/jmespath.php-2.11.0.0",
         "nesbot/carbon-3.17.0.0",
-        "phpoffice/phpspreadsheet-5.13.0.0",
+        "phpoffice/phpspreadsheet-5.14.0.0",
         "pimcore/data-hub-2026.3.10.0",
         "pimcore/pimcore-2026.3.9.0",
         "pimcore/studio-backend-bundle-2026.3.9.0",
@@ -556419,7 +556419,7 @@
         "nesbot/carbon-3.17.0.0",
         "php-http/discovery-1.22.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
-        "phpoffice/phpspreadsheet-5.13.0.0",
+        "phpoffice/phpspreadsheet-5.14.0.0",
         "pimcore/generic-data-index-bundle-2026.3.9.0",
         "pimcore/pimcore-2026.3.9.0",
         "pimcore/static-resolver-bundle-2026.3.4.0",
