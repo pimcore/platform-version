@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:7b8502b1-e3bc-46c7-939a-b6875dfd83a3",
+  "serialNumber": "urn:uuid:4fbe607d-751c-4f49-9c01-e5f827e5ff76",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T00:05:20Z",
+    "timestamp": "2026-12-28T00:05:22Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.4.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.4.x-dev 29e3595",
+      "version": "2026.4.x-dev a551741",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%2029e3595",
+      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%20a551741",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "29e3595730b46078d6f1820cb0b1e7024f90d900"
+          "value": "a551741870c1b5d663d593a230dd97ca15dd3aa4"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "29e3595730b46078d6f1820cb0b1e7024f90d900"
+          "value": "a551741870c1b5d663d593a230dd97ca15dd3aa4"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4941,11 +4941,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "openspout/openspout-5.18.1.0",
+      "bom-ref": "openspout/openspout-5.19.0.0",
       "author": "Adrien Loison",
       "group": "openspout",
       "name": "openspout",
-      "version": "v5.18.1",
+      "version": "v5.19.0",
       "description": "PHP Library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way",
       "licenses": [
         {
@@ -4955,17 +4955,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/openspout/openspout@v5.18.1",
+      "purl": "pkg:composer/openspout/openspout@v5.19.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/openspout/openspout/zipball/d087bf673da3ecf916287b6d0823ad6758958354",
+          "url": "https://api.github.com/repos/openspout/openspout/zipball/b1e3014e314d936e40083ab1822f8df2d6b82d2d",
           "type": "distribution",
-          "comment": "dist reference: d087bf673da3ecf916287b6d0823ad6758958354"
+          "comment": "dist reference: b1e3014e314d936e40083ab1822f8df2d6b82d2d"
         },
         {
           "url": "https://github.com/openspout/openspout.git",
           "type": "vcs",
-          "comment": "source reference: d087bf673da3ecf916287b6d0823ad6758958354"
+          "comment": "source reference: b1e3014e314d936e40083ab1822f8df2d6b82d2d"
         },
         {
           "url": "https://github.com/openspout/openspout",
@@ -4978,7 +4978,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/openspout/openspout/tree/v5.18.1",
+          "url": "https://github.com/openspout/openspout/tree/v5.19.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4986,11 +4986,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "d087bf673da3ecf916287b6d0823ad6758958354"
+          "value": "b1e3014e314d936e40083ab1822f8df2d6b82d2d"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "d087bf673da3ecf916287b6d0823ad6758958354"
+          "value": "b1e3014e314d936e40083ab1822f8df2d6b82d2d"
         },
         {
           "name": "cdx:composer:package:type",
@@ -5983,11 +5983,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "phpoffice/phpspreadsheet-5.13.0.0",
+      "bom-ref": "phpoffice/phpspreadsheet-5.14.0.0",
       "author": "Maarten Balliauw, Mark Baker, Franck Lefevre, Erik Tilt, Adrien Crivelli, Owen Leibman",
       "group": "phpoffice",
       "name": "phpspreadsheet",
-      "version": "5.13.0",
+      "version": "5.14.0",
       "description": "PHPSpreadsheet - Read, Create and Write Spreadsheet documents in PHP - Spreadsheet engine",
       "licenses": [
         {
@@ -5997,17 +5997,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/phpoffice/phpspreadsheet@5.13.0",
+      "purl": "pkg:composer/phpoffice/phpspreadsheet@5.14.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/5b1987f100a008392e774da82413fb08c9ff13dd",
+          "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/b1228021e744ac7c9815651642e6906ff4cf95cd",
           "type": "distribution",
-          "comment": "dist reference: 5b1987f100a008392e774da82413fb08c9ff13dd"
+          "comment": "dist reference: b1228021e744ac7c9815651642e6906ff4cf95cd"
         },
         {
           "url": "https://github.com/PHPOffice/PhpSpreadsheet.git",
           "type": "vcs",
-          "comment": "source reference: 5b1987f100a008392e774da82413fb08c9ff13dd"
+          "comment": "source reference: b1228021e744ac7c9815651642e6906ff4cf95cd"
         },
         {
           "url": "https://github.com/PHPOffice/PhpSpreadsheet",
@@ -6020,7 +6020,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/PHPOffice/PhpSpreadsheet/tree/5.13.0",
+          "url": "https://github.com/PHPOffice/PhpSpreadsheet/tree/5.14.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -6028,11 +6028,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "5b1987f100a008392e774da82413fb08c9ff13dd"
+          "value": "b1228021e744ac7c9815651642e6906ff4cf95cd"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "5b1987f100a008392e774da82413fb08c9ff13dd"
+          "value": "b1228021e744ac7c9815651642e6906ff4cf95cd"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.4.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.4.x-dev 29e3595",
+      "version": "2026.4.x-dev a551741",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%2029e3595",
+      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%20a551741",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "29e3595730b46078d6f1820cb0b1e7024f90d900"
+          "value": "a551741870c1b5d663d593a230dd97ca15dd3aa4"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "29e3595730b46078d6f1820cb0b1e7024f90d900"
+          "value": "a551741870c1b5d663d593a230dd97ca15dd3aa4"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558375,7 +558375,7 @@
       ]
     },
     {
-      "ref": "openspout/openspout-5.18.1.0"
+      "ref": "openspout/openspout-5.19.0.0"
     },
     {
       "ref": "opis/json-schema-2.6.3.0",
@@ -558460,7 +558460,7 @@
       ]
     },
     {
-      "ref": "phpoffice/phpspreadsheet-5.13.0.0",
+      "ref": "phpoffice/phpspreadsheet-5.14.0.0",
       "dependsOn": [
         "composer/pcre-3.4.0.0",
         "maennchen/zipstream-php-3.2.2.0",
@@ -558501,7 +558501,7 @@
         "doctrine/dbal-4.6.0.0",
         "doctrine/orm-3.8.0.0",
         "nesbot/carbon-3.17.0.0",
-        "phpoffice/phpspreadsheet-5.13.0.0",
+        "phpoffice/phpspreadsheet-5.14.0.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
         "pimcore/object-merger-2026.4.0.0",
@@ -558546,7 +558546,7 @@
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
         "nesbot/carbon-3.17.0.0",
-        "openspout/openspout-5.18.1.0",
+        "openspout/openspout-5.19.0.0",
         "pear/archive_tar-1.6.1.0",
         "pimcore/number-sequence-generator-2026.4.0.0",
         "pimcore/object-merger-2026.4.0.0",
@@ -558638,7 +558638,7 @@
         "league/flysystem-sftp-v3-3.36.0.0",
         "mtdowling/jmespath.php-2.11.0.0",
         "nesbot/carbon-3.17.0.0",
-        "phpoffice/phpspreadsheet-5.13.0.0",
+        "phpoffice/phpspreadsheet-5.14.0.0",
         "pimcore/data-hub-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
         "pimcore/studio-backend-bundle-2026.4.0.0",
@@ -559004,7 +559004,7 @@
         "nesbot/carbon-3.17.0.0",
         "php-http/discovery-1.22.0.0",
         "phpdocumentor/reflection-docblock-6.0.3.0",
-        "phpoffice/phpspreadsheet-5.13.0.0",
+        "phpoffice/phpspreadsheet-5.14.0.0",
         "pimcore/generic-data-index-bundle-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
         "pimcore/static-resolver-bundle-2026.4.0.0",
