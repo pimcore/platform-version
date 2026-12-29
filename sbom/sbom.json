@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:5d0464f6-ed8f-4dbf-92ae-91c9cf6076b0",
+  "serialNumber": "urn:uuid:e866a82a-7822-46ed-be9f-8772913417cf",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-28T00:04:42Z",
+    "timestamp": "2026-12-29T00:04:57Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 454f54e",
+      "version": "2026.3.x-dev d88fed3",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20454f54e",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20d88fed3",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "454f54e0c86df8ee3c545851360b6565e2311eeb"
+          "value": "d88fed34de9f8f69944548a9f6e8a4e4cbebae58"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "454f54e0c86df8ee3c545851360b6565e2311eeb"
+          "value": "d88fed34de9f8f69944548a9f6e8a4e4cbebae58"
         },
         {
           "name": "cdx:composer:package:type",
@@ -1568,11 +1568,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "egulias/email-validator-4.0.5.0",
+      "bom-ref": "egulias/email-validator-4.0.7.0",
       "author": "Eduardo Gulias Davis",
       "group": "egulias",
       "name": "email-validator",
-      "version": "4.0.5",
+      "version": "4.0.7",
       "description": "A library for validating emails against several RFCs",
       "licenses": [
         {
@@ -1582,17 +1582,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/egulias/email-validator@4.0.5",
+      "purl": "pkg:composer/egulias/email-validator@4.0.7",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/egulias/EmailValidator/zipball/9bef884e12278a7b89b64adbfb9379c021d3c102",
+          "url": "https://api.github.com/repos/egulias/EmailValidator/zipball/e5e9c9f956ab8539002cc7c5569f119cd7b599b5",
           "type": "distribution",
-          "comment": "dist reference: 9bef884e12278a7b89b64adbfb9379c021d3c102"
+          "comment": "dist reference: e5e9c9f956ab8539002cc7c5569f119cd7b599b5"
         },
         {
           "url": "https://github.com/egulias/EmailValidator.git",
           "type": "vcs",
-          "comment": "source reference: 9bef884e12278a7b89b64adbfb9379c021d3c102"
+          "comment": "source reference: e5e9c9f956ab8539002cc7c5569f119cd7b599b5"
         },
         {
           "url": "https://github.com/egulias/EmailValidator",
@@ -1605,7 +1605,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/egulias/EmailValidator/tree/4.0.5",
+          "url": "https://github.com/egulias/EmailValidator/tree/4.0.7",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -1613,11 +1613,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "9bef884e12278a7b89b64adbfb9379c021d3c102"
+          "value": "e5e9c9f956ab8539002cc7c5569f119cd7b599b5"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "9bef884e12278a7b89b64adbfb9379c021d3c102"
+          "value": "e5e9c9f956ab8539002cc7c5569f119cd7b599b5"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2975,11 +2975,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/html-to-markdown-5.2.7.0",
+      "bom-ref": "league/html-to-markdown-5.2.8.0",
       "author": "Colin O\u0027Dell, Nick Cernis",
       "group": "league",
       "name": "html-to-markdown",
-      "version": "5.2.7",
+      "version": "5.2.8",
       "description": "An HTML-to-markdown conversion helper for PHP",
       "licenses": [
         {
@@ -2989,17 +2989,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/html-to-markdown@5.2.7",
+      "purl": "pkg:composer/league/html-to-markdown@5.2.8",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/447070ed7dbd13349f13288a859ac634b4304f4e",
+          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/41e24cb40841a5c432b78537120e83be6952b366",
           "type": "distribution",
-          "comment": "dist reference: 447070ed7dbd13349f13288a859ac634b4304f4e"
+          "comment": "dist reference: 41e24cb40841a5c432b78537120e83be6952b366"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown.git",
           "type": "vcs",
-          "comment": "source reference: 447070ed7dbd13349f13288a859ac634b4304f4e"
+          "comment": "source reference: 41e24cb40841a5c432b78537120e83be6952b366"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown",
@@ -3012,7 +3012,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.7",
+          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.8",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -3020,11 +3020,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "447070ed7dbd13349f13288a859ac634b4304f4e"
+          "value": "41e24cb40841a5c432b78537120e83be6952b366"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "447070ed7dbd13349f13288a859ac634b4304f4e"
+          "value": "41e24cb40841a5c432b78537120e83be6952b366"
         },
         {
           "name": "cdx:composer:package:type",
@@ -3574,11 +3574,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "masterminds/html5-2.13.0.0",
+      "bom-ref": "masterminds/html5-2.15.1.0",
       "author": "Matt Butcher, Matt Farina, Asmir Mustafic",
       "group": "masterminds",
       "name": "html5",
-      "version": "2.13.0",
+      "version": "2.15.1",
       "description": "An HTML5 parser and serializer.",
       "licenses": [
         {
@@ -3588,17 +3588,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/masterminds/html5@2.13.0",
+      "purl": "pkg:composer/masterminds/html5@2.15.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/a0d4fa584963d60c6abef6606e1f11ad91df07fd",
+          "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/22508b6c6e2c2755476053289eb98a7241717519",
           "type": "distribution",
-          "comment": "dist reference: a0d4fa584963d60c6abef6606e1f11ad91df07fd"
+          "comment": "dist reference: 22508b6c6e2c2755476053289eb98a7241717519"
         },
         {
           "url": "https://github.com/Masterminds/html5-php.git",
           "type": "vcs",
-          "comment": "source reference: a0d4fa584963d60c6abef6606e1f11ad91df07fd"
+          "comment": "source reference: 22508b6c6e2c2755476053289eb98a7241717519"
         },
         {
           "url": "http://masterminds.github.io/html5-php",
@@ -3611,7 +3611,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/Masterminds/html5-php/tree/2.13.0",
+          "url": "https://github.com/Masterminds/html5-php/tree/2.15.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -3619,11 +3619,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
+          "value": "22508b6c6e2c2755476053289eb98a7241717519"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
+          "value": "22508b6c6e2c2755476053289eb98a7241717519"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9382,11 +9382,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "sabre/uri-2.3.6.0",
+      "bom-ref": "sabre/uri-2.3.7.0",
       "author": "Evert Pot",
       "group": "sabre",
       "name": "uri",
-      "version": "2.3.6",
+      "version": "2.3.7",
       "description": "Functions for making sense out of URIs.",
       "licenses": [
         {
@@ -9396,17 +9396,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/sabre/uri@2.3.6",
+      "purl": "pkg:composer/sabre/uri@2.3.7",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/sabre-io/uri/zipball/8d99fdebc651ea562d58344a57c14e0657cca0f5",
+          "url": "https://api.github.com/repos/sabre-io/uri/zipball/a97625a8197bf4ed83f556afc95351bf20251ed7",
           "type": "distribution",
-          "comment": "dist reference: 8d99fdebc651ea562d58344a57c14e0657cca0f5"
+          "comment": "dist reference: a97625a8197bf4ed83f556afc95351bf20251ed7"
         },
         {
           "url": "https://github.com/sabre-io/uri.git",
           "type": "vcs",
-          "comment": "source reference: 8d99fdebc651ea562d58344a57c14e0657cca0f5"
+          "comment": "source reference: a97625a8197bf4ed83f556afc95351bf20251ed7"
         },
         {
           "url": "http://sabre.io/uri/",
@@ -9432,11 +9432,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "8d99fdebc651ea562d58344a57c14e0657cca0f5"
+          "value": "a97625a8197bf4ed83f556afc95351bf20251ed7"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "8d99fdebc651ea562d58344a57c14e0657cca0f5"
+          "value": "a97625a8197bf4ed83f556afc95351bf20251ed7"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15038,7 +15038,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev 454f54e",
+      "version": "2026.3.x-dev d88fed3",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15048,15 +15048,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20454f54e",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20d88fed3",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "454f54e0c86df8ee3c545851360b6565e2311eeb"
+          "value": "d88fed34de9f8f69944548a9f6e8a4e4cbebae58"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "454f54e0c86df8ee3c545851360b6565e2311eeb"
+          "value": "d88fed34de9f8f69944548a9f6e8a4e4cbebae58"
         },
         {
           "name": "cdx:composer:package:type",
@@ -555507,7 +555507,7 @@
       "ref": "drewm/mailchimp-api-2.5.4.0"
     },
     {
-      "ref": "egulias/email-validator-4.0.5.0",
+      "ref": "egulias/email-validator-4.0.7.0",
       "dependsOn": [
         "doctrine/lexer-3.0.3.0",
         "symfony/polyfill-intl-idn-1.43.0.0"
@@ -555677,7 +555677,7 @@
       ]
     },
     {
-      "ref": "league/html-to-markdown-5.2.7.0"
+      "ref": "league/html-to-markdown-5.2.8.0"
     },
     {
       "ref": "league/mime-type-detection-1.17.0.0"
@@ -555727,7 +555727,7 @@
       "ref": "mashape/unirest-php-3.0.4.0"
     },
     {
-      "ref": "masterminds/html5-2.13.0.0"
+      "ref": "masterminds/html5-2.15.1.0"
     },
     {
       "ref": "matomo/device-detector-6.6.0.0",
@@ -556261,7 +556261,7 @@
         "doctrine/inflector-2.1.1.0",
         "doctrine/orm-3.8.0.0",
         "doctrine/persistence-3.4.5.0",
-        "egulias/email-validator-4.0.5.0",
+        "egulias/email-validator-4.0.7.0",
         "friendsofsymfony/jsrouting-bundle-3.6.2.0",
         "gotenberg/gotenberg-php-2.27.0.0",
         "guzzlehttp/guzzle-7.19.2.0",
@@ -556270,7 +556270,7 @@
         "league/csv-9.31.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
-        "league/html-to-markdown-5.2.7.0",
+        "league/html-to-markdown-5.2.8.0",
         "matthiasmullie/minify-1.3.76.0",
         "monolog/monolog-3.14.0.0",
         "mpratt/embera-2.0.44.0",
@@ -556591,7 +556591,7 @@
         "psr/log-3.0.2.0",
         "sabre/event-5.1.10.0",
         "sabre/http-5.1.13.0",
-        "sabre/uri-2.3.6.0",
+        "sabre/uri-2.3.7.0",
         "sabre/vobject-4.6.1.0",
         "sabre/xml-2.2.11.0"
       ]
@@ -556603,11 +556603,11 @@
       "ref": "sabre/http-5.1.13.0",
       "dependsOn": [
         "sabre/event-5.1.10.0",
-        "sabre/uri-2.3.6.0"
+        "sabre/uri-2.3.7.0"
       ]
     },
     {
-      "ref": "sabre/uri-2.3.6.0"
+      "ref": "sabre/uri-2.3.7.0"
     },
     {
       "ref": "sabre/vobject-4.6.1.0",
@@ -556618,7 +556618,7 @@
     {
       "ref": "sabre/xml-2.2.11.0",
       "dependsOn": [
-        "sabre/uri-2.3.6.0"
+        "sabre/uri-2.3.7.0"
       ]
     },
     {
@@ -556757,7 +556757,7 @@
     {
       "ref": "symfony/dom-crawler-7.4.27.0",
       "dependsOn": [
-        "masterminds/html5-2.13.0.0",
+        "masterminds/html5-2.15.1.0",
         "symfony/polyfill-ctype-1.37.0.0",
         "symfony/polyfill-mbstring-1.44.1.0"
       ]
@@ -556821,7 +556821,7 @@
       "ref": "symfony/html-sanitizer-7.4.27.0",
       "dependsOn": [
         "league/uri-7.10.1.0",
-        "masterminds/html5-2.13.0.0"
+        "masterminds/html5-2.15.1.0"
       ]
     },
     {
@@ -556860,7 +556860,7 @@
     {
       "ref": "symfony/mailer-7.4.27.0",
       "dependsOn": [
-        "egulias/email-validator-4.0.5.0",
+        "egulias/email-validator-4.0.7.0",
         "psr/event-dispatcher-1.0.0.0",
         "psr/log-3.0.2.0",
         "symfony/event-dispatcher-7.4.17.0",
