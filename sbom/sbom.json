@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:663333b1-e34b-49a2-83c7-f0abeebe76e1",
+  "serialNumber": "urn:uuid:9268eac4-f23d-473e-987f-ed100465b842",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-29T00:05:17Z",
+    "timestamp": "2026-12-30T00:05:14Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.4.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.4.x-dev d15d6bd",
+      "version": "2026.4.x-dev c3c0ede",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%20d15d6bd",
+      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%20c3c0ede",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "d15d6bdd3b1767fb432fefe0ea8bab79c085de10"
+          "value": "c3c0edee052b04bf8c76de42e98df0ca09be5458"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "d15d6bdd3b1767fb432fefe0ea8bab79c085de10"
+          "value": "c3c0edee052b04bf8c76de42e98df0ca09be5458"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2067,11 +2067,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "gotenberg/gotenberg-php-3.15.0.0",
+      "bom-ref": "gotenberg/gotenberg-php-3.16.0.0",
       "author": "Julien Neuhart",
       "group": "gotenberg",
       "name": "gotenberg-php",
-      "version": "v3.15.0",
+      "version": "v3.16.0",
       "description": "A PHP client for interacting with Gotenberg, a developer-friendly API for converting numerous document formats into PDF files, and more!",
       "licenses": [
         {
@@ -2081,17 +2081,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/gotenberg/gotenberg-php@v3.15.0",
+      "purl": "pkg:composer/gotenberg/gotenberg-php@v3.16.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/gotenberg/gotenberg-php/zipball/705b4bd36cb0b1cebd978b950e166f7f54f68314",
+          "url": "https://api.github.com/repos/gotenberg/gotenberg-php/zipball/c79ec317f6359d46035f9e6db5c48a08e79ffd25",
           "type": "distribution",
-          "comment": "dist reference: 705b4bd36cb0b1cebd978b950e166f7f54f68314"
+          "comment": "dist reference: c79ec317f6359d46035f9e6db5c48a08e79ffd25"
         },
         {
           "url": "https://github.com/gotenberg/gotenberg-php.git",
           "type": "vcs",
-          "comment": "source reference: 705b4bd36cb0b1cebd978b950e166f7f54f68314"
+          "comment": "source reference: c79ec317f6359d46035f9e6db5c48a08e79ffd25"
         },
         {
           "url": "https://github.com/gotenberg/gotenberg-php",
@@ -2104,7 +2104,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/gotenberg/gotenberg-php/tree/v3.15.0",
+          "url": "https://github.com/gotenberg/gotenberg-php/tree/v3.16.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2112,11 +2112,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "705b4bd36cb0b1cebd978b950e166f7f54f68314"
+          "value": "c79ec317f6359d46035f9e6db5c48a08e79ffd25"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "705b4bd36cb0b1cebd978b950e166f7f54f68314"
+          "value": "c79ec317f6359d46035f9e6db5c48a08e79ffd25"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2288,11 +2288,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "halaxa/json-machine-1.2.9.0",
+      "bom-ref": "halaxa/json-machine-1.2.10.0",
       "author": "Filip Halaxa",
       "group": "halaxa",
       "name": "json-machine",
-      "version": "1.2.9",
+      "version": "1.2.10",
       "description": "Efficient, easy-to-use and fast JSON pull parser",
       "licenses": [
         {
@@ -2302,17 +2302,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/halaxa/json-machine@1.2.9",
+      "purl": "pkg:composer/halaxa/json-machine@1.2.10",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/halaxa/json-machine/zipball/4aea2ca21d2f1cdb10101e2ba70491f44e7e8728",
+          "url": "https://api.github.com/repos/halaxa/json-machine/zipball/d428db6eb8a3af4c74bfd2fbe55f4a9c6c9cf4dd",
           "type": "distribution",
-          "comment": "dist reference: 4aea2ca21d2f1cdb10101e2ba70491f44e7e8728"
+          "comment": "dist reference: d428db6eb8a3af4c74bfd2fbe55f4a9c6c9cf4dd"
         },
         {
           "url": "https://github.com/halaxa/json-machine.git",
           "type": "vcs",
-          "comment": "source reference: 4aea2ca21d2f1cdb10101e2ba70491f44e7e8728"
+          "comment": "source reference: d428db6eb8a3af4c74bfd2fbe55f4a9c6c9cf4dd"
         },
         {
           "url": "https://github.com/halaxa/json-machine/issues",
@@ -2320,7 +2320,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/halaxa/json-machine/tree/1.2.9",
+          "url": "https://github.com/halaxa/json-machine/tree/1.2.10",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2328,11 +2328,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "4aea2ca21d2f1cdb10101e2ba70491f44e7e8728"
+          "value": "d428db6eb8a3af4c74bfd2fbe55f4a9c6c9cf4dd"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "4aea2ca21d2f1cdb10101e2ba70491f44e7e8728"
+          "value": "d428db6eb8a3af4c74bfd2fbe55f4a9c6c9cf4dd"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2921,11 +2921,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/html-to-markdown-5.2.8.0",
+      "bom-ref": "league/html-to-markdown-5.2.10.0",
       "author": "Colin O\u0027Dell, Nick Cernis",
       "group": "league",
       "name": "html-to-markdown",
-      "version": "5.2.8",
+      "version": "5.2.10",
       "description": "An HTML-to-markdown conversion helper for PHP",
       "licenses": [
         {
@@ -2935,17 +2935,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/html-to-markdown@5.2.8",
+      "purl": "pkg:composer/league/html-to-markdown@5.2.10",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/41e24cb40841a5c432b78537120e83be6952b366",
+          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/3b35df28df0c9d2ba4e136e5097e1548589284bf",
           "type": "distribution",
-          "comment": "dist reference: 41e24cb40841a5c432b78537120e83be6952b366"
+          "comment": "dist reference: 3b35df28df0c9d2ba4e136e5097e1548589284bf"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown.git",
           "type": "vcs",
-          "comment": "source reference: 41e24cb40841a5c432b78537120e83be6952b366"
+          "comment": "source reference: 3b35df28df0c9d2ba4e136e5097e1548589284bf"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown",
@@ -2958,7 +2958,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.8",
+          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.2.10",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -2966,11 +2966,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "41e24cb40841a5c432b78537120e83be6952b366"
+          "value": "3b35df28df0c9d2ba4e136e5097e1548589284bf"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "41e24cb40841a5c432b78537120e83be6952b366"
+          "value": "3b35df28df0c9d2ba4e136e5097e1548589284bf"
         },
         {
           "name": "cdx:composer:package:type",
@@ -3034,11 +3034,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/oauth2-client-2.10.0.0",
+      "bom-ref": "league/oauth2-client-2.10.1.0",
       "author": "Alex Bilbie, Woody Gilk, Andrew Millington",
       "group": "league",
       "name": "oauth2-client",
-      "version": "2.10.0",
+      "version": "2.10.1",
       "description": "OAuth 2.0 Client Library",
       "licenses": [
         {
@@ -3048,17 +3048,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/oauth2-client@2.10.0",
+      "purl": "pkg:composer/league/oauth2-client@2.10.1",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/oauth2-client/zipball/25d240c6804f975909f8cdd131345949d8642535",
+          "url": "https://api.github.com/repos/thephpleague/oauth2-client/zipball/348ac58f612bd18ede837bac94751f125a4fb9d6",
           "type": "distribution",
-          "comment": "dist reference: 25d240c6804f975909f8cdd131345949d8642535"
+          "comment": "dist reference: 348ac58f612bd18ede837bac94751f125a4fb9d6"
         },
         {
           "url": "https://github.com/thephpleague/oauth2-client.git",
           "type": "vcs",
-          "comment": "source reference: 25d240c6804f975909f8cdd131345949d8642535"
+          "comment": "source reference: 348ac58f612bd18ede837bac94751f125a4fb9d6"
         },
         {
           "url": "https://github.com/thephpleague/oauth2-client/issues",
@@ -3066,7 +3066,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thephpleague/oauth2-client/tree/2.10.0",
+          "url": "https://github.com/thephpleague/oauth2-client/tree/2.10.1",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -3074,11 +3074,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "25d240c6804f975909f8cdd131345949d8642535"
+          "value": "348ac58f612bd18ede837bac94751f125a4fb9d6"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "25d240c6804f975909f8cdd131345949d8642535"
+          "value": "348ac58f612bd18ede837bac94751f125a4fb9d6"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4066,11 +4066,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "mpratt/embera-2.0.44.0",
+      "bom-ref": "mpratt/embera-2.0.47.0",
       "author": "Michael Pratt",
       "group": "mpratt",
       "name": "embera",
-      "version": "2.0.44",
+      "version": "2.0.47",
       "description": "Oembed consumer library. Converts urls into their html embed code. Supports 150\u002B sites, such as Youtube, Twitter, vimeo, Instagram etc.",
       "licenses": [
         {
@@ -4080,17 +4080,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/mpratt/embera@2.0.44",
+      "purl": "pkg:composer/mpratt/embera@2.0.47",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/mpratt/Embera/zipball/fa0ba8a09975b952f51981fa5f768e38b8c9d660",
+          "url": "https://api.github.com/repos/mpratt/Embera/zipball/266779f2058faaa81331862bede1eaa9610f9458",
           "type": "distribution",
-          "comment": "dist reference: fa0ba8a09975b952f51981fa5f768e38b8c9d660"
+          "comment": "dist reference: 266779f2058faaa81331862bede1eaa9610f9458"
         },
         {
           "url": "https://github.com/mpratt/Embera.git",
           "type": "vcs",
-          "comment": "source reference: fa0ba8a09975b952f51981fa5f768e38b8c9d660"
+          "comment": "source reference: 266779f2058faaa81331862bede1eaa9610f9458"
         },
         {
           "url": "https://github.com/mpratt/Embera",
@@ -4103,7 +4103,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/mpratt/Embera/tree/2.0.44",
+          "url": "https://github.com/mpratt/Embera/tree/2.0.47",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4111,11 +4111,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "fa0ba8a09975b952f51981fa5f768e38b8c9d660"
+          "value": "266779f2058faaa81331862bede1eaa9610f9458"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "fa0ba8a09975b952f51981fa5f768e38b8c9d660"
+          "value": "266779f2058faaa81331862bede1eaa9610f9458"
         },
         {
           "name": "cdx:composer:package:type",
@@ -4941,11 +4941,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "openspout/openspout-5.19.0.0",
+      "bom-ref": "openspout/openspout-5.20.2.0",
       "author": "Adrien Loison",
       "group": "openspout",
       "name": "openspout",
-      "version": "v5.19.0",
+      "version": "v5.20.2",
       "description": "PHP Library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way",
       "licenses": [
         {
@@ -4955,17 +4955,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/openspout/openspout@v5.19.0",
+      "purl": "pkg:composer/openspout/openspout@v5.20.2",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/openspout/openspout/zipball/b1e3014e314d936e40083ab1822f8df2d6b82d2d",
+          "url": "https://api.github.com/repos/openspout/openspout/zipball/7486ddcc183bd28f05c839c320c67009b4f8ef22",
           "type": "distribution",
-          "comment": "dist reference: b1e3014e314d936e40083ab1822f8df2d6b82d2d"
+          "comment": "dist reference: 7486ddcc183bd28f05c839c320c67009b4f8ef22"
         },
         {
           "url": "https://github.com/openspout/openspout.git",
           "type": "vcs",
-          "comment": "source reference: b1e3014e314d936e40083ab1822f8df2d6b82d2d"
+          "comment": "source reference: 7486ddcc183bd28f05c839c320c67009b4f8ef22"
         },
         {
           "url": "https://github.com/openspout/openspout",
@@ -4978,7 +4978,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/openspout/openspout/tree/v5.19.0",
+          "url": "https://github.com/openspout/openspout/tree/v5.20.2",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -4986,11 +4986,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "b1e3014e314d936e40083ab1822f8df2d6b82d2d"
+          "value": "7486ddcc183bd28f05c839c320c67009b4f8ef22"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "b1e3014e314d936e40083ab1822f8df2d6b82d2d"
+          "value": "7486ddcc183bd28f05c839c320c67009b4f8ef22"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9610,11 +9610,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "sabre/uri-2.3.7.0",
+      "bom-ref": "sabre/uri-2.3.8.0",
       "author": "Evert Pot",
       "group": "sabre",
       "name": "uri",
-      "version": "2.3.7",
+      "version": "2.3.8",
       "description": "Functions for making sense out of URIs.",
       "licenses": [
         {
@@ -9624,17 +9624,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/sabre/uri@2.3.7",
+      "purl": "pkg:composer/sabre/uri@2.3.8",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/sabre-io/uri/zipball/a97625a8197bf4ed83f556afc95351bf20251ed7",
+          "url": "https://api.github.com/repos/sabre-io/uri/zipball/59fb2a653f17a620917145e38c832596fe1b7cba",
           "type": "distribution",
-          "comment": "dist reference: a97625a8197bf4ed83f556afc95351bf20251ed7"
+          "comment": "dist reference: 59fb2a653f17a620917145e38c832596fe1b7cba"
         },
         {
           "url": "https://github.com/sabre-io/uri.git",
           "type": "vcs",
-          "comment": "source reference: a97625a8197bf4ed83f556afc95351bf20251ed7"
+          "comment": "source reference: 59fb2a653f17a620917145e38c832596fe1b7cba"
         },
         {
           "url": "http://sabre.io/uri/",
@@ -9660,11 +9660,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a97625a8197bf4ed83f556afc95351bf20251ed7"
+          "value": "59fb2a653f17a620917145e38c832596fe1b7cba"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a97625a8197bf4ed83f556afc95351bf20251ed7"
+          "value": "59fb2a653f17a620917145e38c832596fe1b7cba"
         },
         {
           "name": "cdx:composer:package:type",
@@ -9969,11 +9969,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "spomky-labs/otphp-11.6.1.0",
+      "bom-ref": "spomky-labs/otphp-11.6.2.0",
       "author": "Florent Morselli, All contributors",
       "group": "spomky-labs",
       "name": "otphp",
-      "version": "11.6.1",
+      "version": "11.6.2",
       "description": "A PHP library for generating one time passwords according to RFC 4226 (HOTP Algorithm) and the RFC 6238 (TOTP Algorithm) and compatible with Google Authenticator",
       "licenses": [
         {
@@ -9983,17 +9983,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/spomky-labs/otphp@11.6.1",
+      "purl": "pkg:composer/spomky-labs/otphp@11.6.2",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/Spomky-Labs/otphp/zipball/a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9",
+          "url": "https://api.github.com/repos/Spomky-Labs/otphp/zipball/9196071319ebdb455251b1e3c8e754159f9c447d",
           "type": "distribution",
-          "comment": "dist reference: a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9"
+          "comment": "dist reference: 9196071319ebdb455251b1e3c8e754159f9c447d"
         },
         {
           "url": "https://github.com/Spomky-Labs/otphp.git",
           "type": "vcs",
-          "comment": "source reference: a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9"
+          "comment": "source reference: 9196071319ebdb455251b1e3c8e754159f9c447d"
         },
         {
           "url": "https://github.com/Spomky-Labs/otphp",
@@ -10006,7 +10006,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/Spomky-Labs/otphp/tree/11.6.1",
+          "url": "https://github.com/Spomky-Labs/otphp/tree/11.6.2",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -10014,11 +10014,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9"
+          "value": "9196071319ebdb455251b1e3c8e754159f9c447d"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "a83f20daf954f78b46f3e6c9c169a72f4e3bb2c9"
+          "value": "9196071319ebdb455251b1e3c8e754159f9c447d"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15320,7 +15320,7 @@
       "bom-ref": "pimcore/platform-version-2026.4.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.4.x-dev d15d6bd",
+      "version": "2026.4.x-dev c3c0ede",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15330,15 +15330,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%20d15d6bd",
+      "purl": "pkg:composer/pimcore/platform-version@2026.4.x-dev%20c3c0ede",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "d15d6bdd3b1767fb432fefe0ea8bab79c085de10"
+          "value": "c3c0edee052b04bf8c76de42e98df0ca09be5458"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "d15d6bdd3b1767fb432fefe0ea8bab79c085de10"
+          "value": "c3c0edee052b04bf8c76de42e98df0ca09be5458"
         },
         {
           "name": "cdx:composer:package:type",
@@ -558098,7 +558098,7 @@
       ]
     },
     {
-      "ref": "gotenberg/gotenberg-php-3.15.0.0",
+      "ref": "gotenberg/gotenberg-php-3.16.0.0",
       "dependsOn": [
         "guzzlehttp/psr7-3.8.0.0",
         "php-http/discovery-1.22.0.0",
@@ -558130,7 +558130,7 @@
       ]
     },
     {
-      "ref": "halaxa/json-machine-1.2.9.0"
+      "ref": "halaxa/json-machine-1.2.10.0"
     },
     {
       "ref": "knplabs/knp-components-5.3.0.0"
@@ -558198,13 +558198,13 @@
       ]
     },
     {
-      "ref": "league/html-to-markdown-5.2.8.0"
+      "ref": "league/html-to-markdown-5.2.10.0"
     },
     {
       "ref": "league/mime-type-detection-1.17.0.0"
     },
     {
-      "ref": "league/oauth2-client-2.10.0.0",
+      "ref": "league/oauth2-client-2.10.1.0",
       "dependsOn": [
         "guzzlehttp/guzzle-8.9.1.0",
         "guzzlehttp/psr7-3.8.0.0"
@@ -558302,7 +558302,7 @@
       ]
     },
     {
-      "ref": "mpratt/embera-2.0.44.0"
+      "ref": "mpratt/embera-2.0.47.0"
     },
     {
       "ref": "mtdowling/jmespath.php-2.11.0.0",
@@ -558375,7 +558375,7 @@
       ]
     },
     {
-      "ref": "openspout/openspout-5.19.0.0"
+      "ref": "openspout/openspout-5.20.2.0"
     },
     {
       "ref": "opis/json-schema-2.6.3.0",
@@ -558546,7 +558546,7 @@
         "knplabs/knp-components-5.3.0.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
         "nesbot/carbon-3.17.0.0",
-        "openspout/openspout-5.19.0.0",
+        "openspout/openspout-5.20.2.0",
         "pear/archive_tar-1.6.1.0",
         "pimcore/number-sequence-generator-2026.4.0.0",
         "pimcore/object-merger-2026.4.0.0",
@@ -558634,7 +558634,7 @@
       "dependsOn": [
         "doctrine/dbal-4.6.0.0",
         "dragonmantank/cron-expression-3.6.1.0",
-        "halaxa/json-machine-1.2.9.0",
+        "halaxa/json-machine-1.2.10.0",
         "league/flysystem-sftp-v3-3.36.0.0",
         "mtdowling/jmespath.php-2.11.0.0",
         "nesbot/carbon-3.17.0.0",
@@ -558768,7 +558768,7 @@
     {
       "ref": "pimcore/openid-connect-2026.4.0.0",
       "dependsOn": [
-        "league/oauth2-client-2.10.0.0",
+        "league/oauth2-client-2.10.1.0",
         "pimcore/enterprise-subscription-tools-2026.4.0.0",
         "pimcore/pimcore-2026.4.0.0",
         "pimcore/studio-backend-bundle-2026.4.0.0",
@@ -558814,16 +558814,16 @@
         "doctrine/persistence-4.2.1.0",
         "egulias/email-validator-4.0.7.0",
         "friendsofsymfony/jsrouting-bundle-3.6.2.0",
-        "gotenberg/gotenberg-php-3.15.0.0",
+        "gotenberg/gotenberg-php-3.16.0.0",
         "guzzlehttp/guzzle-8.9.1.0",
         "knplabs/knp-paginator-bundle-6.13.0.0",
         "league/csv-9.31.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
-        "league/html-to-markdown-5.2.8.0",
+        "league/html-to-markdown-5.2.10.0",
         "matthiasmullie/minify-1.3.76.0",
         "monolog/monolog-3.14.0.0",
-        "mpratt/embera-2.0.44.0",
+        "mpratt/embera-2.0.47.0",
         "myclabs/deep-copy-1.14.0.0",
         "neitanod/forceutf8-2.0.4.0",
         "nesbot/carbon-3.17.0.0",
@@ -559183,7 +559183,7 @@
         "psr/log-3.0.2.0",
         "sabre/event-5.1.10.0",
         "sabre/http-5.1.13.0",
-        "sabre/uri-2.3.7.0",
+        "sabre/uri-2.3.8.0",
         "sabre/vobject-4.6.1.0",
         "sabre/xml-2.2.11.0"
       ]
@@ -559195,11 +559195,11 @@
       "ref": "sabre/http-5.1.13.0",
       "dependsOn": [
         "sabre/event-5.1.10.0",
-        "sabre/uri-2.3.7.0"
+        "sabre/uri-2.3.8.0"
       ]
     },
     {
-      "ref": "sabre/uri-2.3.7.0"
+      "ref": "sabre/uri-2.3.8.0"
     },
     {
       "ref": "sabre/vobject-4.6.1.0",
@@ -559210,7 +559210,7 @@
     {
       "ref": "sabre/xml-2.2.11.0",
       "dependsOn": [
-        "sabre/uri-2.3.7.0"
+        "sabre/uri-2.3.8.0"
       ]
     },
     {
@@ -559231,7 +559231,7 @@
       "ref": "scheb/2fa-google-authenticator-8.11.0.0",
       "dependsOn": [
         "scheb/2fa-bundle-8.11.0.0",
-        "spomky-labs/otphp-11.6.1.0"
+        "spomky-labs/otphp-11.6.2.0"
       ]
     },
     {
@@ -559242,7 +559242,7 @@
       ]
     },
     {
-      "ref": "spomky-labs/otphp-11.6.1.0",
+      "ref": "spomky-labs/otphp-11.6.2.0",
       "dependsOn": [
         "paragonie/constant_time_encoding-3.1.5.0",
         "psr/clock-1.0.0.0"
