@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the next step reads every earlier version of CONTRIBUTING.md
 
       - name: Generate target repo list
         env:
@@ -24,8 +26,27 @@ jobs:
         run: |
           set -euo pipefail
 
-          repos=$(gh repo list pimcore --no-archived --source --limit 1000 --json nameWithOwner,defaultBranchRef \
-            --jq '.[] | select(.defaultBranchRef.name != "") | .nameWithOwner' | grep -vE '^pimcore/(platform-version|poca|k8s-bases)$')
+          # Every version CONTRIBUTING.md has had in this repo, as git blob ids.
+          known=$(git log --full-history --format=%H -- CONTRIBUTING.md \
+            | while read -r commit; do git rev-parse "$commit:CONTRIBUTING.md" 2>/dev/null || true; done | sort -u)
+
+          # Each repo with the blob id of its CONTRIBUTING.md ("none" if it has no such file).
+          all=$(gh api graphql --paginate -f query='
+            query($endCursor: String) {
+              organization(login: "pimcore") {
+                repositories(first: 100, after: $endCursor, isArchived: false, isFork: false) {
+                  pageInfo { hasNextPage endCursor }
+                  nodes { nameWithOwner object(expression: "HEAD:CONTRIBUTING.md") { oid } }
+                }
+              }
+            }' --jq '.data.organization.repositories.nodes[] | "\(.object.oid // "none") \(.nameWithOwner)"')
+
+          # Only repos that carry an unchanged copy of one of those versions get the update.
+          # A repo without the file, or with its own text in it, is left alone.
+          repos=$(awk 'NR==FNR { known[$1]; next } ($1 in known) { print $2 }' <(echo "$known") <(echo "$all") \
+            | grep -vE '^pimcore/(platform-version|poca|k8s-bases)$')
+
+          echo "Target repos: $(echo "$repos" | wc -l) of $(echo "$all" | wc -l)"
 
           {
             echo "group:"
