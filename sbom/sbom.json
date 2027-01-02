@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:56b56359-49df-4606-868e-f90ac62bf90a",
+  "serialNumber": "urn:uuid:ef3d671c-d451-473b-9269-2575c015000c",
   "version": 1,
   "metadata": {
-    "timestamp": "2027-01-01T00:04:54Z",
+    "timestamp": "2027-01-02T00:03:54Z",
     "tools": [
       {
         "name": "composer",
@@ -85,7 +85,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev afd13e1",
+      "version": "2026.3.x-dev 639a2fc",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -95,15 +95,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20afd13e1",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20639a2fc",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "afd13e1447845295191da59439b8834a5d25d5e4"
+          "value": "639a2fc9a8d309945c4bcc4ea3968af90b94fa16"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "afd13e1447845295191da59439b8834a5d25d5e4"
+          "value": "639a2fc9a8d309945c4bcc4ea3968af90b94fa16"
         },
         {
           "name": "cdx:composer:package:type",
@@ -2975,11 +2975,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "league/html-to-markdown-5.3.1.0",
+      "bom-ref": "league/html-to-markdown-5.4.0.0",
       "author": "Colin O\u0027Dell, Nick Cernis",
       "group": "league",
       "name": "html-to-markdown",
-      "version": "5.3.1",
+      "version": "5.4.0",
       "description": "An HTML-to-markdown conversion helper for PHP",
       "licenses": [
         {
@@ -2989,17 +2989,17 @@
           }
         }
       ],
-      "purl": "pkg:composer/league/html-to-markdown@5.3.1",
+      "purl": "pkg:composer/league/html-to-markdown@5.4.0",
       "externalReferences": [
         {
-          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/22ffdd8ee54a79fd2451a34179ffe4f89716321e",
+          "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/ebd075ad05bee10c77f8239081cd8a1370ae486f",
           "type": "distribution",
-          "comment": "dist reference: 22ffdd8ee54a79fd2451a34179ffe4f89716321e"
+          "comment": "dist reference: ebd075ad05bee10c77f8239081cd8a1370ae486f"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown.git",
           "type": "vcs",
-          "comment": "source reference: 22ffdd8ee54a79fd2451a34179ffe4f89716321e"
+          "comment": "source reference: ebd075ad05bee10c77f8239081cd8a1370ae486f"
         },
         {
           "url": "https://github.com/thephpleague/html-to-markdown",
@@ -3012,7 +3012,7 @@
           "comment": "as detected from Composer manifest \u0027support.issues\u0027"
         },
         {
-          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.3.1",
+          "url": "https://github.com/thephpleague/html-to-markdown/tree/5.4.0",
           "type": "vcs",
           "comment": "as detected from Composer manifest \u0027support.source\u0027"
         }
@@ -3020,11 +3020,11 @@
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "22ffdd8ee54a79fd2451a34179ffe4f89716321e"
+          "value": "ebd075ad05bee10c77f8239081cd8a1370ae486f"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "22ffdd8ee54a79fd2451a34179ffe4f89716321e"
+          "value": "ebd075ad05bee10c77f8239081cd8a1370ae486f"
         },
         {
           "name": "cdx:composer:package:type",
@@ -15038,7 +15038,7 @@
       "bom-ref": "pimcore/platform-version-2026.3.9999999.9999999-dev",
       "group": "pimcore",
       "name": "platform-version",
-      "version": "2026.3.x-dev afd13e1",
+      "version": "2026.3.x-dev 639a2fc",
       "description": "Verified Pimcore Version",
       "licenses": [
         {
@@ -15048,15 +15048,15 @@
           }
         }
       ],
-      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20afd13e1",
+      "purl": "pkg:composer/pimcore/platform-version@2026.3.x-dev%20639a2fc",
       "properties": [
         {
           "name": "cdx:composer:package:distReference",
-          "value": "afd13e1447845295191da59439b8834a5d25d5e4"
+          "value": "639a2fc9a8d309945c4bcc4ea3968af90b94fa16"
         },
         {
           "name": "cdx:composer:package:sourceReference",
-          "value": "afd13e1447845295191da59439b8834a5d25d5e4"
+          "value": "639a2fc9a8d309945c4bcc4ea3968af90b94fa16"
         },
         {
           "name": "cdx:composer:package:type",
@@ -555677,7 +555677,7 @@
       ]
     },
     {
-      "ref": "league/html-to-markdown-5.3.1.0"
+      "ref": "league/html-to-markdown-5.4.0.0"
     },
     {
       "ref": "league/mime-type-detection-1.17.0.0"
@@ -556270,7 +556270,7 @@
         "league/csv-9.31.1.0",
         "league/flysystem-3.36.0.0",
         "league/flysystem-bundle-3.7.1.0",
-        "league/html-to-markdown-5.3.1.0",
+        "league/html-to-markdown-5.4.0.0",
         "matthiasmullie/minify-1.3.76.0",
         "monolog/monolog-3.14.0.0",
         "mpratt/embera-2.0.47.0",
